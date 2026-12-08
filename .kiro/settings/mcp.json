@@ -1,0 +1,142 @@
+{
+  "mcpServers": {
+    "gitlab-mcp": {
+      "url": "https://git.tech.rz.db.de/api/v4/mcp",
+      "type": "http",
+      "disabled": false,
+      "oauth": {
+        "clientId": "05c7799952ad6954baa451d9562c753cab59d7ae8fc4855ec396fda0a4c1781d",
+        "redirectUri": "http://127.0.0.1:55000/oauth/callback"
+      },
+      "autoApprove": [
+        "get_mcp_server_version",
+        "get_issue",
+        "get_merge_request",
+        "get_merge_request_commits",
+        "get_merge_request_diffs",
+        "get_merge_request_notes",
+        "get_merge_request_conflicts",
+        "get_merge_request_pipelines",
+        "get_pipeline",
+        "get_pipeline_jobs",
+        "get_job_log",
+        "get_workitem_notes",
+        "get_repository_file",
+        "get_work_item_types",
+        "get_saved_view_work_items",
+        "list_merge_requests",
+        "list_pipelines",
+        "list_wiki_pages",
+        "list_duo_sessions",
+        "search",
+        "search_labels",
+        "semantic_code_search"
+      ]
+    },
+    "build-it": {
+      "url": "https://build-it-mcp.apps.dbcs-prag.comp.db.de/mcp"
+    },
+    "grs-mcp": {
+      "url": "https://grs.dxc.comp.db.de/api/v3/mcp",
+      "type": "http",
+      "disabled": false,
+      "oauth": {
+        "clientId": "0f9bd6d691f2640e5792efed7005f080446fd93bd85d6addd45375fb048de17c",
+        "redirectUri": "http://127.0.0.1:8080/oauth/callback",
+        "oauthScopes": [
+          "read_api"
+        ]
+      },
+      "autoApprove": [
+        "list_assets",
+        "list_asset_findings",
+        "list_sboms",
+        "list_sbom_dependencies",
+        "list_sbom_licenses"
+      ]
+    },
+    "aws-knowledge-mcp-server": {
+      "url": "https://knowledge-mcp.global.api.aws",
+      "type": "http",
+      "disabled": false
+    },
+    "awslabs.aws-documentation-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-documentation-mcp-server@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "AWS_DOCUMENTATION_PARTITION": "aws",
+        "MCP_USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "disabled": false,
+      "autoApprove": []
+    },
+    "awslabs.aws-iac-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.13",
+        "awslabs.aws-iac-mcp-server@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      },
+      "timeout": 180000,
+      "disabled": false,
+      "autoApprove": []
+    },
+    "awslabs.aws-pricing-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-pricing-mcp-server@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "AWS_REGION": "eu-central-1",
+        "T":  "4"
+      },
+      "disabled": false,
+      "autoApprove": []
+    },
+    "kirograph": {
+      "command": "kirograph",
+      "args": [
+        "serve",
+        "--mcp",
+        "--path",
+        "."
+      ],
+      "disabled": false,
+      "autoApprove": [
+        "kirograph_search",
+        "kirograph_context",
+        "kirograph_node",
+        "kirograph_gain",
+        "kirograph_read",
+        "kirograph_retrieve",
+        "kirograph_budget",
+        "kirograph_docs_toc",
+        "kirograph_docs_search",
+        "kirograph_docs_section",
+        "kirograph_docs_outline",
+        "kirograph_docs_refs",
+        "kirograph_data_list",
+        "kirograph_data_describe",
+        "kirograph_data_query",
+        "kirograph_data_aggregate",
+        "kirograph_data_search",
+        "kirograph_data_join",
+        "kirograph_data_correlations",
+        "kirograph_data_quality",
+        "kirograph_data_drift",
+        "kirograph_data_history"
+      ]
+    },
+    "microsoft.docs.mcp": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    }
+  }
+}
