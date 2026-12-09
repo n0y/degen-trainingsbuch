@@ -31,8 +31,8 @@ const SAVE_INTERVAL_MS = 3000;
 export enum TranslationModel {
     FAST = "hf:tencent/Hy-MT3-1.8B-GGUF/Hy-MT3-1.8B-Q4_K_M.gguf",
     MEDIUM = "hf:tencent/Hy-MT3-7B-GGUF/Hy-MT3-7B-Q8_0.gguf",
-    LARGE = "hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q3_K_S.gguf",
-    FULL = "hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q8_0.gguf",
+    LARGE = "hf:tencent/Hy-MT3-30B-A3B-GGUF/Hy-MT3-30B-A3B-Q4_K_M.gguf",
+    FULL = "hf:tencent/Hy-MT3-30B-A3B-GGUF/Hy-MT3-30B-A3B-Q8_0.gguf",
 }
 
 export const DEFAULT_MODEL = TranslationModel.FAST;
@@ -55,8 +55,6 @@ interface ModelConfig extends Sampling {
 // identical on the Hy-MT3-7B and Hy-MT3-30B-A3B pages). They differ between the dense models (1.8B, 7B) and the
 // 30B-A3B mixture-of-experts model. The model cards recommend max_context 8192 for all Hy-MT3 models; the GGUF files
 // advertise much more (1.8B: 262144), which would only waste memory.
-// The Hy-MT2 pages could not be read when this was written: for LARGE and FULL (still Hy-MT2) the sampling values are
-// carried over from the earlier configuration and maxContext is assumed to be the same as for Hy-MT3 (unverified).
 const CONFIG_SMALL: ModelConfig = {topP: 0.6, topK: 20, repeatPenalty: 1.05, maxTokens: 4096, maxContext: 8192};
 const CONFIG_30B: ModelConfig = {topP: 1.0, topK: 0, repeatPenalty: 1.0, maxTokens: 4096, maxContext: 8192};
 const MODEL_CONFIG: Record<TranslationModel, ModelConfig> = {
