@@ -11,7 +11,9 @@
  * - The model is downloaded once and cached in ./tmp/translate/<modelname>.
  * - The output file is written continuously while translating. There is no paragraph cache: translating a file
  *   again starts from the beginning.
- * - Glossary lines look like `* Fintenfisch -> Parrykeet`.
+ * - Glossary lines look like `* Fintenfisch -> Parrykeet`. All entries are always given to the model. Additional
+ *   entries for one file can be set with the AsciiDoc attribute `:translate-glossary: German -> English` (may occur
+ *   several times; overrides a global entry for the same German term). These lines are copied unchanged.
  * - Every paragraph is translated with context: a background text (default DEFAULT_BACKGROUND, can be set per file with
  *   the AsciiDoc attribute `:translate-background: <text>`), the translated heading of the current section and the
  *   translation of the previous paragraph. The `:translate-background:` line itself is copied unchanged.
@@ -44,6 +46,7 @@ export const DEFAULT_BACKGROUND =
     "Epee Fencing terms, sports training terms, Ecological Dynamics, DST, CLA, Differential Learning, RLD, Nonlinear Pedagogy, " +
     "Simplification by Constraints, Embodied Cognition, Direct Learning";
 const BACKGROUND_ATTRIBUTE = /^:translate-background:[ \t]*(.*?)[ \t]*$/m;
+const GLOSSARY_ATTRIBUTE = /^:translate-glossary:[ \t]*(.*?)[ \t]*$/gm;
 const MAX_CONTEXT_CHARS = 600; // limit for the previous paragraph that is given as context
 
 interface Sampling {
@@ -61,9 +64,11 @@ interface ModelConfig extends Sampling {
 // Inference parameters recommended on https://huggingface.co/tencent/Hy-MT3-1.8B ("Inference and Deployment",
 // identical on the Hy-MT3-7B and Hy-MT3-30B-A3B pages). They differ between the dense models (1.8B, 7B) and the
 // 30B-A3B mixture-of-experts model. The model cards recommend max_context 8192 for all Hy-MT3 models; the GGUF files
-// advertise much more (1.8B: 262144), which would only waste memory.
-const CONFIG_SMALL: ModelConfig = {topP: 0.6, topK: 20, repeatPenalty: 1.05, maxTokens: 4096, maxContext: 8192};
-const CONFIG_30B: ModelConfig = {topP: 1.0, topK: 0, repeatPenalty: 1.0, maxTokens: 4096, maxContext: 8192};
+// advertise much more (1.8B: 262144). Here the context is limited to 4096 tokens because that is all that fits into the
+// VRAM of the development machine. Prompt (background, context, paragraph) and answer must fit into it together, so
+// maxTokens is 2048 instead of the recommended 4096.
+const CONFIG_SMALL: ModelConfig = {topP: 0.6, topK: 20, repeatPenalty: 1.05, maxTokens: 2048, maxContext: 4096};
+const CONFIG_30B: ModelConfig = {topP: 1.0, topK: 0, repeatPenalty: 1.0, maxTokens: 2048, maxContext: 4096};
 const MODEL_CONFIG: Record<TranslationModel, ModelConfig> = {
     [TranslationModel.FAST]: CONFIG_SMALL,
     [TranslationModel.MEDIUM]: CONFIG_SMALL,
@@ -111,8 +116,8 @@ interface Unit {
 type Chunk = RawChunk | Unit;
 
 interface GlossaryEntry {
-    source: string; // text as written in the glossary, used in the prompt
-    match: string; // normalized term used to find the entry in a text
+    source: string; // German term, used to replace untouched terms in the translation
+    label: string; // German text as written in the glossary (may contain a hint in parentheses), used in the prompt
     target: string;
 }
 
@@ -148,8 +153,13 @@ interface LoadedModel {
 // Glossary
 // ---------------------------------------------------------------------------------------------------------------------
 
-function normalizeForMatch(value: string): string {
-    return value.toLowerCase().replace(/[\s\-\u00ad]/g, "");
+/** Parses `German -> English` (a leading list marker `*` or `-` is optional). */
+function parseGlossaryLine(line: string): GlossaryEntry | undefined {
+    const m = line.match(/^\s*(?:[*-]\s*)?(.+?)\s*(?:->|→|:)\s*(.+?)\s*$/);
+    if (!m) return undefined;
+    const label = m[1];
+    const source = label.replace(/\s*\(.*\)\s*$/, ""); // "Treffer (Kontext Fechtaktion)" -> "Treffer"
+    return {source, label, target: m[2]};
 }
 
 function loadGlossary(file: string): GlossaryEntry[] {
@@ -159,18 +169,28 @@ function loadGlossary(file: string): GlossaryEntry[] {
     }
     const entries: GlossaryEntry[] = [];
     for (const line of fs.readFileSync(file, "utf8").split(/\r?\n/)) {
-        const m = line.match(/^\s*[*-]\s*(.+?)\s*(?:->|→|:)\s*(.+?)\s*$/);
-        if (!m) continue;
-        const source = m[1];
-        const term = source.replace(/\s*\(.*\)\s*$/, ""); // "Treffer (Kontext Fechtaktion)" -> "Treffer"
-        entries.push({source: term, match: normalizeForMatch(term), target: m[2]});
+        if (!/^\s*[*-]\s/.test(line)) continue; // only list items
+        const entry = parseGlossaryLine(line);
+        if (entry) entries.push(entry);
     }
     return entries;
 }
 
-function glossaryFor(text: string, glossary: GlossaryEntry[]): GlossaryEntry[] {
-    const normalized = normalizeForMatch(text);
-    return glossary.filter((entry) => entry.match.length > 0 && normalized.includes(entry.match));
+/** Glossary entries of a single file: all `:translate-glossary: German -> English` attributes. */
+function fileGlossary(text: string): GlossaryEntry[] {
+    const entries: GlossaryEntry[] = [];
+    for (const m of text.matchAll(GLOSSARY_ATTRIBUTE)) {
+        const entry = parseGlossaryLine(m[1]);
+        if (entry) entries.push(entry);
+        else console.warn(`WARN: ignoring malformed :translate-glossary: "${m[1]}" (expected "German -> English").`);
+    }
+    return entries;
+}
+
+/** The entries of the file take precedence over global entries for the same German term. */
+function mergeGlossary(global: GlossaryEntry[], local: GlossaryEntry[]): GlossaryEntry[] {
+    const overridden = new Set(local.map((entry) => entry.source.toLowerCase()));
+    return [...global.filter((entry) => !overridden.has(entry.source.toLowerCase())), ...local];
 }
 
 /** Replaces German glossary terms that the model left untouched (e.g. a product name). */
@@ -391,6 +411,8 @@ interface TranslationContext {
     section?: string;
     /** Translation of the previous paragraph. */
     previous?: string;
+    /** Glossary: global entries plus the `:translate-glossary:` entries of the file. All of them are always given to the model. */
+    glossary: GlossaryEntry[];
 }
 
 /** Removes the markers so that a translated paragraph can be shown to the model as plain context. */
@@ -403,12 +425,11 @@ function isHeading(unit: Unit): boolean {
     return /^=+\s+$/.test(unit.prefix);
 }
 
-function buildPrompt(unit: Unit, glossary: GlossaryEntry[], context: TranslationContext): string {
-    const relevant = glossaryFor(unit.text, glossary);
+function buildPrompt(unit: Unit, context: TranslationContext): string {
     const parts: string[] = [];
-    if (relevant.length > 0) {
+    if (context.glossary.length > 0) {
         parts.push("Reference the following translations:");
-        for (const entry of relevant) parts.push(`${entry.source} translates to ${entry.target}`);
+        for (const entry of context.glossary) parts.push(`${entry.label} translates to ${entry.target}`);
         parts.push("");
     }
     parts.push("[Background Information]");
@@ -567,8 +588,12 @@ export class TranslateServer {
         console.log(`Units:    ${units.length} to translate`);
 
         const fileBackground = text.match(BACKGROUND_ATTRIBUTE)?.[1];
-        console.log(`Context:  ${fileBackground ? "background from :translate-background:" : "default background"}`);
-        const context: TranslationContext = {background: fileBackground || DEFAULT_BACKGROUND};
+        const localGlossary = fileGlossary(text);
+        console.log(`Context:  ${fileBackground ? "background from :translate-background:" : "default background"}, ${this.glossary.length} global + ${localGlossary.length} file glossary entries`);
+        const context: TranslationContext = {
+            background: fileBackground || DEFAULT_BACKGROUND,
+            glossary: mergeGlossary(this.glossary, localGlossary),
+        };
 
         const {translate} = await this.model();
         const translations = new Map<Unit, string>();
@@ -632,12 +657,12 @@ export class TranslateServer {
     }
 
     private async translateUnit(unit: Unit, translate: Translator, context: TranslationContext): Promise<string | undefined> {
-        const prompt = buildPrompt(unit, this.glossary, context);
+        const prompt = buildPrompt(unit, context);
         for (let attempt = 0; attempt < this.retries; attempt++) {
             const temperature = TEMPERATURES[Math.min(attempt, TEMPERATURES.length - 1)];
             const answer = cleanAnswer(await translate(prompt, temperature));
             const plausibleLength = answer.length > 0 && answer.length < unit.text.length * 4 + 40;
-            if (plausibleLength && markersMatch(unit, answer)) return enforceGlossary(answer, this.glossary);
+            if (plausibleLength && markersMatch(unit, answer)) return enforceGlossary(answer, context.glossary);
         }
         return undefined;
     }
