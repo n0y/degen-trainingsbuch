@@ -1,5 +1,5 @@
 /**
- * Translates AsciiDoc files from German to US English with a local Hy-MT2 model (llama.cpp via node-llama-cpp).
+ * Translates AsciiDoc files from German to US English with a local Hy-MT model (llama.cpp via node-llama-cpp).
  *
  * Usage:
  *   const server = new TranslateServer({model, glossary});
@@ -29,7 +29,7 @@ const SAVE_INTERVAL_MS = 3000;
  * The 1.25-bit and 2-bit files of the 1.8B model need a custom llama.cpp kernel and do not load here.
  */
 export enum TranslationModel {
-    FAST = "hf:tencent/Hy-MT2-1.8B-GGUF/Hy-MT2-1.8B-Q4_K_M.gguf",
+    FAST = "hf:tencent/Hy-MT3-1.8B-GGUF/Hy-MT3-1.8B-Q4_K_M.gguf",
     MEDIUM = "hf:tencent/Hy-MT2-7B-GGUF/HY-MT2-7B-Q8_0.gguf",
     LARGE = "hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q3_K_S.gguf",
     FULL = "hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q8_0.gguf",
@@ -46,15 +46,24 @@ interface Sampling {
     maxTokens: number;
 }
 
-// Inference parameters recommended on https://huggingface.co/tencent/Hy-MT2-30B-A3B ("Inference and Deployment").
-// They differ between the dense models (1.8B, 7B) and the 30B-A3B mixture-of-experts model.
-const SAMPLING_SMALL: Sampling = {topP: 0.6, topK: 20, repeatPenalty: 1.05, maxTokens: 4096};
-const SAMPLING_30B: Sampling = {topP: 1.0, topK: 0, repeatPenalty: 1.0, maxTokens: 4096};
-const SAMPLING: Record<TranslationModel, Sampling> = {
-    [TranslationModel.FAST]: SAMPLING_SMALL,
-    [TranslationModel.MEDIUM]: SAMPLING_SMALL,
-    [TranslationModel.LARGE]: SAMPLING_30B,
-    [TranslationModel.FULL]: SAMPLING_30B,
+interface ModelConfig extends Sampling {
+    /** Context size (prompt + answer) in tokens. Prompt and maxTokens must fit into it. */
+    maxContext: number;
+}
+
+// Inference parameters recommended on https://huggingface.co/tencent/Hy-MT3-1.8B ("Inference and Deployment",
+// identical on the Hy-MT3-7B and Hy-MT3-30B-A3B pages). They differ between the dense models (1.8B, 7B) and the
+// 30B-A3B mixture-of-experts model. The model cards recommend max_context 8192 for all Hy-MT3 models; the GGUF files
+// advertise much more (1.8B: 262144), which would only waste memory.
+// The Hy-MT2 pages could not be read when this was written: for MEDIUM, LARGE and FULL the sampling values are
+// carried over from the earlier configuration and maxContext is assumed to be the same as for Hy-MT3 (unverified).
+const CONFIG_SMALL: ModelConfig = {topP: 0.6, topK: 20, repeatPenalty: 1.05, maxTokens: 4096, maxContext: 8192};
+const CONFIG_30B: ModelConfig = {topP: 1.0, topK: 0, repeatPenalty: 1.0, maxTokens: 4096, maxContext: 8192};
+const MODEL_CONFIG: Record<TranslationModel, ModelConfig> = {
+    [TranslationModel.FAST]: CONFIG_SMALL,
+    [TranslationModel.MEDIUM]: CONFIG_SMALL,
+    [TranslationModel.LARGE]: CONFIG_30B,
+    [TranslationModel.FULL]: CONFIG_30B,
 };
 
 /** The first attempt uses the recommended temperature 0.7 for all models; retries get more conservative. */
@@ -451,7 +460,7 @@ function modelDirectoryName(modelUri: string): string {
 }
 
 async function loadModel(modelUri: TranslationModel): Promise<LoadedModel> {
-    const sampling = SAMPLING[modelUri];
+    const sampling = MODEL_CONFIG[modelUri];
     const {getLlama, LlamaChatSession, resolveModelFile} = await import("node-llama-cpp");
 
     const directory = path.resolve("tmp", "translate", modelDirectoryName(modelUri));
@@ -471,7 +480,7 @@ async function loadModel(modelUri: TranslationModel): Promise<LoadedModel> {
             `The model ${modelUri} could not be loaded. Try a smaller one (e.g. FAST) if memory is the problem.`,
         );
     }
-    const context = await model.createContext();
+    const context = await model.createContext({contextSize: sampling.maxContext});
     const session = new LlamaChatSession({contextSequence: context.getSequence()});
 
     return {

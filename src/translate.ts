@@ -1,5 +1,5 @@
 /**
- * CLI: translates an AsciiDoc file from German to US English with a local Hy-MT2 model.
+ * CLI: translates an AsciiDoc file from German to US English with a local Hy-MT model.
  * The actual work is done by TranslateServer (translate.server.ts).
  *
  * Usage:
