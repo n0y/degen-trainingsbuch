@@ -9,19 +9,19 @@
  *
  * - The model is loaded lazily on the first translation and reused for all following files.
  * - The model is downloaded once and cached in ./tmp/translate/<modelname>.
- * - The output file is written continuously while translating, and every translated paragraph is stored in
- *   ./tmp/translate/<modelname>/cache.json. After an abort or a crash, translate again to continue;
- *   unchanged paragraphs are taken from the cache. Use noCache to translate everything again.
+ * - The output file is written continuously while translating. There is no paragraph cache: translating a file
+ *   again starts from the beginning.
  * - Glossary lines look like `* Fintenfisch -> Parrykeet`.
+ * - Every paragraph is translated with context: a background text (default DEFAULT_BACKGROUND, can be set per file with
+ *   the AsciiDoc attribute `:translate-background: <text>`), the translated heading of the current section and the
+ *   translation of the previous paragraph. The `:translate-background:` line itself is copied unchanged.
  * - Markup that must not be touched (include:: lines inside paragraphs, xref targets, URLs, hard line breaks ` +`)
  *   is replaced by numbered markers (§1§) before translation and restored afterwards. If the model loses or
  *   duplicates a marker, the paragraph is retried and finally kept in German (with a warning).
  */
-import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
-const CACHE_VERSION = "1"; // bump when the prompt or the marker handling changes in a way that invalidates old translations
 const SAVE_INTERVAL_MS = 3000;
 
 /**
@@ -38,6 +38,13 @@ export enum TranslationModel {
 export const DEFAULT_MODEL = TranslationModel.FAST;
 export const DEFAULT_GLOSSARY = "repository/de-en.glossarry.adoc";
 const TARGET_LANGUAGE = "American English";
+/** Used when a file has no ":translate-background:" attribute. */
+export const DEFAULT_BACKGROUND =
+    "Optimistic, Athlete Centric, Coach-Sceptic, exact on science, Hands-On, General Sports terms, " +
+    "Epee Fencing terms, sports training terms, Ecological Dynamics, DST, CLA, Differential Learning, RLD, Nonlinear Pedagogy, " +
+    "Simplification by Constraints, Embodied Cognition, Direct Learning";
+const BACKGROUND_ATTRIBUTE = /^:translate-background:[ \t]*(.*?)[ \t]*$/m;
+const MAX_CONTEXT_CHARS = 600; // limit for the previous paragraph that is given as context
 
 interface Sampling {
     topP: number; // 1 = disabled
@@ -116,8 +123,6 @@ export interface TranslateServerOptions {
     glossary?: string;
     /** Number of attempts per paragraph. */
     retries?: number;
-    /** Disable the persistent paragraph cache. */
-    noCache?: boolean;
 }
 
 export interface TranslateFileOptions {
@@ -127,7 +132,6 @@ export interface TranslateFileOptions {
 
 export interface TranslateResult {
     translated: number;
-    fromCache: number;
     failed: number;
     remaining: number;
     interrupted: boolean;
@@ -379,7 +383,27 @@ function renderOriginal(unit: Unit): string {
 // Prompt
 // ---------------------------------------------------------------------------------------------------------------------
 
-function buildPrompt(unit: Unit, glossary: GlossaryEntry[]): string {
+/** Context that is given to the model together with a paragraph. */
+interface TranslationContext {
+    /** What the book is about; can be set per file with ":translate-background:". */
+    background: string;
+    /** Translated heading of the current section. */
+    section?: string;
+    /** Translation of the previous paragraph. */
+    previous?: string;
+}
+
+/** Removes the markers so that a translated paragraph can be shown to the model as plain context. */
+function contextText(translated: string): string {
+    const plain = translated.replace(/§\s*\d+\s*§/g, " ").replace(/\s+/g, " ").trim();
+    return plain.length > MAX_CONTEXT_CHARS ? `…${plain.slice(-MAX_CONTEXT_CHARS)}` : plain;
+}
+
+function isHeading(unit: Unit): boolean {
+    return /^=+\s+$/.test(unit.prefix);
+}
+
+function buildPrompt(unit: Unit, glossary: GlossaryEntry[], context: TranslationContext): string {
     const relevant = glossaryFor(unit.text, glossary);
     const parts: string[] = [];
     if (relevant.length > 0) {
@@ -387,7 +411,12 @@ function buildPrompt(unit: Unit, glossary: GlossaryEntry[]): string {
         for (const entry of relevant) parts.push(`${entry.source} translates to ${entry.target}`);
         parts.push("");
     }
-    let instruction = `Translate the following text into ${TARGET_LANGUAGE}. Note that you must ONLY output the translated result without any additional explanation.`;
+    parts.push("[Background Information]");
+    parts.push(context.background);
+    if (context.section) parts.push(`Current section: ${context.section}`);
+    if (context.previous) parts.push(`The previous paragraph has already been translated as follows (context only, do not output it): ${context.previous}`);
+    parts.push("");
+    let instruction = `Please translate the following text into ${TARGET_LANGUAGE}, taking the provided background information into consideration. Note that you must ONLY output the translated result of the text below without any additional explanation.`;
     instruction += " The text is AsciiDoc: keep the markup characters (*bold*, _italic_, `monospace`) around the same words.";
     if (unit.tokens.length > 0) {
         instruction += " Keep every marker of the form §<number>§ exactly as it is, exactly once each, at the matching place in the sentence. Do not translate, remove, merge or renumber the markers.";
@@ -403,44 +432,8 @@ function cleanAnswer(answer: string): string {
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
-// Cache and files
+// Files
 // ---------------------------------------------------------------------------------------------------------------------
-
-/** Persistent paragraph cache so that an aborted run can be continued and unchanged paragraphs are never translated twice. */
-class TranslationCache {
-    private entries: Record<string, string> = {};
-    private dirty = false;
-
-    constructor(private readonly file: string, private readonly enabled: boolean) {
-        if (enabled && fs.existsSync(file)) {
-            try {
-                this.entries = JSON.parse(fs.readFileSync(file, "utf8"));
-            } catch {
-                console.warn(`WARN: cache ${file} is unreadable and will be rebuilt.`);
-            }
-        }
-    }
-
-    get size(): number {
-        return Object.keys(this.entries).length;
-    }
-
-    get(key: string): string | undefined {
-        return this.enabled ? this.entries[key] : undefined;
-    }
-
-    set(key: string, value: string): void {
-        if (!this.enabled) return;
-        this.entries[key] = value;
-        this.dirty = true;
-    }
-
-    save(): void {
-        if (!this.enabled || !this.dirty) return;
-        writeFileAtomic(this.file, JSON.stringify(this.entries, null, 1));
-        this.dirty = false;
-    }
-}
 
 function writeFileAtomic(file: string, content: string): void {
     fs.mkdirSync(path.dirname(path.resolve(file)), {recursive: true});
@@ -465,7 +458,7 @@ async function loadModel(modelUri: TranslationModel): Promise<LoadedModel> {
     fs.mkdirSync(directory, {recursive: true});
 
     console.log(`Model: ${modelUri}`);
-    console.log(`Cache: ${directory}`);
+    console.log(`Models: ${directory}`);
     const modelPath = await resolveModelFile(modelUri, directory);
 
     const llama = await getLlama();
@@ -510,7 +503,6 @@ export class TranslateServer {
     readonly retries: number;
 
     private readonly glossary: GlossaryEntry[];
-    private readonly cache: TranslationCache;
     private loaded: Promise<LoadedModel> | undefined;
     private interrupted = false;
 
@@ -519,12 +511,10 @@ export class TranslateServer {
         this.modelName = modelDirectoryName(this.modelUri);
         this.retries = options.retries ?? TEMPERATURES.length;
         this.glossary = loadGlossary(options.glossary ?? DEFAULT_GLOSSARY);
-        this.cache = new TranslationCache(path.resolve("tmp", "translate", this.modelName, "cache.json"), !options.noCache);
         console.log(`Glossary: ${this.glossary.length} entries`);
-        console.log(`Cache:    ${options.noCache ? "disabled" : `${this.cache.size} stored paragraphs`}`);
     }
 
-    /** Asks the running translation to stop after the current paragraph. Output and cache are saved. */
+    /** Asks the running translation to stop after the current paragraph. The output is saved. */
     interrupt(): void {
         this.interrupted = true;
     }
@@ -576,10 +566,13 @@ export class TranslateServer {
         console.log(`Output:   ${dest}`);
         console.log(`Units:    ${units.length} to translate`);
 
+        const fileBackground = text.match(BACKGROUND_ATTRIBUTE)?.[1];
+        console.log(`Context:  ${fileBackground ? "background from :translate-background:" : "default background"}`);
+        const context: TranslationContext = {background: fileBackground || DEFAULT_BACKGROUND};
+
         const {translate} = await this.model();
         const translations = new Map<Unit, string>();
         let translatedNow = 0;
-        let fromCache = 0;
         let failed = 0;
         const started = Date.now();
 
@@ -591,11 +584,10 @@ export class TranslateServer {
                     return translated === undefined ? renderOriginal(chunk) : renderUnit(chunk, translated);
                 })
                 .join("\n");
-        // Writes the current state (translated paragraphs + German rest) to the output file and saves the cache.
+        // Writes the current state (translated paragraphs + German rest) to the output file.
         let lastSave = 0;
         const save = (force: boolean) => {
             if (!force && Date.now() - lastSave < SAVE_INTERVAL_MS) return;
-            this.cache.save();
             writeFileAtomic(dest, renderAll());
             lastSave = Date.now();
         };
@@ -605,16 +597,17 @@ export class TranslateServer {
             for (const unit of units) {
                 if (this.interrupted || done >= limit) break;
                 done++;
-                const result = await this.translateUnit(unit, translate);
-                if (result.text === undefined) {
+                const text = await this.translateUnit(unit, translate, context);
+                if (text === undefined) {
                     failed++;
                     console.warn(`WARN: line ${unit.line}: markers lost or answer implausible after ${this.retries} attempts, kept German text.`);
                 } else {
-                    translations.set(unit, result.text);
-                    if (result.cached) fromCache++;
-                    else translatedNow++;
+                    translations.set(unit, text);
+                    translatedNow++;
+                    context.previous = contextText(text);
+                    if (isHeading(unit)) context.section = context.previous;
                 }
-                console.log(`[${done}/${units.length}] line ${unit.line}${result.cached ? " (cached)" : ""}`);
+                console.log(`[${done}/${units.length}] line ${unit.line}`);
                 save(false);
             }
         } finally {
@@ -624,10 +617,10 @@ export class TranslateServer {
         const seconds = Math.round((Date.now() - started) / 1000);
         const remaining = units.length - translations.size - failed;
         console.log(
-            `${this.interrupted ? "Stopped" : "Done"} after ${seconds}s: ${translatedNow} translated, ${fromCache} from cache, ${failed} kept in German` +
+            `${this.interrupted ? "Stopped" : "Done"} after ${seconds}s: ${translatedNow} translated, ${failed} kept in German` +
             `${remaining > 0 ? `, ${remaining} not yet translated` : ""}. Written to ${dest}`,
         );
-        return {translated: translatedNow, fromCache, failed, remaining, interrupted: this.interrupted};
+        return {translated: translatedNow, failed, remaining, interrupted: this.interrupted};
     }
 
     private model(): Promise<LoadedModel> {
@@ -638,23 +631,14 @@ export class TranslateServer {
         return this.loaded;
     }
 
-    private async translateUnit(unit: Unit, translate: Translator): Promise<{text: string | undefined; cached: boolean}> {
-        const prompt = buildPrompt(unit, this.glossary);
-        // The prompt contains text, markers and the glossary entries that apply, so it identifies a translation completely.
-        const key = crypto.createHash("sha256").update([CACHE_VERSION, this.modelName, TARGET_LANGUAGE, prompt].join("\0")).digest("hex");
-        const hit = this.cache.get(key);
-        if (hit !== undefined && markersMatch(unit, hit)) return {text: hit, cached: true};
-
+    private async translateUnit(unit: Unit, translate: Translator, context: TranslationContext): Promise<string | undefined> {
+        const prompt = buildPrompt(unit, this.glossary, context);
         for (let attempt = 0; attempt < this.retries; attempt++) {
             const temperature = TEMPERATURES[Math.min(attempt, TEMPERATURES.length - 1)];
             const answer = cleanAnswer(await translate(prompt, temperature));
             const plausibleLength = answer.length > 0 && answer.length < unit.text.length * 4 + 40;
-            if (plausibleLength && markersMatch(unit, answer)) {
-                const text = enforceGlossary(answer, this.glossary);
-                this.cache.set(key, text);
-                return {text, cached: false};
-            }
+            if (plausibleLength && markersMatch(unit, answer)) return enforceGlossary(answer, this.glossary);
         }
-        return {text: undefined, cached: false};
+        return undefined;
     }
 }

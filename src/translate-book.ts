@@ -2,7 +2,7 @@
  * Creates a translated copy of the book: repository/modules/ROOT -> repository/modules/parrykeet.
  *
  * Usage:
- *   npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--no-cache]
+ *   npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>]
  *
  * - The directory structure is kept.
  * - Files that are not .adoc are copied.
@@ -11,7 +11,7 @@
  * - A target file is only written if it does not exist yet or is older than its source file. --force always writes.
  * - Translations are written to "<target>.part" first and renamed when done. A file that is incomplete (interrupted,
  *   or paragraphs that could not be translated) is given an old timestamp, so the next run picks it up again
- *   (already translated paragraphs come from the cache).
+ *   (the whole file is translated again).
  * - The model is only loaded when at least one file really has to be translated.
  */
 import fs from "node:fs";
@@ -28,11 +28,10 @@ interface Options {
     model: TranslationModel;
     glossary: string;
     retries: number;
-    noCache: boolean;
 }
 
 function parseArgs(argv: string[]): Options {
-    const opts: Options = {force: false, model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length, noCache: false};
+    const opts: Options = {force: false, model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length};
     for (let i = 0; i < argv.length; i++) {
         const arg = argv[i];
         const next = () => {
@@ -44,8 +43,7 @@ function parseArgs(argv: string[]): Options {
         else if (arg === "--model") opts.model = parseTranslationModel(next());
         else if (arg === "--glossary") opts.glossary = next();
         else if (arg === "--retries") opts.retries = Math.max(1, Number(next()));
-        else if (arg === "--no-cache") opts.noCache = true;
-        else throw new Error(`Unknown argument ${arg}\nUsage: npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--no-cache]`);
+        else throw new Error(`Unknown argument ${arg}\nUsage: npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>]`);
     }
     return opts;
 }
@@ -83,7 +81,7 @@ async function main() {
     const options = parseArgs(process.argv.slice(2));
     if (!fs.existsSync(SOURCE_DIR)) throw new Error(`Source directory ${SOURCE_DIR} not found. Run this script from the repository root.`);
 
-    const server = new TranslateServer({model: options.model, glossary: options.glossary, retries: options.retries, noCache: options.noCache});
+    const server = new TranslateServer({model: options.model, glossary: options.glossary, retries: options.retries});
     let interrupted = false;
     process.on("SIGINT", () => {
         if (interrupted) process.exit(130);

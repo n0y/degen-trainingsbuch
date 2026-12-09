@@ -4,9 +4,9 @@
  *
  * Usage:
  *   npm run translate -- <input.adoc> <output.adoc> [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>]
- *                         [--retries <n>] [--limit <n>] [--dry-run] [--no-cache]
+ *                         [--retries <n>] [--limit <n>] [--dry-run]
  *
- * After an abort (Ctrl+C) or a crash, run the same command again to continue; unchanged paragraphs are taken from the cache.
+ * An aborted run (Ctrl+C) keeps the paragraphs translated so far in the output file; running the command again starts from the beginning.
  */
 import {DEFAULT_GLOSSARY, DEFAULT_MODEL, parseTranslationModel, TEMPERATURES, TranslateServer, TranslationModel} from "./translate.server";
 
@@ -18,12 +18,11 @@ interface Options {
     retries: number;
     limit: number;
     dryRun: boolean;
-    noCache: boolean;
 }
 
 function parseArgs(argv: string[]): Options {
     const positional: string[] = [];
-    const opts = {model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length, limit: Infinity, dryRun: false, noCache: false};
+    const opts = {model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length, limit: Infinity, dryRun: false};
     for (let i = 0; i < argv.length; i++) {
         const arg = argv[i];
         const next = () => {
@@ -36,19 +35,18 @@ function parseArgs(argv: string[]): Options {
         else if (arg === "--retries") opts.retries = Math.max(1, Number(next()));
         else if (arg === "--limit") opts.limit = Number(next());
         else if (arg === "--dry-run") opts.dryRun = true;
-        else if (arg === "--no-cache") opts.noCache = true;
         else if (arg.startsWith("--")) throw new Error(`Unknown option ${arg}`);
         else positional.push(arg);
     }
     if (positional.length !== 2) {
-        throw new Error("Usage: npm run translate -- <input.adoc> <output.adoc> [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--limit <n>] [--dry-run] [--no-cache]");
+        throw new Error("Usage: npm run translate -- <input.adoc> <output.adoc> [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--limit <n>] [--dry-run]");
     }
     return {input: positional[0], output: positional[1], ...opts};
 }
 
 async function main() {
     const options = parseArgs(process.argv.slice(2));
-    const server = new TranslateServer({model: options.model, glossary: options.glossary, retries: options.retries, noCache: options.noCache});
+    const server = new TranslateServer({model: options.model, glossary: options.glossary, retries: options.retries});
 
     if (options.dryRun) {
         if (!server.dryRun(options.input)) process.exitCode = 1;
