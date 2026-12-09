@@ -1,7 +1,0 @@
-* Fintenfisch -> Parrykeet
-* fintenfisch.de -> parrykeet.org
-* einschleifen -> grind in
-* Fußtreffer -> toe touch
-* Treffer (Kontext Fechtaktion): touch
-* Schritt vorwärts -> Advance
-* Mensurdisruption -> Braking Distance

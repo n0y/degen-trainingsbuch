@@ -22,16 +22,22 @@ const CACHE_VERSION = "1"; // bump when the prompt or the marker handling change
 const SAVE_INTERVAL_MS = 3000;
 
 // The 1.25-bit file (hf:tencent/Hy-MT2-1.8B-1.25bit-GGUF/Hy-MT2-1.8B-1.25Bit.gguf) needs a custom llama.cpp kernel and does not load here.
-const DEFAULT_MODEL = "hf:tencent/Hy-MT2-1.8B-GGUF/Hy-MT2-1.8B-Q4_K_M.gguf";
-// "hf:tencent/Hy-MT2-7B-GGUF/HY-MT2-7B-Q8_0.gguf"
-//  hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q3_K_S.gguf
-//  hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q6_K.gguf
+// const DEFAULT_MODEL = "hf:tencent/Hy-MT2-1.8B-GGUF/Hy-MT2-1.8B-Q4_K_M.gguf";
+// const DEFAULT_MODEL = "hf:tencent/Hy-MT2-7B-GGUF/HY-MT2-7B-Q8_0.gguf";
+// const DEFAULT_MODEL = "hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q3_K_S.gguf";
+// const DEFAULT_MODEL = "hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q6_K.gguf";
+
+// Sampling parameters recommended by the model card for the 1.8B and 7B models.
+// const SAMPLING = {topP: 0.6, topK: 20, repeatPenalty: 1.05, maxTokens: 4096};
+
+const DEFAULT_MODEL = "hf:mradermacher/Hy-MT2-30B-A3B-GGUF/Hy-MT2-30B-A3B.Q8_0.gguf";
+// Sampling parameters recommended by the model card for the 30B-A3B models
+const SAMPLING = {topP: 1.0, topK: -1, repeatPenalty: 1.00, maxTokens: 4096};
+
 const FALLBACK_MODEL = DEFAULT_MODEL;
 const DEFAULT_GLOSSARY = "repository/de-en.glossarry.adoc";
 const TARGET_LANGUAGE = "American English";
 
-// Sampling parameters recommended by the model card for the 1.8B and 7B models.
-const SAMPLING = {topP: 0.6, topK: 20, repeatPenalty: 1.05, maxTokens: 4096};
 const TEMPERATURES = [0.7, 0.3, 0];
 
 // ---------------------------------------------------------------------------------------------------------------------
