@@ -37,7 +37,6 @@
     "build": "run-s build:clean build:generate:* build:antora",
     "translate": "tsx src/translate.ts",
     "translate:book": "tsx src/translate-book.ts",
-    "translate:tlg": "tsx src/translate-tlg.ts",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook.yml' --exclude-path .gitignore -i -- npm run build"
   },
   "repository": {

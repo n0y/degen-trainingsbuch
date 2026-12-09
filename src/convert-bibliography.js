@@ -7,7 +7,7 @@ const targetDirectory = path.join(process.cwd(), 'repository', 'modules', 'ROOT'
 const fileContent = fs.readFileSync(path.join(process.cwd(), 'repository/modules/ROOT/literatur.bib'));
 const cite = new Cite().set(parse(fileContent.toString()));
 
-let cites = ':translation-hint: never\n';
+let cites = ':translate-hint: never\n';
 
 for (var singleCitation of cite) {
     const singleCite = new Cite(singleCitation);
