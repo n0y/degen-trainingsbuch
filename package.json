@@ -12,13 +12,10 @@
     "@citation-js/plugin-isbn": "0.5.0",
     "@citation-js/plugin-pubmed": "0.4.0",
     "@djencks/asciidoctor-mathjax": "0.0.9",
-    "@types/node": "^26.6.11",
     "citation-js": "0.9.0",
-    "node-llama-cpp": "3.22.4",
     "npm-run-all2": "9.1.0",
     "onchange": "7.1.0",
-    "rimraf": "6.1.4",
-    "tsx": "^4.23.15"
+    "rimraf": "6.1.4"
   },
   "overrides": {
     "vinyl-fs": {
@@ -32,8 +29,6 @@
     "build:generate:practice-pages": "node src/create-practice-pages.js",
     "build:antora": "antora antora-playbook.yml",
     "build": "run-s build:clean build:generate:* build:antora",
-    "translate": "tsx src/translate.ts",
-    "translate:tlg": "tsx src/translate-tlg.ts",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook.yml' --exclude-path .gitignore -i -- npm run build"
   },
   "repository": {
@@ -46,10 +41,5 @@
     "url": "https://github.com/n0y/degen-trainingsbuch/issues"
   },
   "homepage": "https://www.fintenfisch.de",
-  "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9",
-  "allowScripts": {
-    "citation-js@0.9.0": true,
-    "esbuild@0.28.2": true,
-    "node-llama-cpp@3.22.4": true
-  }
+  "packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369"
 }
