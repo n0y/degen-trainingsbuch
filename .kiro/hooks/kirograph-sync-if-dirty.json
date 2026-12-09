@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "KiroGraph Sync on Agent Stop",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "npx kirograph sync --quiet --background >nul 2>&1 || exit /b 0"
+      }
+    }
+  ]
+}

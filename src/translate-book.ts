@@ -1,0 +1,141 @@
+/**
+ * Creates a translated copy of the book: repository/modules/ROOT -> repository/modules/parrykeet.
+ *
+ * Usage:
+ *   npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--no-cache]
+ *
+ * - The directory structure is kept.
+ * - Files that are not .adoc are copied.
+ * - .adoc files containing the line ":translate-hint: never" (e.g. the bibliography) are copied.
+ * - All other .adoc files are translated with TranslateServer.
+ * - A target file is only written if it does not exist yet or is older than its source file. --force always writes.
+ * - Translations are written to "<target>.part" first and renamed when done. A file that is incomplete (interrupted,
+ *   or paragraphs that could not be translated) is given an old timestamp, so the next run picks it up again
+ *   (already translated paragraphs come from the cache).
+ * - The model is only loaded when at least one file really has to be translated.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import {DEFAULT_GLOSSARY, DEFAULT_MODEL, parseTranslationModel, TEMPERATURES, TranslateServer, TranslationModel} from "./translate.server";
+
+const SOURCE_DIR = path.join("repository", "modules", "ROOT");
+const TARGET_DIR = path.join("repository", "modules", "parrykeet");
+const NEVER_TRANSLATE = /^:translate-hint:[ \t]*never[ \t]*$/m;
+const PART_SUFFIX = ".part";
+
+interface Options {
+    force: boolean;
+    model: TranslationModel;
+    glossary: string;
+    retries: number;
+    noCache: boolean;
+}
+
+function parseArgs(argv: string[]): Options {
+    const opts: Options = {force: false, model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length, noCache: false};
+    for (let i = 0; i < argv.length; i++) {
+        const arg = argv[i];
+        const next = () => {
+            const value = argv[++i];
+            if (value === undefined) throw new Error(`Missing value for ${arg}`);
+            return value;
+        };
+        if (arg === "--force") opts.force = true;
+        else if (arg === "--model") opts.model = parseTranslationModel(next());
+        else if (arg === "--glossary") opts.glossary = next();
+        else if (arg === "--retries") opts.retries = Math.max(1, Number(next()));
+        else if (arg === "--no-cache") opts.noCache = true;
+        else throw new Error(`Unknown argument ${arg}\nUsage: npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--no-cache]`);
+    }
+    return opts;
+}
+
+/** All files below a directory (relative paths), sorted. */
+function listFiles(root: string, relative = ""): string[] {
+    const entries = fs.readdirSync(path.join(root, relative), {withFileTypes: true});
+    const files: string[] = [];
+    for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name))) {
+        const entryPath = path.join(relative, entry.name);
+        if (entry.isDirectory()) files.push(...listFiles(root, entryPath));
+        else if (entry.isFile()) files.push(entryPath);
+    }
+    return files;
+}
+
+/** True if the target has to be (re)written. */
+function isOutdated(source: string, target: string, force: boolean): boolean {
+    if (force || !fs.existsSync(target)) return true;
+    return fs.statSync(target).mtimeMs < fs.statSync(source).mtimeMs;
+}
+
+function copyFile(source: string, target: string): void {
+    fs.mkdirSync(path.dirname(target), {recursive: true});
+    fs.copyFileSync(source, target);
+}
+
+/** Makes sure the next run treats the file as outdated. */
+function markStale(target: string): void {
+    const epoch = new Date(0);
+    fs.utimesSync(target, epoch, epoch);
+}
+
+async function main() {
+    const options = parseArgs(process.argv.slice(2));
+    if (!fs.existsSync(SOURCE_DIR)) throw new Error(`Source directory ${SOURCE_DIR} not found. Run this script from the repository root.`);
+
+    const server = new TranslateServer({model: options.model, glossary: options.glossary, retries: options.retries, noCache: options.noCache});
+    let interrupted = false;
+    process.on("SIGINT", () => {
+        if (interrupted) process.exit(130);
+        interrupted = true;
+        console.log("\nInterrupted: finishing the current paragraph, then saving. Press Ctrl+C again to quit immediately.");
+        server.interrupt();
+    });
+
+    const counts = {copied: 0, translated: 0, incomplete: 0, skipped: 0};
+    try {
+        for (const file of listFiles(SOURCE_DIR)) {
+            if (interrupted) break;
+            const source = path.join(SOURCE_DIR, file);
+            const target = path.join(TARGET_DIR, file);
+
+            if (!isOutdated(source, target, options.force)) {
+                counts.skipped++;
+                continue;
+            }
+            const isAdoc = path.extname(file).toLowerCase() === ".adoc";
+            if (!isAdoc || NEVER_TRANSLATE.test(fs.readFileSync(source, "utf8"))) {
+                console.log(`Copy:      ${file}`);
+                copyFile(source, target);
+                counts.copied++;
+                continue;
+            }
+
+            console.log(`Translate: ${file}`);
+            const partial = target + PART_SUFFIX;
+            fs.mkdirSync(path.dirname(target), {recursive: true});
+            const result = await server.translateFile(source, partial);
+            fs.renameSync(partial, target);
+            if (result.interrupted || result.failed > 0 || result.remaining > 0) {
+                markStale(target);
+                counts.incomplete++;
+            } else {
+                counts.translated++;
+            }
+        }
+    } finally {
+        await server.dispose();
+    }
+
+    console.log(
+        `\n${interrupted ? "Stopped" : "Done"}: ${counts.translated} translated, ${counts.copied} copied, ${counts.skipped} up to date` +
+        `${counts.incomplete > 0 ? `, ${counts.incomplete} incomplete (will be retried on the next run)` : ""}.`,
+    );
+    if (interrupted) process.exitCode = 130;
+    else if (counts.incomplete > 0) process.exitCode = 1;
+}
+
+main().catch((error) => {
+    console.error(error instanceof Error ? error.message : error);
+    process.exit(1);
+});

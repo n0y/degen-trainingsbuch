@@ -20,6 +20,9 @@
     "rimraf": "6.1.4",
     "tsx": "^4.23.15"
   },
+  "optionalDependencies": {
+    "kirograph": "^1.6.4"
+  },
   "overrides": {
     "vinyl-fs": {
       "glob-stream": "~7.0"
@@ -33,6 +36,7 @@
     "build:antora": "antora antora-playbook.yml",
     "build": "run-s build:clean build:generate:* build:antora",
     "translate": "tsx src/translate.ts",
+    "translate:book": "tsx src/translate-book.ts",
     "translate:tlg": "tsx src/translate-tlg.ts",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook.yml' --exclude-path .gitignore -i -- npm run build"
   },
@@ -50,6 +54,27 @@
   "allowScripts": {
     "citation-js@0.9.0": true,
     "esbuild@0.28.2": true,
-    "node-llama-cpp@3.22.4": true
+    "node-llama-cpp@3.22.4": true,
+    "onnxruntime-node@1.30.0": true,
+    "protobufjs@7.6.6": true,
+    "@ast-grep/lang-bash@0.0.8": true,
+    "@ast-grep/lang-cpp@0.0.6": true,
+    "@ast-grep/lang-c@0.0.6": true,
+    "@ast-grep/lang-csharp@0.0.6": true,
+    "@ast-grep/lang-dart@0.0.7": true,
+    "@ast-grep/lang-haskell@0.0.7": true,
+    "@ast-grep/lang-elixir@0.0.7": true,
+    "@ast-grep/lang-java@0.0.7": true,
+    "@ast-grep/lang-go@0.0.6": true,
+    "@ast-grep/lang-php@0.0.7": true,
+    "@ast-grep/lang-kotlin@0.0.7": true,
+    "@ast-grep/lang-lua@0.0.7": true,
+    "@ast-grep/lang-rust@0.0.7": true,
+    "@ast-grep/lang-scala@0.0.7": true,
+    "@ast-grep/lang-python@0.0.6": true,
+    "@ast-grep/lang-swift@0.0.8": true,
+    "@ast-grep/lang-ruby@0.0.7": true,
+    "better-sqlite3@13.2.0": true,
+    "qdrant-local@0.0.0-beta.4": true
   }
 }
