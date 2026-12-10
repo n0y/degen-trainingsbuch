@@ -1,0 +1,5 @@
+= Lessons, Exercises, Training Plans
+:description: Efficient training of technical skills in epee fencing. Fundamentals, lessons, partner exercises.
+:keywords: Fencing, Epee Fencing, Training, Combat Sport, Technique, Lessons, Partner Exercises, Training Plans
+
+include::practices/gen-practices.adoc[]

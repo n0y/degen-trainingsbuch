@@ -1,0 +1,77 @@
+[[foundations-classical-training-methods]]
+== Classical Training Methods
+
+The foundation for traditional teaching and learning in clubs and schools consists of three types of models: (1) learning models, (2) teaching models, (3) movement models.
+
+Essential learning models are according to
+include::partial$gen/bibliography.adoc[tags=schermer_lernen_2013]
+
+[loweralpha]
+. Learning through contiguity, or classical conditioning according to Pavlov and Guthrie from the early days of the learning psychology.
+. Learning through reinforcement/operant conditioning according to Thorndike, Hull, Skinner
+. Learning by observation
+include::partial$gen/bibliography.adoc[tags=bandura_social_1986]
+. Learning by Insight, Making Movement Conscious
+include::partial$gen/bibliography.adoc[tags=kuhler_intelligenzpufungen_1973]
+
+Essential teaching methods are according to
+include::partial$gen/bibliography.adoc[tags=fetz_allgemeine_1976]
+[loweralpha]
+. Methodical Series (motor, conditional, game series)
+. Inductive–Deductive Instructional Concepts with Analytical/Synthetic Implementation Approaches
+
+Fundamental movement models are according to
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+
+[loweralpha]
+. Open-Loop model per
+include::partial$gen/bibliography.adoc[tags=lashley_accuracy_1917]
+(for example, during an attack with a fléche)
+. Closed-Loop model per
+include::partial$gen/bibliography.adoc[tags=adams_closed-loop_1971]
+(for example, during mensur play)
+. Schematheoretical model according to
+include::partial$gen/bibliography.adoc[tags=schmidt_schema_1975]
+and
+include::partial$gen/bibliography.adoc[tags=roth_wie_1998]
+
+== Problems and Contradictions of Classical Training Theory
+
+In most clubs we're familiar with, instruction usually doesn't follow a fixed model—instead, there's a blending of approaches. Intuitively—and with success—coaches, drawing on learning by modeling, specify target techniques and try to bring their students, through classical and operant conditioning, as close as possible to their own or an adopted technical ideal.
+
+// TODO: Konzepte wie „adaptive Expertise“ (Hatano & Inagaki) oder „ecological dynamics“ könnten diesen Punkt differenzierter einordnen
+
+Exploratory methods ("trial and error") are also sometimes used as a method. But all too often, the goal is for the expected target technique to finally be found and applied. Students do occasionally come up with their own techniques, which may even be better suited to their individual conditions; however, these techniques are often ignored as mistakes.
+
+// TODO: Bezug zur "funktionalen Variabilität"?
+
+Here, the prescribed ideal/target technique is often problematic: sometimes it's outdated, often self-contradictory, and in any case not adapted to the individuality of the students. Nevertheless, following the principle of correspondence
+include::partial$gen/bibliography.adoc[tags=djackov_steuerung_1977]
+, the students are supposed to iteratively approach the "correct" solutions, which are to be encompassed with a high number of repetitions
+include::partial$gen/bibliography.adoc[tags=martin_handbuch_2001]
+.
+
+It should be noted that innovative developments in sport typically occur when coaches and athletes do not orient themselves by them but instead rethink or re-experiment with technique and tactics in a new context. An example is the attack with Fléche: thanks to modern protective equipment, it became practicable without danger, but it took years for it to be incorporated into the standard repertoire of epee fencing.
+
+The problem with ideal/target techniques includes, among other things, the non-repeatability of identical movements
+include::partial$gen/bibliography.adoc[tags=hatze_motion_1986]
+: even the best athletes are unable to perform even simple movements exactly the same way. They are always adapted to the variable environment.
+
+Learning a motor skill fundamentally always means that a change in muscle control is necessary—a change that occurs in the brain and brings about a change at at least one of these sites: the upper motor neuron (UMN), the central pattern generator (CPG), or the lower motor neuron (LMN). This change is already the learning that has taken place.
+
+// TODO: hier wäre eine Abbildung wundervoll! Alternativ: eine Info-Box?
+
+By now, it's well researched how these neuroplastic changes come about: errors. A learning process always depends on learners making an error, which, via feedback, leads to adjustments in the brain's plastic structure. To put it plainly: without errors, learning is impossible
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+.
+
+Accordingly, there are newer teaching and learning methods that place variability at the center. Examples include the system-dynamics approach (self-organization according to
+include::partial$gen/bibliography.adoc[tags=haken_theoretical_1985]
+) and self-stabilization according to
+include::partial$gen/bibliography.adoc[tags=wagner_stabilizing_2003]
+.
+. In both cases, fluctuations are part of the theory.
+
+Another problem is the coupling of movement to the executing system—that is, the individuality of movement execution.
+
+In sports practice, although it's repeatedly said that individuality should be accepted as a deviation from the norm, in practice it takes the intuition of successful coaches and athletes to actually implement this tolerance—because classical training theory doesn't provide adequate methodology for it.

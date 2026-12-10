@@ -1,0 +1,5 @@
+name: parrykeet-org
+title: Degen Training Book
+version: HEAD
+nav:
+  - modules/ROOT/nav.adoc

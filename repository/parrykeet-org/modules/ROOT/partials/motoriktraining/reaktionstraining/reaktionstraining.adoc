@@ -1,0 +1,66 @@
+= Reaction Training
+
+To perform a targeted reaction, the following steps are required
+include::partial$gen/bibliography.adoc[tags=klebelsberg_verkehrspsychologie_1982]
+:
+
+[cols="3,1"]
+|===
+|Transmission Path |Time
+
+|Stimulus reception in the receptor | 1 - 40ms
+|Transmission to the cortex | 1 - 100ms
+|Central processes | 70 - 300ms
+|Efferent transmission | 10 - 20ms
+|Muscle latency | 30 - 70ms
+|===
+
+The _central processes_ are accessible to reaction training; muscle latency can be improved through speed training. All other factors are not accessible to training.
+
+Reaction times occur in two types after
+include::partial$gen/bibliography.adoc[tags=trueman_choice_2012]
+:
+
+* as a *Simple Reaction* (_Simple Reaction_), in which only one possible stimulus can occur, and that stimulus must be responded to with exactly one response.
+* as a *Choice Reaction* (_Choice Reaction_), in which there are multiple possible stimuli, all of which potentially require a different response.
+
+The _simple reaction_ is predetermined by genetics, body composition, and anthropometry and cannot be significantly improved
+include::partial$gen/bibliography.adoc[tags=brisswalter_influence_1997]
+. Here, only the muscle latency period can be improved through speed training. Therefore, training for simple reaction isn't worthwhile.
+
+The _choice reaction_ is fairly trainable in fencing.
+
+Reaction time depends directly on the number of choices. From
+include::partial$gen/bibliography.adoc[tags=klebelsberg_verkehrspsychologie_1982]
+:
+
+include::partial$motoriktraining/reaktionstraining/diag-auswahlreaktion.adoc[]
+
+A reaction training session with two options doesn't offer a good return on training effort due to the small improvement that can be achieved. On the other hand, attacks are usually completed within 500-600ms
+include::partial$gen/bibliography.adoc[tags=borysiuk_fleche_2019]
+, which limits the number of possible reactions to four or five.
+
+Training choice reactions trains the _central processes_ and is therefore not merely sport-specific; it even targets the stimuli that occur and the reactions intended for those stimuli precisely. It isn't transferable, which is why general reaction training has no effect on fencing.
+
+*Reaction training in fencing always aims at selecting 3 to 5 possible fencer reactions to corresponding fencing-specific stimuli.*
+
+== Example: 3-Choice Reaction Training
+
+.Organizational form: partner exercise; formation in lane pattern
+
+.Performance
+* A moves freely (steps, jumps) in Sixt; B follows at medium engagement distance
+* At will (about 5 to 15 seconds), B launches a direct attack, to which A responds:
+** At hand: A retreats with two quick steps
+** To the foot or to the thigh: A responds with an Arrêt/thrust to the chest
+** To the body: A responds with a quarte Parrykeet/gliding thrust to the chest
+
+.Variations
+* A in "Lauerstellung"
+* A with blade in octave, seventh, third
+* A moves with large jumps
+* B varies the distance between close and overly far.
+* With mini-weapons
+* on different surfaces (bench, soft gym mats, ...)
+
+.Note The chosen reactions should very soon be determined by the fencer themselves. They are part of the selected individual fencing system. In the partner drill, the fencer should select three to four reactions. They can differ with each pairing.

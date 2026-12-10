@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$motoriktraining/koordinationstraining/motoriktraining-koordinationstraining-bsp2.adoc[]

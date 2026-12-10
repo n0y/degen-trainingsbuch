@@ -1,0 +1,22 @@
+= Training of Body Movements in Fencing
+
+When it comes to training body posture and footwork, in classical fencing theory we quickly run into a fascinating phenomenon: Just open a traditional textbook—say,
+include::partial$gen/bibliography.adoc[tags=barth_fechttraining_2005]
+—and look at the angle-perfect basic stance that's often preached there. Then lift your gaze and watch world-class fencers in competition, and you'll find that this rigid textbook pose practically doesn't exist out in the wild.
+
+Instead, on the piste, we see countless individual "styles." Every athlete—whether they walk or use a wheelchair—comes up with highly varied but functional solutions when it comes to strength, speed, acceleration, posture, and energy expenditure
+include::partial$gen/bibliography.adoc[tags=roi_science_2008]
+.
+
+This isn't a lack of discipline—it's the fundamental principle of ecological dynamics! How someone moves doesn't depend on an abstract ideal form; rather, it depends on their own physical prerequisites (anthropometry), their level of training, and, above all, the concrete, constantly changing situation in the bout—a situation that calls for an adapted solution in a fraction of a second.
+
+Especially in youth development, clinging to a "perfect" technique is utterly absurd. Young athletes are in a constant state of remodeling: levers, body proportions, and force relationships change, almost overnight, due to growth spurts. A movement solution that works brilliantly today might well need to be completely re-tuned tomorrow.
+
+Therefore, the top goal in training body movements must never be the stubborn drilling of a normalized template. Rather, our job as coaches is to impart high functional stability to athletes. We want to create an environment in which they learn to adapt their movements—at any time—in a fluid, robust, and creative way to new, unpredictable situations and to their own bodies.
+
+include::partial$techniktraining/koerperbewegungen/beinarbeit.adoc[leveloffset=+1]
+
+== Parrykeet movements
+
+== Body feints
+

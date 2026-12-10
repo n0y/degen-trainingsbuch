@@ -1,0 +1,112 @@
+= Training Planning
+:description: Simple epee fencing training planning with multiple seasonal highlights. Skills and sample plans.
+:keywords: Fencing, Epee Fencing, Training, Combat Sport, Training Planning, Season Planning
+
+For the structuring and integration of the various training components, we are guided by
+include::partial$gen/bibliography.adoc[tags=ruddock_high-intensity_2021]
+, page 11. In doing so, the training content must be adapted to the training resources and time available.
+
+== Season Planning
+
+A training plan always aims toward a seasonal peak. This peak can vary from athlete to athlete. Most of the time, though, the peaks are so close together that training can still take place as a group. In such cases, compromises must be made.
+
+Despite the focus on a seasonal peak, competitions usually still have to be contested. Then, care must be taken to ensure that no intense strength or speed training takes place during the final 3–4 days before the competition. Additionally, in the last three days before a competition, attention should be paid to consuming carbohydrate-rich food.
+
+
+=== Weeks 1-4: general preparation
+
+.Core Focus Areas
+
+* Fencing technique: Group work / Lesson
+* Sprint Interval Training (possibly on your own)
+* Muscle building (possibly separately)
+* Strength endurance
+
+.Exemplary Training Session
+
+. 15 min short warm-up
+. 15-min footwork (3x3 min, 1-min rest)
+. 30-min partner drill/lesson: opening with wrist down, TBB 1/4/1, 2/4/1, 2/4/2, 2/4/6 as a selection exercise
+. 15-min strength training/muscle building after
+include::partial$gen/bibliography.adoc[tags=kostikiadis_effect_2018]
+, Table 1
+. 30-min simple bouts with a recovery task
+. 15 min for breaks
+
+SIT independently according to the training plan as two additional weekly sessions.
+
+=== Weeks 5-8: Specific Preparation
+
+.Content Highlights
+
+* Fencing technique: Group work / Lesson
+* High-Intensity Interval Training, short intervals (possibly independently)
+* Simple strength training (possibly separate)
+* Training bouts
+
+.Exemplary Training Session
+
+. 15-min warm-up
+. 5-min intensive footwork (3x 1 min, 1 min rest)
+. 30-min partner drill/lesson: engagement work and preparations, stopping attacks, avoidance movements
+. 15-min HIIT Workout, No. 86, Level I from
+include::partial$gen/bibliography.adoc[tags=rey_100_2019]
+. 60-minute training bouts with fencing tasks
+
+Simple strength training, separate in the gym (two sessions per week).
+
+=== Weeks 6-12: Competition Preparation
+
+.Core Focus Areas
+
+* Training bouts
+* Muscle Buffer Training (possibly separate)
+* Fencing Technique: Group Work / Lesson
+* Speed endurance (possibly independently)
+
+.Exemplary Training Session
+
+. 10-min warm-up
+. 30-min Run Bingo, relays, or agility ladder, focusing on Muscle Buffer Training: 6 x 2 min, 3-min rest.
+. 10-min light stretching and coordination exercises
+. 30-min fencing with a fencing task
+. 15-min fencing with time limits
+. 15-min free sparring sessions
+
+Light strength training separately in the gym (1-2 sessions per week).
+
+=== Weeks 13-16: Competition Phase
+
+.Key Content Focuses
+
+* Training bouts
+* Speed endurance (possibly independently)
+* Extensive interval training (possibly independently)
+* Simple strength training (possibly separately)
+
+.Exemplary Training Session
+
+. 10-min warm-up
+. 15-min footwork with a focus on flexibility and reactivity
+. 20-min strength training with long benches (pulling and lifting exercises)
+. 60-min free bouts with a competitive character, additional tasks
+. 15-min stretching
+
+Extensive interval sessions as standalone running units according to the training plan (2-3 sessions per week).
+
+== Exemplary Training Plans
+
+The following training plans were used by the authors. They are intended to serve as a source of ideas for developing your own training sessions.
+
+=== Target group: mixed group of youth, ages 8 to 15
+
+.Duration: 90 minutes
+
+* xref:practices/trainingsplanung/trainingsplaene/90min/2019-20_90-5a.adoc[]
+* xref:practices/trainingsplanung/trainingsplaene/90min/2019-20_90-6a.adoc[]
+* xref:practices/trainingsplanung/trainingsplaene/90min/2019-20_90-7a.adoc[]
+* xref:practices/trainingsplanung/trainingsplaene/90min/2019-20_90-9a.adoc[]
+
+.Duration: 120 minutes
+
+* xref:practices/trainingsplanung/trainingsplaene/120min/2022_2023_120_5a.adoc[]

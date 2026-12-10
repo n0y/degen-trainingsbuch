@@ -1,0 +1,28 @@
+site:
+  title: Degen Training Book by Parrykeet
+  start_page: parrykeet-org::index.adoc
+  url: https://www.parrykeet.org
+  robots: allow
+  keys:
+    repositoryUrl: https://github.com/n0y/degen-trainingsbuch
+output:
+  dir: ./build/site-parrykeet
+content:
+  edit_url: '{web_url}/blob/{refname}/{path}'
+  sources:
+    - url: .
+      start_path: repository/parrykeet-org
+      branches: HEAD
+      edit_url: 'https://github.com/n0y/degen-trainingsbuch/blob/{refname}/{path}'
+asciidoc:
+  attributes:
+    mathematical-format: svg
+    kroki-fetch-diagram: true
+    CI: true
+  extensions:
+    - '@djencks/asciidoctor-mathjax'
+    - asciidoctor-kroki
+ui:
+  bundle:
+    url: src/ui-bundle
+    snapshot: true

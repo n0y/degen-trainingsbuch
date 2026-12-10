@@ -9,13 +9,23 @@
   "devDependencies": {
     "@antora/cli": "3.2.3",
     "@antora/site-generator": "3.2.3",
+    "@asciidoctor/core": "2.2.9",
     "@citation-js/plugin-isbn": "0.5.0",
     "@citation-js/plugin-pubmed": "0.4.0",
     "@djencks/asciidoctor-mathjax": "0.0.9",
+    "@types/node": "^26.6.11",
     "citation-js": "0.9.0",
     "npm-run-all2": "9.1.0",
     "onchange": "7.1.0",
-    "rimraf": "6.1.4"
+    "rimraf": "6.1.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "optionalDependencies": {
+    "kirograph": "^1.6.4",
+    "node-llama-cpp": "3.22.4",
+    "oxlint": "1.97.0",
+    "oxlint-tsgolint": "7.0.2009"
   },
   "overrides": {
     "vinyl-fs": {
@@ -23,13 +33,19 @@
     }
   },
   "scripts": {
-    "build:clean": "rimraf build repository/modules/ROOT/pages/practices repository/modules/ROOT/partials/gen",
-    "build:generate:generate-bibliography": "node src/convert-bibliography.js",
-    "build:generate:copyProjectFiles": "node src/copy-project-files.js",
-    "build:generate:practice-pages": "node src/create-practice-pages.js",
-    "build:antora": "antora antora-playbook.yml",
-    "build": "run-s build:clean build:generate:* build:antora",
-    "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook.yml' --exclude-path .gitignore -i -- npm run build"
+    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/parrykeet-org/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen",
+    "build:generate:generate-bibliography": "tsx src/convert-bibliography.ts",
+    "build:generate:copyProjectFiles": "tsx src/copy-project-files.ts",
+    "build:generate:practice-pages": "tsx src/create-practice-pages.ts",
+    "build:generate": "run-s build:generate:*",
+    "build:antora:fintenfisch": "antora antora-playbook-fintenfisch.yml",
+    "build:antora:parrykeet": "antora antora-playbook-parrykeet.yml",
+    "build:site": "tsx src/copy-site.ts",
+    "build": "run-s build:clean build:generate:* build:antora:* build:site",
+    "lint": "oxlint src",
+    "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
+    "translate:prune": "tsx src/prune-translations.ts",
+    "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook-fintenfisch.yml' --exclude-path .gitignore -i -- npm run build"
   },
   "repository": {
     "type": "git",
@@ -41,5 +57,31 @@
     "url": "https://github.com/n0y/degen-trainingsbuch/issues"
   },
   "homepage": "https://www.fintenfisch.de",
-  "packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369"
+  "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9",
+  "allowScripts": {
+    "citation-js@0.9.0": true,
+    "esbuild@0.28.2": true,
+    "node-llama-cpp@3.22.4": true,
+    "onnxruntime-node@1.30.0": true,
+    "protobufjs@7.6.6": true,
+    "@ast-grep/lang-bash@0.0.8": true,
+    "@ast-grep/lang-cpp@0.0.6": true,
+    "@ast-grep/lang-c@0.0.6": true,
+    "@ast-grep/lang-csharp@0.0.6": true,
+    "@ast-grep/lang-dart@0.0.7": true,
+    "@ast-grep/lang-haskell@0.0.7": true,
+    "@ast-grep/lang-elixir@0.0.7": true,
+    "@ast-grep/lang-java@0.0.7": true,
+    "@ast-grep/lang-go@0.0.6": true,
+    "@ast-grep/lang-php@0.0.7": true,
+    "@ast-grep/lang-kotlin@0.0.7": true,
+    "@ast-grep/lang-lua@0.0.7": true,
+    "@ast-grep/lang-rust@0.0.7": true,
+    "@ast-grep/lang-scala@0.0.7": true,
+    "@ast-grep/lang-python@0.0.6": true,
+    "@ast-grep/lang-swift@0.0.8": true,
+    "@ast-grep/lang-ruby@0.0.7": true,
+    "better-sqlite3@13.2.0": true,
+    "qdrant-local@0.0.0-beta.4": true
+  }
 }

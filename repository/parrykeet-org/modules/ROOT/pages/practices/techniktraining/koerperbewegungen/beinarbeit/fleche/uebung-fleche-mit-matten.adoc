@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$techniktraining/koerperbewegungen/beinarbeit/fleche/uebung-fleche-mit-matten.adoc[]

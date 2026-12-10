@@ -1,0 +1,15 @@
+= Fintenfisch: Das Degen-Trainingsbuch
+:description: Methodik, Hintergründe und Inhalte des Degen-Trainings. Für Trainer:innen und interessierte Athlet:innen. Auch für Florett und Säbel-Fechten interessant.
+:keywords: Fechten,Degen-Fechten,Training,Strategie,Taktik,Technik
+
+Zuletzt aktualisiert: {localdate}
+
+include::partial$index/logo.adoc[]
+
+include::partial$index/intro-text.adoc[]
+
+include::partial$index/how-to-use.adoc[]
+
+== Autoren
+
+include::partial$gen/AUTOREN.adoc[tags=autoren]

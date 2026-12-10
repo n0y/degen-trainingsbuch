@@ -1,0 +1,35 @@
+= Exercise: Coordination Drill—Free Attacks—Competition Format
+:keywords: exercise
+:uebung-group: Koordination
+
+ifndef::ownpage[]
+
+xref:page$practices/motoriktraining/koordinationstraining/motoriktraining-koordinationstraining-bsp2.adoc[Only this exercise]
+
+endif::[]
+
+.Target: Free Attacks with Pressure Specification: Movement Time
+
+Note: The drill can also be performed with any other simple action.
+
+.Organization: Groups of 3
+
+.Material
+* Fencing scorer, one per group
+* If applicable, starting markers (cones or tape)
+
+.Preparation
+
+Per group: Place both roles on the same side. Connect the electronic scoring apparatus so that right/left matches the roles.
+
+Mark the starting lines two meters apart. The finish line is 7 m behind the starting line.
+
+.Task
+
+It's a two-versus-one bout. Fencer A and Fencer B are each connected to the roles and start side by side. Fencer C (not connected) stands two meters away.
+
+On C's signal (e.g., a call, raising the weapon, Advance), A and B may launch free attacks.
+
+After each hit (double hits are fine), they re-line up.
+
+Fencing is done to five hits, then rotation occurs within the group. After that, a new grouping is made with the winners and the others.

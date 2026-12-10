@@ -1,0 +1,125 @@
+= Training Plan: Footwork and Fencing Drills
+:keywords: exercise
+:uebung-group: Trainingspläne
+
+ifndef::ownpage[]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-9a.adoc[Only this exercise]
+
+endif::[]
+
+
+Duration: 90 min
+
+Materials: long benches, tennis balls, round wooden sticks
+
+[cols=".^8,.^1"]
+|===
+
+a|
+=== Warm-up
+|*20 min*
+
+a|
+==== Warm-up with Benches I
+
+The fencers stand in two groups, half a volleyball court away from the climbing wall.
+
+In front of them (in the way) are two benches; the first one (the closer one) is flipped over.
+
+Each first person has a mask in their hand.
+
+.Task:
+* The FIRST one takes off running
+* under the first bench
+* Over the second bench
+* And hangs the mask on the lowest rung
+* The SECOND does the same, but hangs the mask one rung higher.
+
+The team that gets the mask hung all the way at the top first wins. |8 min
+
+a|
+==== Warm-up with Benches II
+
+Source:
+include::partial$gen/bibliography.adoc[tags=molter_erlebniswelt_2006]
+, p. 64
+
+The fencers stand in a single line in front of three benches arranged one behind the other. After each time they clear the benches, they run back sideways and rejoin the end of the line.
+
+Possible ways to overcome it can include:
+
+* Crawl across the benches
+* Bench Pull in the Prone Position
+* Two-Leg Squat Jumps
+* Single-Leg Hopping (stand on left, hop up, 2x forward, land on right) |7 min
+
+a|
+==== Drink
+|5 Min
+
+a|
+=== footwork
+Always perform the following footwork sequence:
+
+* Forward:
+** three steps forward
+** two back
+** two forward
+** Lunge / Following Lunge
+* Backward:
+** three steps back
+** Two forward
+** two back
+** Lunge / Stance
+
+With the following variants (each only once):
+
+* Front foot rotated 90° inward (both feet parallel)
+* Super low, almost waddling
+* with circling arms
+* standing at an angle (entire stance rotated 45° inward)
+* With straight knees and the upper body leaned far backward
+* Leaned as far forward as possible
+* With the front foot in the air for as long as possible
+* without lifting the feet
+* with a bobbing torso (up and down) and arms
+* With a zigzag (direction change with every step)
+* With weight on the front foot and limping with the back foot
+* At every other step, squat down and keep your arms above your head
+* With every movement: alternately clap in front of and behind the body
+* In footwork stance (rear foot pointing forward) with the upper body fully rotated
+* The upper body moves first, then the feet follow |*10 min*
+
+a|
+=== Drink, Change clothes, Set up
+|*15 Min*
+
+a|
+=== Fencing with a fencing task
+
+On the gym side is the attacker.
+
+.Task
+* The attacker should land a hit
+* The defender should do a strange action, e.g.:
+** Wildly hop left and right
+** waggle the weapon
+** Run away just before the touch
+** squat
+** Constantly striking the opponent's weapon
+** stand with the weapon above the head
+** hop on one leg
+* Then switch, until everyone has attacked five times.
+
+Once everyone has done this against two others, from then on, fencing will proceed normally and freely. |*20 Min*
+
+a|
+=== Parallel: Individual Lessons
+|*20 Min*
+
+a|
+=== Dismantle
+| 10 Min
+
+|===

@@ -1,0 +1,52 @@
+= Exercise: Coordination Drill - Parrykeet/Riposte
+:keywords: exercise
+:uebung-group: Koordination
+
+ifndef::ownpage[]
+
+xref:page$practices/motoriktraining/koordinationstraining/motoriktraining-koordinationstraining-bsp1.adoc[Only this exercise]
+
+endif::[]
+
+
+.Target: Parrykeet-Riposte with Precision Mandate: Body Position
+
+Note: The exercise can also be performed with any other simple action.
+
+.Organization: Partner Drill 1:1 on Variable Terrain
+
+.Material Long benches, climbing wall, soft floor mats
+
+.Warm-up
+
+Create multiple training surfaces:
+
+* Long benches on the climbing wall with varying inclinations
+* Upside-down long benches
+* Foam mats, if possible, of varying thicknesses
+
+.Task
+
+A and B stand facing each other at medium distance:
+
+* A shortens the distance with an Advance and threatens B with the blade on line.
+* B responds with a Parrykeet-Riposte.
+
+The drill is performed three times each with a quarte, sext, or octave parry. Then there's a switch. Occasionally, the surface is changed.
+
+Before each set, the coach assigns a new additional task to B, e.g.
+
+. Small jump in place during the parry
+. Starting position with the rear knee on the ground
+. During the riposte, bring the rear heel to the buttocks
+. Rear foot extended backward in the air
+. Starting position in a lunge
+. Unarmed hand on the ground
+. During the parry, lift the front knee
+. Bent forward as far as possible
+. Everything with a straight arm
+. During the Parrykeet, make yourself as small as possible; during the riposte, open up fully.
+. With legs extended, feet four foot lengths apart
+. Reach with the unarmed arm behind the head toward the other shoulder
+. Lean far back during the Parrykeet parry
+. Stomp with the front foot during the Riposte

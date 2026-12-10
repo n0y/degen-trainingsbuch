@@ -1,0 +1,30 @@
+= Effects of Destructive Feedback
+
+Destructive feedback negatively impacts existing skills and the ability to efficiently learn new skills in several ways:
+
+.Impact on the Mental Lexicon
+
+. *New negative associations*: +
+Terms like "jump," "technique," "movement," and "training" will acquire new negative connotations. For example, "dodging" will become associated with "failure," "exposure," and "inability."
+. *Strong emotional markers*: +
+Language such as "crazy chicken" gets stored with emotional charge. Such terms can become trigger words that plunge the entire system into a state of shame, fear, or withdrawal.
+. *Weakening of positive nodes*: +
+Concepts that have so far been evaluated positively (e.g., "development," "practice pays off") are overwritten or displaced.
+
+.Impact on Movement Representations (Layer: Bodily Experience, Motor Schemas)
+
+. *Disruption of Movement Sensation*: Negative evaluation breeds self-doubt: The athlete doubts their own perception ("I thought that felt good—apparently it was bad"). This weakens the coherence of motor representations.
+. *Fragmentation*: Instead of focusing on processes (timing, force, rhythm), the athlete suddenly pays attention to external appearance. As a result, movements become uneconomical, unstable, and alienated from the body schema.
+
+.Effect on Implementation of New Movement Tasks
+
+. *Reduced Openness*:
+.. Novelty is interpreted as a potential danger ("Be exposed again?")
+.. Exploration is avoided—a crucial component of motor learning is blocked.
+. *Channeling of Cognitive Resources*: +
+Attention narrows to "How do I come across?" instead of "How does this feel?" As a result, fewer resources are available for implicit learning and motor adaptation.
+. *Reduced Sense of Self-Efficacy*:
+.. The central belief: "I can develop" is undermined.
+.. New tasks are more likely to be met with avoidance behavior or ostensibly ironic distance (self-protection).
+
+Negatives, evaluative feedback, penetrates deeply into the mental lexicon and can, in the long term, paralyze motor competence, destabilize movement schemas, and constrain the ability to engage in creative, exploratory learning.

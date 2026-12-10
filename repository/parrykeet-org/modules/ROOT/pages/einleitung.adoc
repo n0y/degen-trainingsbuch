@@ -1,0 +1,9 @@
+= Introduction
+:description: Primer, Introduction, Motivation, and Community Building for the New Epee Fencing Training Method
+:keywords: Fencing, Epee Fencing, Training, Fundamentals, Differential Training
+
+include::partial$einleitung/einleitung-motivation.adoc[]
+
+include::partial$einleitung/einleitung-bruecke.adoc[]
+
+include::partial$einleitung/einleitung-nutzung.adoc[]

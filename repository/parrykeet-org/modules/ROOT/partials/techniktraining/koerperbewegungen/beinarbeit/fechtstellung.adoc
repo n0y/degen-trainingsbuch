@@ -1,0 +1,47 @@
+= The fencing stance
+
+The position in which fencers are in the rest position already represents an individual solution to the demands of the engagement situation.
+
+It specifically makes it possible to apply high horizontal force to the ground in as many different directions as possible—without an initial preparatory movement. In this context, possible horizontal accelerations forward and backward are of particular interest.
+
+Additionally, a large scoring range should already be achievable from a standing position, so that forward-target zones can be attacked without foot movement and so that, in the case of unexpected attacks, there are better chances of scoring with an arrêt.
+
+For evasion movements, high hip flexibility is an advantage.
+
+Compared to the traditional fencing stance—for example, in
+include::partial$gen/bibliography.adoc[tags=molter_erlebniswelt_2006]
+, Ch. 4.1—there are several options for adaptation to adequately meet the specific demands of modern epee fencing. Each adaptation has its own advantages and disadvantages.
+
+.Modern Fencing Stance Using https://en.wikipedia.org/wiki/Choi_In-jeong[Choi In-jeong] as an Example
+image::technik-fechtstellung.svg[Embedded,80%]
+
+The most important adjustments observable in many fencers at the higher performance level:
+
+* In many cases, the foot spacing is increased considerably. Two and a half to three foot lengths are not uncommon here. This spacing improves the angle at which the rear foot transfers force to the ground. Depending on the coefficient of friction between the shoe sole and the metal strip, the optimal angle is about 42°. This cannot quite be achieved in normal stances, so here it usually holds true: the more, the better. +
+ _Advantages:_ Better force transfer in both directions, greater stability, better balance +
+ _Disadvantages_: Faster fatigue, half-steps made more difficult
+* Especially with the rear foot, the heel is often lifted off the ground. With large ground angles, a relaxed posture isn't possible any other way either, because the goal is to keep the calf muscles within the optimal working range. +
+ _Advantages:_ more explosiveness, easier tempo changes and tactical feints +
+ _Disadvantages:_ faster fatigue, strain on the Achilles tendon & calf (something to watch in training)
+* The upper body is tilted forward so that the body's center of gravity lies in line with the rear leg. This avoids torsional forces when accelerating forward and makes precise blade tip control easier. Additionally, the body's center of gravity is shifted somewhat forward to generate the necessary friction on the front foot for backward movements. +
+_Advantages_: more explosiveness, provoking premature actions, extending reach +
+_Disadvantages_: faster fatigue, harder-to-cover shoulder
+* The front foot is shifted forward. The resulting angle between the leg and the ground improves the ability to accelerate backward. +
+_Advantages_: faster withdrawal, psychological pressure +
+_Disadvantages_: foot harder to defend
+* The rear arm is usually guided alongside the body and is actively used to compensate for rotational movements of the torso. +
+_Advantages_: better balance, better body tension, more tactical flexibility +
+_Disadvantages_: larger target area, higher injury risk
+* The rear shoulder is often led farther forward. This promotes greater hip mobility already while standing. During attacks, the shoulder can be quickly turned out of line during an Arrêt. +
+_Advantages_: more thrust dynamism, more dominant body language +
+_Disadvantages_: larger target area, the hand position must be adjusted
+* The front arm is angled more sharply, often at a 90° angle. Since the explosive extension of the arm occurs in under 100 ms
+include::partial$gen/bibliography.adoc[tags=abazari_kinematic_2016]
+and the muscles generate greater forces during more pronounced expansion, a hit also lands almost simultaneously from this position. As a result, higher maneuverability can be achieved without any disadvantages, and the hand is better protected against attacks. +
+_Advantages:_ Parries closer to the body, the arm is easier to defend, simpler thrust feints +
+_Disadvantages:_ Spontaneous attacks are harder
+* With the choice of such a fencing stance, a shift in footwork usually occurs as well. The weight distribution no longer allows simple steps. Either the fencing stance is abandoned for simple steps (for situations without pressure at an overly wide engagement distance) or only jumps are performed, which then usually originate from the ankles. +
+_Advantages:_ more explosiveness (through pre-tension), better distance control, conveys dominance +
+_Disadvantages:_ faster fatigue,
+
+It should be noted that the exact fencing stance depends very strongly on the fencer applying it, and a wide range of variation is evident. Across all performance levels, variants should be offered regularly to increase variability and promote individual solutions.

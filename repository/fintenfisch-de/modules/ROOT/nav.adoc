@@ -1,0 +1,14 @@
+:translate-hint: never
+
+* xref:einleitung.adoc[]
+* xref:methodik.adoc[]
+* xref:coaches-corner.adoc[]
+* xref:athletes-corner.adoc[]
+* xref:techniktraining.adoc[]
+* xref:mentale-aspekte.adoc[]
+* xref:agilitaetstraining.adoc[]
+* xref:motoriktraining.adoc[]
+* xref:trainingsplanung.adoc[]
+* xref:uebungen.adoc[]
+* xref:bibliography.adoc[]
+* xref:lizenz.adoc[]

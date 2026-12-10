@@ -1,0 +1,27 @@
+= Focus control: Hit instead of blade
+:keywords: exercise
+:uebung-group: Partnerübungen (taktisch)
+
+ifndef::ownpage[]
+
+xref:page$practices/taktiktraining/partneruebung/fokuskontrolle-treffflaeche.adoc[Only this exercise]
+
+endif::[]
+
+.Aim: Focus on the hit instead of blade control
+
+.Positioning: Partner drill, lane, A and B face each other
+
+.Task
+* A moves freely and seeks blade contact and engagement
+* B: follows in a two-fencer en garde position and always tries to position their own tip ahead of the opponent's target area
+* A: moves in quickly
+* B: only scores with an extended arm into the opponent's Advance
+
+.Variants
+
+* Target Area Specification for B: Hand, Mask, Body, Thigh
+* A: rapid Advance on signal (call)
+* Body posture B: crouched behind one's own bell
+* Action Prescription A: Always push B's blade outward
+* Counteraction B: evade with the blade, push against the blade

@@ -1,0 +1,14 @@
+
+Fencing is a sport with a long tradition. Accordingly, textbooks have been written for several hundred years as well, e.g.
+include::partial$gen/bibliography.adoc[tags=agrippa_trattato_1553]
+.
+
+In the process, all aspects of fencing have fundamentally changed multiple times: the goal shifted from military use through duel situations to modern sport fencing. Equipment changed many times with regard to blade lengths and geometries, as well as the materials used. Ever more effective protective gear now makes it possible to train safely in nearly any combat situation. Accordingly, in modern fencing, techniques and tactics can be used that were previously forbidden due to the risk of critical counter-hits. On top of that, new training methods and new anthropometry bring completely different physical prerequisites.
+
+Therefore, for every aspect of epee fencing, we must question whether we truly regard agency and success as the decisive measures for our goal, or whether we aren't sometimes striving more toward a historically shaped aesthetic sensibility—one that, however, no longer has direct application in sport fencing.
+
+The goal of this book should be to identify and apply the most effective tactics, techniques, and methods in as many aspects as possible—effective both with regard to achievable levels and competitive success, and with regard to achievable learning rates.
+
+Especially adolescents who commit to years of training have the right to use their time efficiently. At the same time, we want to enable every person to make the most of their individual strengths and opportunities.
+
+Secondarily, we want to understand why techniques or training methods succeed, and we want to provide a scientific rationale for that. Implementing new findings from research seems to us to be a suitable way to continuously improve our training. The following should always hold true: The good is the enemy of the better.

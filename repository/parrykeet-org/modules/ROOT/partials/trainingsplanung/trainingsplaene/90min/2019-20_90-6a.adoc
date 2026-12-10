@@ -1,0 +1,78 @@
+= Wheelchair Fencing Training Plan
+:keywords: exercise
+:uebung-group: Trainingspläne
+
+ifndef::ownpage[]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-6a.adoc[Only this exercise]
+
+endif::[]
+
+
+Duration: 90 min
+
+Materials: long benches or similar
+
+[cols=".^8,.^1"]
+|===
+
+a|
+=== Warm-up
+|*15 min*
+
+a|
+==== Shield Catch
+Source:
+include::partial$gen/bibliography.adoc[tags=thompson_using_2008]
+
+.Description:
+* Always four players together
+* Three stay on the slopes and form a triangle.
+* One of them is supposed to be caught; each person gets a turn in rotation.
+* The fourth player is supposed to catch this target. The others try to move in such a way that the target is protected (by rotating!)
+* If the target is caught, then the Right becomes the new catcher and the Left becomes the new target.
+* No later than one minute after, there'll be a switch (ANNOUNCE!)
+
+.Make sure to:
+* The catcher only runs around the outside, not through the middle (and doesn't reach through either): Risk of injury! +
+* People shouldn't overexert themselves. Especially in groups with people of varying strength/speed |3x 3 min
+
+a|
+==== Drink
+|5 Min
+
+a|
+=== Mask Team
+
+.Aim: Intense warm-up of the upper body and arm musculature, which are particularly stressed in wheelchair fencing.
+
+Teams of roughly equal strength, each with 4 to 5 people and one mask each
+
+The mask is passed to the person standing closest each time. The last person runs forward and starts over there (that's how you Advance).
+
+The team that is furthest forward after the minutes starts.
+
+* Side pass
+* Overhead pass |*10 min*
+
+a|
+=== Drink, Change Clothes, Set Up
+|*15 Min*
+
+a|
+=== Wheelchair Fencing
+
+* With benches to set down on
+* Place the electronic scoring devices to the side on the crates
+* Set the distance correctly: extend the weapon in line until the opponent's elbow (inner side)
+* When the fencers are different heights, the shorter fencer determines the distance.
+* Each bout to five touches, about 5 people per round
+* Always with a judge
+
+*Parallel: Individual Lessons* | *35 Min*
+
+a|
+=== Dismantle
+| 10 Min
+
+|===

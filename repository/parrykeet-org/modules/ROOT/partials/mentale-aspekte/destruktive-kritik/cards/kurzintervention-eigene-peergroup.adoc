@@ -1,0 +1,78 @@
+= Brief Intervention: Destructive Criticism from One's Own Peer Group
+:keywords: exercise
+:uebung-group: Training-Cards
+
+ifndef::ownpage[]
+
+xref:page$practices/mentale-aspekte/destruktive-kritik/cards/kurzintervention-eigene-peergroup.adoc[ as Coaching Card ⤴]
+
+endif::[]
+
+Emotional criticism from one's own training group (mockery, insults) usually carries far more weight than feedback from outside. Such criticism similarly threatens self-image but additionally threatens social safety—and thus willingness to learn. Coaches, however, are present and can intervene directly.
+
+Goals of the intervention:
+
+* Immediate emotional de-escalation for the affected athlete
+* Clear but non-humiliating boundary-setting toward the group
+* Restoration of dignity, leeway, and motivation to learn
+* Reintegration of the group through refocusing—not through punishment
+
+.Phase 1: Immediate Stop and Demonstrate Stance
+
+Communication: clear body language, calm (not loud), *look at the group (not at the victim*; signals protection)
+
+[quote]
+____ Stop – this isn't a place for mockery. ____
+
+or
+
+[quote]
+____ We don't say stuff like that here. Period. ____
+
+.Phase 2: Linguistic Reframing for Everyone
+
+Goal: Apply to all norms in the mental lexicon—from "Performance Matters" to "Courage Matters"
+
+[quote]
+____ You know, movement looks different for everyone. Whoever takes a risk here deserves respect—not comments ____
+
+or also
+
+[quote]
+____ Mistakes show courage. Whoever laughs hasn't understood what's at stake here. ____
+
+.Phase 3: Re-Stabilization of Those Affected
+
+Addressing: brief and calm, preferably one-on-one
+
+[quote]
+____ That was unfair. You took a risk—that's impressive. I want you to do it again right away. And this time, you're looking out for yourself, not for the others ____
+
+After the repetition, a brief, focused observation helps ("Your timing was really bold this time. That counts.")
+
+Alternative, if repetition isn't possible:
+
+Brief Body Exercise: Firm Stance, Breathe Intentionally Twice, Tense, Relax
+
+.Phase 4 (optional): Capturing Group Dynamics
+
+Goal:
+
+* Override mockery
+* No one loses face
+* Reintegration of Those Affected Through Shared Movement
+
+Open the exercise for everyone and focus from one's own respective style:
+
+[quote]
+____ Okay – for everyone, the same task again. Everyone gets one try, and everyone gives it a shot in their own way, like no one else would. ____
+
+.Short Overview (Cheat Sheet)
+
+[cols="h,e,"]
+|===
+|1. Immediate Stop | Interrupt the group norm | "Stop. No teasing here."
+|2. Reframing for Everyone | New Meaning of Mistake & Courage | "Who dares deserves respect."
+|3. Stabilize | Emotionally reassure + reinforce the victim | "That was brave—you'll do it again. I've got your back."
+|4. Reintegrate | New Exercise for Everyone | "Everyone's doing it—3 attempts, each in their own way."
+|===

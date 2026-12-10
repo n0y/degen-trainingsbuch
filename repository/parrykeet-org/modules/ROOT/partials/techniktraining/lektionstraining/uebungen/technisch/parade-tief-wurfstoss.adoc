@@ -1,0 +1,46 @@
+= Parry against inside/low attacks, riposte with a throwing thrust
+:keywords: exercise
+:uebung-group: Lektionen
+
+ifndef::ownpage[]
+
+xref:page$practices/techniktraining/lektionstraining/uebungen/technisch/parade-tief-wurfstoss.adoc[Only this exercise]
+
+endif::[]
+
+.Purpose of the Lesson
+
+* Neutralize low attacks
+* Mensura selection for parries
+* Situation-appropriate parry movement
+* _Throwing Thrust_ Technique in Closing Mensur
+
+.Task Description
+
+. The coach moves freely on the piste in Sixt en-garde position
+. Athlete follows at medium distance in Sixt en-garde position
+. Coach carries out a direct attack low/inside, drops the upper body far down, and stays there
+. Athlete pariers appropriately with quart or lower quint.
+. Athlete ripostes against the merely closed engagement with a throwing thrust over the outside shoulder to the back
+. Coach attempts riposte with opposition
+
+Repeat with a cue for thumb position during the Parry:
+
+* Right-handers: 1 o'clock, 11 o'clock, 9 o'clock, 7 o'clock
+* Left-handers: 11 o'clock, 1 o'clock, 3 o'clock, 5 o'clock
+
+.Additional Tasks
+
+Randomly select from these tasks until the lesson duration is reached.
+
+* Movement execution: Initial condition
+** Specified distance to be maintained: several variants between close combat and extended distance
+** Blade position requirement: lunge position and, if applicable, bound/binding
+** Body movement during the Parrykeet: standing, with a step back, with a step forward, bending the knees, with a jump upward
+
+* Movement execution: End condition
+** Throwing thrust from a standing position, with an Advance (into close quarters), with a fléche and running past
+
+* Movement execution: spatiotemporal execution
+** Parry as early as possible, as late as possible
+** Maintain the parry: only a hit (gentle, forceful), hold it briefly, carry it down to the ground

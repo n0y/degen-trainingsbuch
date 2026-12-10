@@ -1,0 +1,26 @@
+= Title
+
+Lesson length: approx. x minutes.
+
+.Purpose of the Lesson
+
+* xyz
+
+.Task Description
+
+.Additional Tasks
+
+Randomly select from these tasks until the lesson length is reached.
+
+* Movement execution
+** Initial and final conditions
+** spatial execution
+** spatial-temporal execution (speed)
+** Dynamic execution (acceleration)
+** Temporal execution (rhythm)
+** Scope
+** Duration
+* Sensory perceptions (limitations, reinforcement)
+* Materials, equipment
+* Surface, terrain
+* Framework Conditions, Rules

@@ -1,0 +1,34 @@
+= The Drop Zone (The Glove Heist) 🧤
+
+*Setup*:
+
+* Full gear, strip, electronic scoring fdevice
+* Both fencers hold a spare glove (or a small pouch/rags) in their unarmed hand (at the back). Whatever you choose: it must be _flat_ so that people have to bend down far.
+* Fencing will be done in short, snappy 30-second rounds (pure combat time).
+
+*Point Mechanism*
+
+* *Normal Hit (The Filler)*: Scores 1 point. (Important in a tie.)
+* *The Drop Action (The Main Quest)*: If a fencer manages to _controlledly_ _place_ the glove on the ground beside their own front foot (not throw it, not drop it—physically lay it down!), _without_ being _hit_ during this action or immediately afterward, they receive *1 Drop Point*.
+* *The Drop Hit*: If you get hit while laying it down, then *you lose 1 Drop Point*
+* *The Win Condition*: At the end of the tournament (everyone versus everyone), the person who has collected the most Drop Points wins. Normal hits serve only as a tiebreaker in the event of a tie.
+
+*Variants*:
+
+1. _Drop Zone_: The glove may only be set down within this marked zone—otherwise, no point will be awarded.
+2. _Invasion_: Athletes must place the glove in the opponent's half
+3. _Time-Hack_: When placing it down, the hand must stay on the glove for one second. To verify this, the fencer placing it down shouts "Ha, ha!" loudly.
+4. _The Twist_: The placement happens next to the rear foot, on the outside
+5. _Unicorn Point_: You may go straight into a Fléche from the disengagement. If you score, the disengagement point is doubled (even on a double hit). But if you don't score, it's gone.
+6. _Ghost-Blade_: Drop points only if there's no blade contact while disengaging.
+7. _Boss Encounter_: Only one of the fencers may drop. Fence two 30-second bouts with role reversal.
+8. _Healer-Buff_ (if you don't want a tournament): The fencers start with 5 hit points. A normal hit costs them one. A drop point restores five hit points. At 0, you're out!
+
+
+*The Secret Level-Up:*
+
+To discard the glove without getting countered, athletes must master epee play at a totally new level. The maneuver demands perfect mensur manipulation: only those who, through rapid neutral zone engagement, briefly bind or throw the opponent off rhythm will secure the crucial time window for the deft disengagement.
+
+Incidentally, a low stance helps—one that your athletes suddenly adopt voluntarily.
+
+Oh yeah: Simply relying on a strong defense isn't the usual solution to the game, but it's a valid one.

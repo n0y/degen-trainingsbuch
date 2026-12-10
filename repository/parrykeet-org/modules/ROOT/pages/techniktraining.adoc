@@ -1,0 +1,11 @@
+= Technical Reference
+:description: Efficient training of technical skills in epee fencing. Fundamentals, lessons, partner drills.
+:keywords: Fencing, Epee Fencing, Training, Combat Sport, Technique, Lessons, Partner Drills
+
+include::partial$techniktraining/techniktraining-grundlagen.adoc[leveloffset=+1]
+
+include::partial$techniktraining/techniktraining-koerperbewegungen.adoc[leveloffset=+1]
+
+include::partial$techniktraining/techniktraining-treffbewegung.adoc[leveloffset=+1]
+
+include::partial$techniktraining/lektionstraining/lektionstraining.adoc[leveloffset=+1]

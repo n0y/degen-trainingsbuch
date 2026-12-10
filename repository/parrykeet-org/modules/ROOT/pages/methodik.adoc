@@ -1,0 +1,1304 @@
+= Behind the scenes of the Parrykeet
+:description: Fencing training methods compared: classical approaches versus system-dynamic approaches
+:keywords: Fencing, Epee Fencing, Training, Fundamentals, Differential Training
+:figure-caption!:
+:translate-glossary: Mensurdisruption -> Braking Distance
+:translate-glossary: Lernens am Modell -> observational learning
+:translate-glossary: einschleifen -> grind in
+
+Since Camillo Agrippa tried to explain fencing with a compass and ruler in 1553, we've been dreaming the dream of perfect, calculable technique. But it wasn't until the Industrial Revolution, a little over 100 years ago, that this dream turned into a corset:
+
+We began treating athletes like raw material in a factory. We invented drill in ranks, synchronized dressage, and the relentless template of the technical ideal.
+
+We thought we could program people like a machine. We're still stuck in this dead end today. It's time to shatter the template and finally see the fencer for what they are: a living, growing system.
+
+== The Legacy of Industrial Culture: Why 100 Years of Drill Training Leads to a Dead End Today
+
+If you, dear colleagues of the "old school," are standing in the gym today and, following the principle of *observational learning*
+include::partial$gen/bibliography.adoc[tags=bandura_social_1986]
+, are demonstrating target techniques, then you are doing so out of an honorable tradition. It was the best idea of its time: the notion that one could *grind in* a movement through iterative approximation
+include::partial$gen/bibliography.adoc[tags=djackov_steuerung_1977]
+and high repetition counts
+include::partial$gen/bibliography.adoc[tags=martin_handbuch_2001]
+.
+
+But today we must ask ourselves: Are our athletes really machines that we can program?
+
+=== 1. The brain is not a computer
+
+Classical fencing theory often rests unconsciously on information processing theory. The idea: The coach inputs information, the brain stores a "motor program"
+include::partial$gen/bibliography.adoc[tags=schmidt_schema_1975]
+and, when needed, retrieves it like a file
+include::partial$gen/bibliography.adoc[tags=adams_closed-loop_1971]
+. In this world, the brain is understood as a central processing unit (CPU) that sends commands to the muscles.
+
+_Imagine this: A student learns the perfect parry-riposte lunge in the lesson. But on the piste, the opponent varies the resistance and the blade orientation by a few centimeters. The "programmed" fencer fails because their "file" doesn't match reality. They have to adjust consciously—and already, time is running out._
+
+Modern approaches show that perception and action are directly coupled
+include::partial$gen/bibliography.adoc[tags=davids_dynamics_2007]
+. There's no "detour" via a central computing instance. Those who train movements like computer commands produce athletes who "freeze"
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+under stress, because their cognitive processor is overloaded.
+
+include::partial$methodik/image-perception-action-coupling.adoc[]
+
+Learning happens through *neuroplastic changes*. And the fuel for it is—hard to believe—the *error*. The research is unequivocal: a learning process absolutely requires that the system makes an error, which, via feedback, leads to adaptations
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+.
+
+_The example from the gym: The student thrusts just past the shoulder. At that moment, their brain adjusts the muscle tension for the next attempt. If you (dear coach) now shout in between, "Straighten the arm!", you interrupt this biological self-healing process. You prevent learning by anticipating the correction._
+
+=== 2. The Dead End of the Technical Model
+
+In many framework training designs, e.g.,
+include::partial$gen/bibliography.adoc[tags=koch_rahmentrainingskonzeption_2017]
+, or in classic textbooks, e.g.,
+include::partial$gen/bibliography.adoc[tags=barth_fechttraining_2005]
+, it is implied that there is an ideal form of technique. Deviations are labeled as "errors" and corrected.
+
+But this viewpoint ignores human individuality: body and mind are subject to constant change, and each individual brings their own prerequisites
+include::partial$gen/bibliography.adoc[tags=kimmerle_jacques_2000]
+. In classical methodology, each individual's uniqueness slips through the grid
+include::partial$gen/bibliography.adoc[tags=schollhorn_individualitat_1999]
+.
+. A "perfect" technical ideal is a statistical mean. It doesn't take into account whether you're 1.60 m or 1.95 m tall.
+
+_A small fencer must choose a different lunge angle than a tall fencer in order to achieve the same hitting effect. Anyone who forces both into the same template robs them of their effectiveness._
+
+Therefore, we must abandon the idea that technique is a static target. Instead, it is a dynamic solution that emerges from the interaction of the athlete, the environment, and the task
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+.
+
+We often hear: "Fencing is a centuries-old tradition; the technique has been exhausted." That's a misconception. Innovative *movement solutions* arise whenever the contextual conditions change.
+
+_Take the classic example of high jumping: The "Fosbury Flop" wasn't invented because Dick Fosbury decided one morning to be a rebel. It became possible because the environment changed: The hard sand landing pits were replaced with soft foam mats. Suddenly, landing on one's back was no longer a health risk—it was the most efficient solution to a physical problem._
+
+*The problem is: While the environment changes at lightning speed, teaching methodology often clings for decades to dogmas that lost their purpose long ago.*
+
+Let's look at this in fencing using a very concrete, almost painful example: *The Foot Hit*.
+
+If we open an old textbook today, we'll find a highly complex choreography for the foot hit: the opponent's tip must first be laboriously eliminated or bound, the attack must be prepared with surgical precision, and immediately after the hit, a safeguard must be put in place at once to prevent a counter-hit.
+
+Why was that the case? Because this method arose in an environment where a foot hit without these precautions was *literally life-threatening*. Anyone who bent down toward the foot without binding left their entire upper body unprotected. With poor protective gear, a counter-hit didn't mean a point for the opponent—it meant a stay in the hospital or worse. The "classical" technique was a survival strategy.
+
+*But today?* We fence in 800-newton suits and with maraging blades. The "environment" has changed radically.
+
+Today we can score a foot hit directly. We can use it as a disturbance action, and we can immediately continue to the body. What's the risk? In the worst case, a bruise and a double hit. The physical and rule-based environment today allows solutions that would have been madness back then.
+
+So we must draw a radical distinction:
+
+* Teaching/learning methods are the framework we coaches set.
+* Movement solutions are the athlete's responses to the reality of the piste (equipment, scoring system, modern blades). Athletes find and control them.
+
+If we remain stuck in *Linear Pedagogy*, we force you (dear fencer) to train solutions for a 1970s environment while you're standing on a modern piste. We hinder your adaptability through artificial "thought bans".
+
+=== 3. The Amber Problem: Why Repetition Is a Lie
+
+include::partial$methodik/image-bernsteins-fencer.adoc[]
+
+Perhaps the greatest misconception in classical methodology is the belief in exact repeatability. People think: "If I make the thrust exactly the same 10,000 times, I can master it perfectly."
+
+As early as the 1920s, the Russian physiologist *Nikolai Bernstein* studied blacksmiths at work. He wanted to know how they managed to strike the same spot on the anvil hundreds of times with absolute precision. His discovery was a scientific sensation: the blacksmiths never used exactly the same movement path twice. The curves of their joints varied constantly, yet the outcome was stable.
+
+Bernstein called the principle *"Repetition Without Repetition"*, posthumously published in his seminal work
+include::partial$gen/bibliography.adoc[tags=bernstein_coordination_1967]
+ . The nervous system uses its degrees of freedom to achieve a stable outcome despite fluctuating internal conditions (fatigue, concentration, muscle tension).
+
+What does this mean for you on the piste? If you're trying to *grind in* a movement, you're fighting your own nervous system. Your body is programmed to use *variability* to stay stable
+include::partial$gen/bibliography.adoc[tags=hatze_motion_1986]
+.
+
+A training session that suppresses variability ("Elbow two centimeters lower!") won't make you more precise—it'll make you fragile. Only by allowing fluctuations and apparent "mistakes" does your system truly learn to adapt to the chaotic reality of a bout
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+.
+
+_Example: On the Advance, we don't prescribe whether the heel or the toes leave the ground first. Instead, we vary the surface, the body tilt, or we introduce disruptions with ropes and balls. The athlete will adapt depending on the situation._
+
+=== 4. Talent as a Process, Not as Fate
+
+In the traditional fencing world, "talent" is often treated like a mystical gift—something you either have in your genes or don't. The classic path of talent development follows an almost ritualistic pyramid model: thousands of children start in grassroots sports. There, you (dear coaches) select the "gifted" ones. Anyone who fits this mold moves up into the ranks of the "talented," who then receive exclusive squad support, while the rest are left behind as "material for the masses."
+
+But if we're honest: this model isn't a development system. It's a *cleansing process based on prejudices*
+include::partial$gen/bibliography.adoc[tags=baker_talent_2021]
+.
+
+The first problem with this system is its frightening short-sightedness. Most of the time, during talent scouting, we look for kids who simply have a *biological advantage*
+include::partial$gen/bibliography.adoc[tags=cobley_annual_2009]
+.
+
+Whoever is a head taller than their peers at age ten makes longer lunges and physically dominates the piste. "A giant talent!" the national coaches exclaim.
+
+Often, though, this isn't talent—it's just a temporary maturation advantage. Once the other kids catch up during puberty, this "lead" often vanishes without a trace. The former champion fails at the senior level because he never had to learn to solve complex tactical problems through self-organization—for years, he could rely on his sheer size.
+
+At the same time, we've already weeded out the potential future world champions by the time they're twelve, just because they were "late bloomers." The fact that hardly any junior world champions ever become senior world champions isn't a coincidence—it's the result of this flawed selection model
+include::partial$gen/bibliography.adoc[tags=seifert_talentforderung_2014]
+.
+
+However, far more insidious than physical size is the *aesthetic censorship* in our minds. In many clubs, anyone who fences "beautifully" is considered "talented." By that, we usually mean: anyone who moves in the way our personal aesthetic ideal prescribes.
+
+Whoever glides smoothly, extends the arm "academically correct," and looks like an illustration from a 1950s textbook gets labeled "talented." By contrast, whoever fences "angularly," uses unconventional rhythms, or whose body solutions don't match the "golden ratio" is often branded "messy" or "lacking motor talent."
+
+We've got to dare to question this arrogance of aesthetics: *Why is a movement "beautiful" when it's less functional than an "ugly" one that scores the point?* If we select for "beauty," we're breeding an army of clones that may shine aesthetically but will crumble amid the harsh, unpredictable variability of a real bout. True mastery lies not in copying an image but in the functionality of the solution.
+
+Behind what we call "talented" often lies merely the nervous system's ability to form stable patterns more quickly from chaotic stimuli
+include::partial$gen/bibliography.adoc[tags=haken_theoretical_1985]
+. But this ability exists in every person and can be developed!
+
+A modern training session based on the Constraints-Led Approach (CLA) doesn't look for "ready-made" talents to then program them like robots. Instead, we create environments in which talent can unfold in each athlete
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+. We don't prescribe solutions. We set up conditions that challenge the nervous system to find its own individual—and yes, perhaps "ugly" from the coach's perspective—but highly effective solution.
+
+=== Insert: The System Breakers—Why Inclusion Is the Ultimate Tactical Weapon
+
+Let's face the truth: When we look at the podium at a World Cup today, we see a striking uniformity. We see athletes who often seem to come from the same biomechanical toolkit. Is that proof that only this one type of person can fence?
+
+No. It's proof that our *selection process is a filter for monocultures*.
+
+==== The biological proof: Compensation is the essence of life
+
+From the perspective of *Ecological Dynamics*, every human being is a self-organizing system that tries to solve a task (the hit) under the given conditions (constraints). If a part of the system functions differently—whether due to a physical limitation or neurodivergent wiring—the whole system responds with a *functional reorganization*.
+
+The brain "knows" nothing of disability; it only knows solutions. When we properly support an athlete, their supposed "limitation" often becomes the foundation of a highly specialized, unpredictable tactic that a "standard fencer" simply can't process.
+
+==== What "constraints" are actually compensable in fencing?
+
+If we discard the technical dogma and focus purely on the *perception-action coupling*, we find that many characteristics that lead to culling today have little negative impact on epee fencing performance—or could even be reversed.
+
+* *Deafness / Hearing Impairment*: +
+  Fencing is primarily a visual and tactile sport. The perception of blade stimuli and the opponent's body language (affordances) is completely independent of hearing. Studies often show that people with hearing impairments develop *faster visual reaction times* and sharper *peripheral perception*. In a sport that relies on *anticipation* of the tiniest movements, this is a massive advantage. +
+ As an example, we point to the deaf Olympic champion and five-time world champion Ildikó Rejtő.
+
+* *Physical Asymmetries / Limb Malformations*: +
+  In epee fencing, we anyway use only one side dominantly. A limitation on the non-fencing arm or slight imbalances in gait can be compensated for through *highly individualized footwork* and core stability. Such fencers often develop an *"impossible" geometry* that drives the opponent insane, since their learned parry angles no longer work. +
+ As examples of such athletes, we point to Shaquem Griffin and Jim Abbott.
+
+* *ADHD / Neurodivergence*: +
+  In classic "linear footwork," these kids get weeded out as "untalented" or "disruptive" because they don't fit into linear monotony. But in actual combat? Here, *hyperfocus*, extremely *rapid stimulus processing*, and the ability to spot patterns in chaotic situations are an absolute superpower. An ADHD brain is often tailor-made for the *Braking Distance* of Johan Harmenberg. +
+ As examples of such athletes, we point to Michael Phelps and Simone Biles.
+
+* *Autism / Asperger's Syndrome (The Pattern Detectors)*: +
+  In classic training, these people are often weeded out because they struggle with social cues or vague coach instructions. But on the piste? Fencing is a game of patterns. A person on the spectrum often has a superior ability for *pattern recognition* and *hyperfocus*. +
+  While the "normal" fencer gets distracted by the feints and the opponent's emotions, the autistic system filters out the purely tactical information: _"In 92 % of cases where he lowers the blade like that, an attack to the forearm follows."_ +
+ This isn't a disability—it's an integrated high-performance computer for *Neutral Zone Engagement*. +
+ Such fencers are relentless in finding the flaws in the opponent's structure because they don't let themselves be fooled by the opponent's social feints. +
+ As an example of such an athlete, we point to Clay Marzo.
+* *Intellectual Disability (The Intuitive Disruptors)*: +
+  We tend to over-intellectualize fencing as "chess with muscles." But too much thinking often leads to "choking" under pressure
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+; people with mild intellectual disability (e.g., trisomy 21 in certain forms) often act much more immediately in the *perception-action coupling*. They don't ruminate over the third feint—they sense the gap and lunge. +
+  Their system is often less burdened by social anxieties or by cracking under complex "if-then" rules. They stay in the moment. Tactically, this is a perfect prerequisite for *Asymmetric Engagement*: they don't respond the way the opponent "logically" expects, but the way the situation demands. This makes them completely unpredictable for an intellectualized "school fencer." +
+ As an example of such an athlete, we point to Chris Nikic.
+
+==== Why then don't we see them at the very top of the world?
+
+The answer is painful: because we don't even let them onto the piste in the first place.
+
+The selection process is systemically discriminatory, and we can substantiate this at two points:
+
+* *Aesthetic Dictate*: Since coaches (you, dear colleagues, know this) often select based on "beauty" and "textbook conformity," everyone who moves "differently" is discouraged early on or labeled a "recreational-sports case".
+* *Methodological Helplessness*: Since *Linear Pedagogy* recognizes only one path to success (the coach's path), a classic coach simply doesn't know how to deal with a system that uses different leverage pathways or perceptual channels. They can only see "errors" where "adaptation" is actually taking place.
+
+If we take the principles of *Differential Learning* and the *System-Destruction Approach* seriously, we have to admit: A fencer who, due to a disability, was forced to organize their system in a radically individual way is the ultimate nightmare for any standard athlete. They bring with them a variability that can't be simulated in training.
+
+That's why we don't see these people at the very top of the world: our coaches treat them like broken clocks that need fixing, instead of understanding them as highly specialized race cars with a different kind of chassis.
+
+We have to be honest: Of course, not every disability is a hidden advantage. Many physical or mental limitations are, in fencing—a discipline that demands extreme speed, precision, and endurance—primarily an obstacle at first.
+
+Anyone with limited leg function will never execute the most explosive three-meter lunge in the world. To deny that would be unfair to the athlete.
+
+Nonetheless, this holds true: degeneracy and self-organization are powerful tools for circumventing problems in unconventional ways. A "disabled" athlete, under the right circumstances, can transport the "normal" fencer into a world that a thousand hours of technical drill have not prepared her for.
+
+*True inclusion in fencing therefore means*: We don't support athletes *despite* a disability—instead, we leverage each individual's unique system configuration to find solutions so brilliant and idiosyncratic that the "norm-world" has no answer for them.
+
+==== The Harmenberg Logic: Your Flaw Is Your Weapon
+
+If you have a physical or mental quirk, you're a born *system destroyer*. Your entire fencing takes place outside of what your opponent learned in their 10,000 hours of training.
+
+* He expects a _parade_ at a specific angle? You don't have that angle at all.
+* He wants to lure you out of your reserve with psychological pressure? Your system responds to completely different stimuli.
+* He wants to draw you into a rhythmic dance? Your rhythm is asymmetrical.
+
+True inclusion in fencing means recognizing: *The "disabled" fencer is the ultimate final opponent for linear pedagogy*. They prove that there is no "ideal technique"—only the efficient destruction of the opponent's plan.
+
+Let's stop pretending we have to "kindly" let these people participate. Let's start realizing that they're showing us what fencing really is: the radical self-organization of a system in order to win under adverse conditions.
+
+=> Maybe the reason we don't see them at the top level is simply the *fear* of "ordinary" fencers to fence someone for whom there's no *textbook*.
+
+== Our System of Chaos - Parrykeet and Dynamic Systems Theory (DST)
+
+If we accept that Bernstein was right and there's no exact repetition, we're faced with a mess-of-a-question: If, as a coach, I can't "drill in" perfect technique—what am I doing in the gym all evening?
+
+We rely on *Dynamic Systems Theory (DST)*: Forget the idea of the coach as a programmer. In DST, you're an *architect of environments*. You build the playground where the athlete's nervous system learns to organize itself.
+
+=== What is a dynamic system? (And why are you one?)
+
+A dynamic system is a structure made up of many parts (muscles, nerves, emotions, blade, opponent) that interact with one another without there being a "boss" who controls everything. Think of a flock of birds: there's no leader telling each bird where to fly. The formation emerges from simple rules and the reaction to the neighbor.
+
+include::partial$methodik/image-self-organized-fencer.adoc[]
+
+In DST, we call that *self-organization*
+include::partial$gen/bibliography.adoc[tags=kelso_dynamic_1995]
+. Your body "finds" the solution for a hit when the conditions are right. Your job as a coach isn't to prescribe the solution but to set the *Constraints* (limitations) in such a way that the solution almost inevitably has to emerge
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+.
+
+The Key Points of DST in Fencing
+
+1. *Nonlinearity*: Small cause, large effect. A minimal shift of weight can cause the opponent's entire system to collapse. We don't train in straight lines—we train in thresholds.
+2. *Attractors and Fluctuations*: A stable en garde position is an "attractor"—a state the system likes to return to. But beware: Attractors that are too stable make you predictable. We need a certain amount of noise and instability to stay responsive
+include::partial$gen/bibliography.adoc[tags=haken_theoretical_1985]
+.
+3. *Phase Transitions*: This is the magical moment in the bout. You wait, you lie in wait, and suddenly—a tiny stimulus—the system flips from "Defensive" to "Offensive." This tipping point isn't a decision you make in your head; it's a physical process of your entire system.
+
+include::partial$methodik/image-attractor-landscape.adoc[]
+
+=== Evidence of effectiveness: Does it really work?
+
+You (dear skeptics) are probably wondering now: "Sounds nice—like an advanced physics class—but will my students hit their targets better because of it?" The answer is a clear *yes*. And they'll do it faster than with conventional methods.
+
+* *Higher Learning Rate Through Variability*: Studies on Differential Learning (the practical application of DST) consistently show that groups that never repeat a movement exactly but constantly vary are far superior to conventional "drill groups"
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+; the nervous system learns in differences, not in sameness.
+
+* Transfer success in golf, tennis, and soccer: Whether it's putting
+include::partial$gen/bibliography.adoc[tags=wewetzer_motorisches_2008]
+, the tennis serve
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2008]
+, or a soccer shot on goal
+include::partial$gen/bibliography.adoc[tags=trockel_differenzielles_2003]
+— athletes who train according to system-dynamics principles demonstrate significantly more stable performance under pressure. Why? Because their system has learned to cope with disruptions instead of breaking down because of them.
+
+* *Adaptability in Fencing*:
+include::partial$gen/bibliography.adoc[tags=zeuwts_ability_2017]
+examined elite fencers' ability to correct ongoing actions. +
+ The result: The best fencers aren't those with the "cleanest" technique but those with the highest correction speed. They are dynamic systems that can still adapt their action in mid-motion to changes in their opponent. A rigidly programmed "motor program" could never achieve that.
+
+=== The End of Error Correction
+
+If we take DST seriously, we have to say goodbye to one of the coach's favorite tasks: constant correction. "The arm was too low," "The lunge was too short," "Arm before leg."
+
+Stop that!
+
+When a student makes an "error," it's not a flaw—it's a search process by their system for a solution
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+. If you (dear coach) intervene immediately and dictate the solution, you halt the learning process. You deny the nervous system the chance to become more stable through *Stochastic Perturbations* (random disturbances)
+include::partial$gen/bibliography.adoc[tags=schollhorn_stochastic_2010]
+.
+
+*The new rule is*: If the student doesn't hit the target, don't change their arm position with words. Change the task! Give them a heavier epee, shorten the piste, or patch one of their eyes. Force their system to find the answer on its own. This is the Parrykeet method.
+
+It's time to drop the obsession with control. We don't trust the coach's instructions—we trust the intelligence of biology.
+
+=== Insert: Messing Around for Recreational Sports or Olympic Suitability—The "Serious" Dead End
+
+Nice and good for the little ones, so they stay on track. But when it comes to the national teams, the World Cups, and the Olympic final—that's when we need discipline, that's when we need the tough regimen, that's when we need drilling until the technique sticks!
+
+It's the image of "serious" training that we all have in our minds: sweat, monotony, and absolute mechanical precision. But this is where the most dangerous misconception in our sport lies. We believe that world-class performance comes from eliminating errors. Science and modern tactics tell us: *World-class performance comes from perfecting adaptation*.
+
+When we look at the European elite, we see athletes who have to make decisions under extreme time pressure. In an Olympic final, nothing is "clean." The opponent fences "ugly"—they disrupt, they break the rhythm, the nerves are on edge
+include::partial$gen/bibliography.adoc[tags=harmenberg_epee_2023]
+.
+
+If we've spent years teaching our students what a parry looks like in the clinically pure setting of the lesson, then we've prepared them for a scenario that never occurs at the world's elite level. We've cultivated a *"fragile" technique*.
+include::partial$gen/bibliography.adoc[tags=wulf_attentional_2013]
+. As soon as the opponent disrupts the system, the learned mechanics collapse
+include::partial$gen/bibliography.adoc[tags=wulf_attention_2007]
+.
+
+"Serious" training in the sense of *Ecological Dynamics* doesn't mean demanding less. It means *demanding more*—but in a smarter way. It means constantly plunging the athlete into "functional chaos," which forces them to find solutions that are so stable that they work not only in training but also under the stress of the decisive hit.
+
+==== Why "Messing Around" Is Actually High-Performance Sport
+
+What looks like "messing around" is in reality highly complex *Representative Learning Design (RLD)*.
+
+A world-class fencer isn't distinguished by having their arm extended at exactly the same angle every time. They're distinguished by degeneracy—the biological ability to land the same hit from a thousand different body positions
+include::partial$gen/bibliography.adoc[tags=seifert_key_2013]
+.
+
+A fencer who has learned only the "ideal" lunge is limited. A fencer who has learned through *Differential Learning* to land a hit from even the most absurd off-balance position is unbeatable. They don't have a "technique"—they have a *solution competence*
+include::partial$gen/bibliography.adoc[tags=araujo_what_2011]
+.
+
+==== The Glass Ceiling of Linearity
+
+Traditional drill training puts a glass ceiling over your athletes. They reach a certain level through diligence and obedience. But to push into the world elite, they must break through that ceiling and start reading the game, *disrupting the Braking Distance*, and leveraging *interpersonal synergies*.
+
+The Parrykeet approach isn't a "comfort zone program" for recreational athletes. It's a method that ensures an athlete doesn't just master the movements of fencing but grasps the *essence of fighting*.
+
+So if we want to be world champions, we'll stop training statues. Let's start training architects of chaos. Because in the end, it's not the one who executes the prettiest Parrykeet who wins—it's the one who stays the most stable in the chaos.
+
+== Methodological Foundations of the Parrykeet System
+
+The following methods form the foundation of the Parrykeet method. They are based on our understanding of you as a living, learnable system that grows best when faced with real challenges.
+
+*Here's our YES-PLEASE list:*
+
+* *Ecological Dynamics & DST (Dynamic Systems Theory)*: +
+  We view fencing as an interplay among you, your opponent, and the environment. Everything you do is a form of self-organization
+include::partial$gen/bibliography.adoc[tags=kelso_dynamic_1995]
+ . There's no "boss" in the mind controlling the muscles; the solution emerges at the moment of contact.
+
+* *Constraints-Led Approach (CLA)*: +
+  Instead of telling you how to thrust, we change the contextual conditions (constraints). We shorten the path, use heavier epees, or alter the target area. These "guide rails" force your nervous system to find the most efficient solution on its own
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+.
+
+* *Differential Learning (DL)*: +
+  We celebrate the noise! Instead of "practicing" the same lunge 100 times, we vary each repetition: sometimes deeper, sometimes faster, sometimes with your eyes closed. These constant differences feed your brain with information and stabilize your technique faster than any monotonous drill
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+.
+
+* *Embodied Cognition (Embodied Mind)*: +
+  We stop believing that the brain is a lone pilot steering the body like a lifeless machine. Your thinking happens throughout your entire body. The tactics are "stuck" in your legs and in your feel for the blade. +
+  You don't make a decision in your head and then execute it—the movement *is* the decision. Your épée isn't a tool; it's a sensory organ.
+
+* *Representative Learning Design (RLD)*: +
+  Training must look like fencing. We forgo everything that destroys the link between seeing and acting (perception-action coupling). If you're not reacting to a real opponent, you're not learning to fence—you're learning gymnastics.
+
+* *Small-Sided Games (SSG) & Game-Based Approach*: +
+  We pack tactical problems into small, high-intensity games. You learn Braking Distance and Neutral Zone Engagement not through theory, but by trying not to get caught in the "Stehl-die-Socke" game.
+
+* *Interpersonal Synergies*: +
+  We train the invisible connection between you and your partner. Tactics is what happens between two fencers—not just in your head.
+
+*The NO-THANKS List We Leave Behind:*
+
+* *Linear Pedagogy & Cognitivism*: +
+  We reject the idea that fencing is learned by memorizing "if-then rules." Anyone who has to think first in a bout has already lost
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+.
+
+* *Decomposition of Movements*: +
+  We do not break movements down into lifeless individual parts. A feint without any intention to thrust and without the opponent's reaction is a worthless shell of a movement. We always train the whole
+include::partial$gen/bibliography.adoc[tags=pinder_representative_2011]
+.
+
+* *Grind in and blocked exercises*: +
+  Endlessly repeating the same movement against a lifeless pad or a cooperative partner is the surest way to create learning plateaus. It's sterile training for a chaotic world
+include::partial$gen/bibliography.adoc[tags=simon_metacognition_2001]
+.
+
+* *Exercises without context*: +
+  Individual training against the wall or dry footwork in a group. Why? Because there's no opponent. Without an opponent, fencing's most important constraint is missing. It's like dry swimming on the gym floor.
+
+* *Learning by Insight / Learning by Listening*: +
+  You (dear old-school coaches) like to talk? We don't. While you're explaining, our athletes are already practicing the twentieth quarter parry variation. We want action, not lectures
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+.
+
+=== Insert: Why We Don't Do Half-Baked Things – The End of "A Little Drill Can't Hurt"
+
+When modern insights collide with old traditions, a reflexive compromise usually emerges. Today, in many fencing federations and coach academies, you'll read:
+
+_"The Constraints-Led Approach (CLA) is a wonderful supplement to classical technique training." Or: "We drill the fundamentals first, and then we play around a bit to apply them."_
+
+In sports science, people *jokingly call* this "Ecological Lite." It sounds diplomatic, conciliatory, and peaceful. But from a neuroscience perspective, it's a fundamental mistake.
+
+Leading researchers in Ecological Dynamics, such as Rob Gray
+include::partial$gen/bibliography.adoc[tags=gray_how_2021]
+, would sigh deeply at this compromise. Because the truth is:
+
+*You can't 'do a little' ecological training while simultaneously holding on to an 'ideal technique' (Linear Pedagogy)*. The underlying philosophies of how the brain learns are mutually exclusive.
+
+Here's the explanation of why every bit of classic drill training is not just wasted time but *causes damage* that modern training will first have to laboriously undo.
+
+==== 1. The Problem of "Decoupling" (Decoupled Practice)
+
+Rob Gray argues that movement (action) and perception (perception) interlock in the brain like two gears.
+
+* _During Drill_: The coach spins the action gear (executing the lunge onto a pad or into empty air) while the perception gear stays still (there's no real, unpredictable opponent).
+
+* _The Harm_: The athlete's system learns that actions can be successful without specific perceptual stimuli. You're essentially training a "functional blindness." In an actual bout, the brain then "waits" for commands out of nowhere instead of reacting to the opponent's movements.
+
+* _The Takeaway_: When you learn a technique in drill work, you're learning a solution to a problem that never arises in real fencing.
+
+==== 2. Reinvestment: The Implanted Self-Destruction Mechanism
+
+Drills use explicit instructions ("Hip forward!", "Extend the arm!").
+
+* _The damage_: The athlete learns to internally monitor their movement. Under extreme pressure, the brain falls back on this explicit knowledge (Reinvestment). This interrupts the fluid movement sequence
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+. The athlete "suffocates" under their own knowledge (Choking). An athlete trained in a purely ecological way (with CLA/SSG) never even has these abstract rules in their mind—so they simply can't fall into this trap.
+
+==== The Dirty Secret of the Old Masters
+
+Now the classic Maître will object: _"But my drill lessons have demonstrably produced world champions! How can you deny that?"_
+
+We don't deny the success. But we expose the mechanism behind it: _Drill often leads to success only because the coach systematically can't be a perfect machine._
+
+In science, we call this *Biological Noise* (biological noise).
+
+The Drill Trainer believes he's "programming" the athlete. In reality, his hand trembles, his distance fluctuates by centimeters in every lesson, and his timing is never atomic-clock precise.
+
+* During the lesson, the athlete responds not only to the coach's instructions but also to the coach's unintended variability (the errors!). So the athlete learns _despite the drill_, because, fortunately, the coach fails to be perfect.
+* From an information-theoretic perspective, a signal that is 100% predictable contains zero information. If the coach were as perfect as he demands his athletes be, the athlete's nervous system would have no reason to adapt. The system would fall into standby mode.
+
+==== The Expert-Teacher Paradox (David vs. Goliath)
+
+From this insight emerges a truth that established sports bureaucracies find hard to swallow:
+
+*A dedicated 20-year-old assistant coach with a deep understanding of the Constraints-Led Approach can, in the long run, develop better and more consistent fencers than a former Olympic champion who teaches in the classic lecture format.*
+
+Why? Because the former world-class athlete often suffers from the "curse of knowledge".
+
+He performs things perfectly without being aware of it, but no longer knows how he learned them. He tries to teach his students the outcome of his own 20-year career ("Do it exactly like me") instead of facilitating the search process. This stifles the student's self-organization.
+
+The assistant, by contrast, is the *architect of possibilities*. Since he can't "demonstrate perfectly," he relies on the system. He designs constraints. He's open to "ugly" but functional solutions from the athletes because he's not afraid that a "sacred technique" will be tainted. The solutions his students come up with on their own under pressure belong to them. They're deeply entrenched, individually suited, and extremely error-resistant. The Olympic champion's copied technique, by contrast, is only borrowed—and collapses under pressure.
+
+==== Insert: The "Vaccination Strategy" — How Athletes Hack Drill Training
+
+What does this mean in practice? Can your athletes never again attend a traditional squad training session or a one-on-one lesson with the federation coach?
+
+The answer isn't "No." On the contrary: athletes can and should go there. Not only because they'll encounter excellent sparring partners there. Even the most monotonous drill training and the insistence on rigid technical models don't have to cause harm. In the Parrykeet approach, they can even be useful.
+
+Why? Because, from the perspective of Differential Learning (DL), the requirement to perform a movement exactly in a specific, isolated form is ultimately just one thing: *Another, very extreme constraint.* It's simply another, heavily restricted option on the extensive menu of movement experiences.
+
+However, the prerequisite for this is that your athletes don't walk into this gym unprepared. We need to arm them intellectually. We'll give them a *"mental shield"* to hack the traditional lesson for themselves:
+
+*1. Subversive Variability (The Invisible Noise)*
+
+Instruct your athletes to subtly vary during the rigid drill. They should shift the point of contact on the coach's vest by millimeters with each lunge, delay the timing for the coach in an almost imperceptible way, or change the pressure of their fingers on the grip with each repetition.
+
+On the surface, it looks like the most obedient compliance, one that leaves the coach satisfied. But in secret, the athlete's nervous system remains in an active, neuroplastic "search mode".
+
+*2. The Focus Translator (The Winkelman Hack)*
+
+Traditional coaches love internal focus. They call out things like: _"Bend the back knee more, pull the shoulder back, and extend the elbow earlier!"_
+
+A Parrykeet athlete learns to translate these instructions into external cues in their head in real time. When the national team coach critiques the elbow mechanics, the athlete thinks: _"Throw the tip like a dart straight at that seam intersection on his shoulder."_
+
+He meets the coach's visual expectation but protects his brain from the paralyzing internal focus.
+
+*3. The Emotional Filter (Resilience Against the Deficit Model)*
+
+In traditional systems, coaching often still follows the principle of negative error avoidance—deviations from the ideal image are not infrequently criticized harshly, emotionally chargedly, or destructively. Your fencers must be prepared for that. Prepare them for it using the techniques from the chapter "Mental Aspects / Dealing with Destructive Criticism" (including the coaching cards found there). The athlete must internalize this: the coach's criticism evaluates only the deviation from a paper template—not the athlete's worth as a fighter or the actual functionality of their movement.
+
+*Conclusion*
+
+An athlete who knows _why_ traditional drills take place and how their own nervous system really learns is immune to the side effects of Linear Pedagogy. They give the old system the shape it wants to see and extract for themselves the function they need to win.
+
+== The Most Important Teaching and Learning Methods — and Their Application in Fencing
+
+In this chapter, we move away from the "why" and turn to the "how." The methods we present here—ranging from *Ecological Dynamics* and *Differential Learning* to the *Constraints-Led Approach*—have long been established in modern sports science. They form the foundation for elite performance in soccer, basketball, or tennis.
+
+For fencing, a consistent translation of these principles into daily gym practice has been missing until now. We're changing that now.
+
+=== The Foundation: Ecological Dynamics & DST
+
+Imagine you had to explain to a river how it should flow. Would you tell it, "Move water molecule 432 to the left and molecule 981 a little faster"? No. The river finds its own path on its own. It responds to the slope, to the stones in the riverbed, to the amount of rainfall. It *organizes itself*.
+
+That's exactly the core of *Ecological Dynamics* (Ökologische Dynamik) and *Dynamic Systems Theory* (DST). We don't view the fencer as a machine we program—we see them as a complex, living system that adapts to its environment anew at every moment.
+
+According to DST, movement never arises in isolation within the body. Movements *emerge* (appear) from the interaction of three factors we call constraints (limitations/framework conditions).
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+shaped this model, and it is the key to truly understanding fencing:
+
+1. *The Organism (The Performer)*: That's you. Your height, your explosive strength, your fatigue, your fear, your long or short arms. Your current mood is part of it too.
+
+2. *The Environment (The Environment)*: Everything around you. The opponent (large, small, aggressive, passive), the surface (slippery or grippy), the light, the noise, the referee, the score.
+
+3. *The Task*: What do you want to achieve? Do you want to land a single hit quickly? Do you just want to waste time? Do you want to provoke the opponent? The rules of the bout (target area, time limit) also fall under this.
+
+*Core Statement*: There is no "ideal technique" that exists independently of these three factors. A movement is "good" only if it solves the problems that these three factors present at that specific moment.
+
+==== Practical Example: The Three Faces of the Flèche
+
+Let's bring the abstract model onto the piste. Let's take the *Flèche (diving attack)*. In classic textbooks, there's often only one version: _extend the arm, shift the center of gravity forward, explosive push-off_.
+
+*Scenario 1: The "Classic" (Ideal Conditions)*
+
+* *Human*: You're fresh and explosive.
+* *Umwelt*: The opponent is at medium Braking Distance; their tip isn't directly threatening you.
+* *Task*: Land a direct hit on the torso.
+* *The solution*: Here, the textbook approach works. You extend your arm ("arm before leg"), explode forward, and land a clean hit. The system organizes itself linearly because there's no disturbance.
+
+*Scenario 2: The "Late" One (Reaction to Threat)*
+
+* *Human*: You're a bit slower than the opponent.
+* *Umwelt*: The opponent stands a bit farther away, has withdrawn their blade, and is lying in wait for a counter to the hand.
+* *Task*: Hit him, but deny him the opportunity for a counter
+* *The solution*: If you do "arm before leg" here, your arm becomes the landing zone for his tip. Your system organizes itself differently: you initiate the body first (to bridge the distance), but keep the arm drawn in. Only in the very last moment does the extension happen. A classic coach would yell, "Arm error! You made a wind-up!" DST says, "A brilliant adaptation to a threatening environment."
+
+*Scenario 3: The "Wriggled-Out" One*
+
+* *Human*: You're tired; your legs are heavy.
+* *Umwelt*: The opponent is coming toward you; from mid-Braking Distance, they launch a feint with a secondary intent: they want to draw your counterattack and, in turn, launch a counterattack into it.
+* *Task*: Execute the counterattack without delivering the counterattack to him (with the arm)
+* *The solution*: You launch yourself forward almost without footwork; your arm is crooked, your wrists are twisted. Your arm doesn't move forward at all. You just deflect his blade aside and simply drive the flèche from his legs into his flank. It looks terrible. But the light's on.
+
+*Conclusion*: All three movements are flèches. All three were the _optimal solution_ in their respective situations. If the fencer in Scenario 2 or 3 had tried to force the "ideal image" from Scenario 1, he would have been hit.
+
+==== Self-organization instead of programming
+
+We trust in the body's intelligence. But we must give it the chance to use that intelligence.
+
+A dynamic system can only organize itself if it *immediately feels the consequences of its actions*. This is the blind spot of many classical training methods: we cushion reality. We get the partner to cooperate ("Let him land a hit for once"). We correct verbally before the mistake happens.
+
+*DST demands brutal honesty from the environment.*
+
+If you thrust too short, the light must stay off. If you're too slow, the opposing hit must hurt (or at least light up). Only through this *inherent feedback* ("Knowledge of Performance") does your nervous system learn.
+
+* *The error is information*: If the hit doesn't land, that's not a failure. It's information for your system: "This solution (e.g., this angle, this pressure) didn't work. Adjust!"
+* *Quality must be palpable*: It's not enough to land a hit any old way. The system has to sense: Was the hit solid? Was it fast enough to avoid the counter? Was it precise on the weakest spot of the opponent's parrykeet.org?
+
+==== Design learning environments
+
+If we accept that the fencer is a self-organizing dynamic system, then *our task as coaches changes fundamentally*. We are no longer instructors trying to avoid errors. We are *architects of failure*.
+
+Sounds paradoxical? It isn't. Physically, learning in the brain only takes place when a prediction _doesn't come true_ (prediction error). When everything runs smoothly, the system goes to sleep. So the new golden rule for DST environments is: *Provoke errors!*
+
+Science (among others,
+include::partial$gen/bibliography.adoc[tags=guadagnoli_challenge_2004]
+with the _Challenge Point Framework_) identifies five non-negotiable characteristics that every exercise must have for genuine learning to occur.
+
+*The 5 Pillars of an Effective Learning Environment*
+
+1. *Representativeness (Representative Design)*: +
+   The drill must "feel" like fencing. The information (distance, blade movement, timing) that the fencer sees must be the same as in competition. +
+   -> Check: If you only react to a clap command, it's gymnastics. If you react to the opponent's shoulder twitch, it's fencing.
+2. *Stochasticity & Variability (Noise)*: +
+   The environment must never be static. There must always be some "noise". +
+   -> Check: Can you run through the drill in "sleep mode"? If so, it's dead. It needs more chaos.
+3. *Immediate Consequence (Coupled Feedback)*: +
+   Action and outcome must be directly coupled. A mistake must hurt right away (take a hit). Success must be real (light comes on). +
+    -> Check: Does the coach have to say whether it was good? If so, the design is poor. The fencer must feel it in the outcome.
+4. *Solution Space Instead of Solution Path:* +
+   The environment sets the goal (the "what") but leaves the path open (the "how"). +
+   -> Check: Can two fencers solve the task differently (one using a flèche, the other a lunge) and both succeed? If not, it's drill work.
+5. *The Sweet-Spot Error Rate (Optimal Challenge Point):* This is where the old school and the new school diverge. In the past, the rule was: *"Make the athlete avoid errors."* Today, it's: *"Make the athlete make errors!"* +
+   -> _The Rule_: An error rate of around *50%* is ideal. If the athlete hits 9 out of 10 times, they're no longer learning. The task is too easy. +
+   -> Coach's Task: *Never correct*. An unexpected solution is a solution. An error is a learning space. +
+   -> Coach's Task: *Tighten the constraints!* If the error rate drops, make the strip shorter, the target smaller, or the opponent faster. Force the system back into instability mode, where it has to search and learn.
+
+include::partial$methodik/image-optimal-challenge-point.adoc[]
+
+==== The Tools: Who Supplies What
+
+Let's see how our preferred methods meet these requirements—and how they *productively* use errors.
+
+1. *Constraints-Led Approach (CLA)*: It gives you a sense of what types of constraints you can use to provoke a behavior. It also sets goals that a learning environment can aim for: speed? precision? injury prevention?
+2. *Differential Learning (DL)*: It offers a variety of variants for each movement that athletes can try out. It also helps when athletes are initially too uncreative in finding solutions, or when they are trapped in local attractors.
+3. *Small-Sided Games (SSG)*: Games don't lie. They deliver the immediate consequence.
+
+What does DST require regarding how a learning environment should be designed? What does DST require regarding how I, as a coach, should behave?
+
+==== Summary: The Coach's New Job
+
+*Your* job in training is to push the athletes to the limits of their competence—to the point where they fail.
+
+* Is the success rate at 100%? Boring. Crank it up!
+* Is the success rate at 10%? Frustrating. Simplify!
+* Is the rate at 50%? Perfect. Here the synapses are firing. This is where learning happens.
+
+Communicate that out loud and clearly:
+
+* "I want to see you try things, whether they go wrong or not!"
+* "If you're never hit, you haven't taken enough risks!"
+
+Whoever doesn't make mistakes in training has practiced how to lose safely. Whoever fails in training learns how to win in competition.
+
+==== Insert: Why Correction Weakens the Athlete
+
+We need to talk about the dark side of well-intentioned correction. When you (dear coach) shout: _"Not like that! The arm has to be higher!"_, you mean to help. But in your athlete's brain, something entirely different is happening.
+
+The research from
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+shows vividly: external evaluation and correction trigger a stress response in the brain. Focus shifts away from the task (hitting the target) toward the self (the desire "not to fail").
+
+* *The consequence for learning*: Working memory gets flooded with "worries". The learning rate drops because there's no capacity left for the actual motor adaptation.
+* *The consequence for the physique*: It gets even worse. Beilock demonstrated that this social stress even significantly reduces *maximal strength level* and *precision*. A corrected athlete is physically weaker than an athlete who is in the "flow" of experimentation. So, anyone who corrects constantly is literally training their fencers to be weak.
+
+And even setting aside learning rate and maximal strength: the athletes' conscious control is far too crude for centimeter-level decisions. In
+include::partial$gen/bibliography.adoc[tags=gray_links_2011]
+, Rob Gray demonstrated (among elite baseball players) that even professionals are unable to precisely control their movement kinematics through conscious internal cues. The simple instruction to shift the ball-strike point by a minimal amount led to huge, uncontrolled deviations and a collapse of timing.
+
+Whether in training or in competition: when you shout, "Higher hand!", you're trying to adjust a timepiece with a sledgehammer. Under pressure, the nervous system can only organize functional goals ("Hit the shoulder!") but not the internal details of joint positioning. So every detail correction destroys intuitive control instead of improving it.
+
+We assume that, through our *Variations Buffet* (Differential Learning), the learner gets enough options to _on their own_ find the movement that's optimal for them. We trust that the system will automatically weed out the inefficient solutions (the ones that don't land) without our having to butt in verbally.
+
+==== Insert: Why Correction Sometimes Still Works
+
+We've got to be honest: Sometimes, in competition, you call out "Higher hand!" and the athlete does it—and scores a hit. Does that mean science is wrong? No. It just means you paid a very high price for that hit.
+
+The Constrained Action Hypothesis
+include::partial$gen/bibliography.adoc[tags=wulf_automaticity_2001]
+explains the phenomenon: when an athlete tries to consciously correct an automated movement—"Reinvestment" per
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+- , he massively interferes with movement economy. Yes, he keeps his hand higher. But measurements show that at the same time, his reaction time and muscular tension increase. He becomes slower and stiffer.
+
+If it still works anyway, it's often only because:
+
+1. The athlete is already so experienced that they immediately and unconsciously translate your internal command ("Hand") into an external goal ("Hit high").
+2. The opponent happened to be passive and didn't penalize the slowed response.
+
+*The Danger*: You're conditioning your athlete to manually control their system. This works at low speeds. But in the Olympic final, under maximum pressure, this very attempt at conscious control leads to choking.
+
+Does all this mean you have to keep your mouth shut in competition while your fencer is going under? Absolutely not! There's a huge difference between "repairing" (technique) and "navigating" (tactics).
+
+When an athlete can't find a solution under time pressure, their system is often trapped in an unproductive attractor (e.g., repeatedly executing the same unsuccessful Parrykeet). Here, they need help from the outside. But this help must not direct focus inward ("hand higher"); instead, it must open their eyes to new possibilities (affordances).
+
+The scientific background: Research on augmented feedback—e.g.,
+include::partial$gen/bibliography.adoc[tags=sigrist_augmented_2013]
+- It shows that external information concerning the goal or the environment supports learning and performance, whereas information about body movement interferes with them.
+
+*What does that look like in practice?*
+
+Following
+include::partial$gen/bibliography.adoc[tags=winkelman_language_2021]
+("Cueing") and
+include::partial$gen/bibliography.adoc[tags=davids_dynamics_2007]
+("Verbal Guidance"), the following proves helpful:
+
+* Instead of a movement instruction: "Make the lunge longer!" (Internal focus -> Paralysis) Let's say: "Force him all the way to the baseline!" (New task constraint -> The system automatically organizes longer steps).
+* Instead of technical criticism: "Your Parrykeet is too far out!" Let's say: "Seek the blade earlier!" or "Focus on his hand, not the tip!" (Directing attention to relevant cues).
+* Tactical Alternatives as a "Bet": +
+  We frame proposals as experiments, not as commands.
+** _Wrong:_ "You've got to do Circle-Six now!" (Prescribes a fixed solution that might not fit biomechanically at that moment).
+** _Correct:_ "Try seeing if it responds to pressure!" or "Test to see if the line at the bottom is open!"
+
+*The Goal*: We give the athlete a new *tactical task* (a new constraint) that forces their system to reorganize. We don't tell them _how_ they should move—we tell them _where_ or _what_ they should pay attention to. This breaks the block without triggering the "choking" effect of conscious movement control.
+
+=== Core Process: Constraints-Led Approach (CLA)
+
+We now know that the fencer is a dynamic system (DST) that self-organizes. But how do we steer this self-organization without reverting to old patterns of instruction? This is where the Constraints-Led Approach (CLA) comes in. It is the blueprint we use to translate the theoretical insights of DST into practical training exercises.
+
+While DST is the theory (movement emerges), CLA is the practice (How do I provoke exactly this movement?).
+
+_We use it for that reason because other approaches—like Differential Learning and the Game-Based Approach—can be integrated seamlessly, and because it's equally suitable for the 7-year-old beginner (e.g., via simple material constraints like foam swords) as it is for the Olympic fencer (via extreme time and precision constraints)._
+
+The CLA differs from other methods within Ecological Dynamics through two central principles:
+
+1. *Targeted Destabilization*: We don't wait passively for a movement to happen. We actively use constraints to destabilize old, inefficient patterns and force the system to seek new solutions
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+.
+
+2. *Solution Space Instead of Solution Path*: The CLA never defines the movement itself (the "how"). It defines exclusively the boundaries within which the movement is permitted to occur (the "where" and "with what").
+
+That means: The CLA works by changing the *affordance landscape* (the landscape of action possibilities). Imagine the fencer standing in a meadow:
+
+* *Classical Training*: The coach shouts, "Go left!"
+* *CLA Training*: We build a fence (constraint) on the right. The fencer must go to the left to reach the goal. But how they go (walk, run, sneak) is up to them.
+
+*Important*: We *never* force the system into a single ideal movement ("the perfect technique"). That would contradict the principle of *degeneracy* (diversity of solutions). Instead, we *destabilize inefficient solutions* (e.g., standing still) and favor functional solutions (e.g., gaining space).
+
+We don't explain the technique—we make it *functionally attractive*.
+
+==== The coach's three levers (Newell's Triangle)
+
+To change a fencer's behavior, we must turn at least one of three knobs. These three categories of constraints interact constantly with one another. When we change one, the entire system changes.
+
+include::partial$methodik/image-newels-triangle.adoc[]
+
+*1. Organism Constraints (the fencer):*
+
+These are the athlete's internal characteristics.
+
+* *Structural (slowly changeable)*:
+** Body height: During growth, continuously adapting one's technique to the new height is essential.
+** Reach: Even at the senior level, reach can be altered (trunk rotation, shoulder extension, lunge depth, ...)
+** Muscle fiber distribution
+** Genetic flexibility (collagen structure / hypermobility): Some people are born with softer connective tissue, which leads to above-average joint mobility
+include::partial$gen/bibliography.adoc[tags=hakim_joint_2003]
+
+* *Functional (quickly changeable)*: Fatigue, fear, motivation, concentration, pain. +
+ -> _Application_: We deliberately use pre-fatigue to force economical movements. A fatigued arm no longer makes unnecessary flourishes.
+
+*2. Environmental Constraints (The Environment):*
+
+These are the external conditions that affect all fencers equally. _Environment_ is not just the lighting in the gym. Environment is the *totality of the psychophysical atmosphere*.
+
+As a coach, you may become a director who manipulates the set and the script in such a way that the drama (the learning effect) is maximized. In this part, we'll give brief examples of these constraints. You'll find more possibilities in the Coach chapter.
+
+** *Physical*: +
+  Here, we manipulate the physics of space and perception. Examples:
+*** *Space Geometry* (The Tube vs. The Arena): We don't fence on the 14m piste; instead, we fence in a triangle, a circle, or an extremely narrow corridor (50cm wide), where leaving it means losing points immediately. (Forces linear precision or a rotating evasive movement.)
+*** *Surface Topography* (Instability): Fencing on soft floor mats, balance pads, or an inclined plane (e.g., one side of the piste raised). (Forces a lower center of gravity and a more stable core.)
+*** *Visual Barriers* (Fog of War): We hang cloths or nets across the piste, obscuring the view of the opponent's legs or torso. (Forces anticipation via the blade/shoulder).
+*** *Acoustic Overlay* (Stress-Audio): Loud, rhythmic music (techno vs. waltz) or pre-recorded combat noise (screams, clanging metal) via headphones/speakers. (Forces decoupling of rhythm and acoustic cues).
+*** *Strobe Glasses* (Visual Disruption): Use of "shutter glasses" that briefly interrupt vision. (Trains the brain to fill in gaps in visual information—snapshot perception).
+*** *Objects in Space* (Obstacle Fencing): Cones, ropes, or medicine balls are placed on the piste; you must dodge them without taking your eyes off your opponent. (Trains peripheral perception and proprioception).
+*** *Resistance on the Body* (Drag): Fencing with a light resistance band at the hip (a rubber band attached to a partner or post) or with a parachute/braking sail on the back. (Dramatically alters the force-velocity relationship).
+*** *Asymmetric Weight* (Imbalance): Wearing a weight cuff on only one leg or arm (not the weapon arm). (Forces the system to constantly recalibrate balance).
+*** *Tactile Disturbance* (Wind/Touch): Fans that generate strong crosswinds, or coaches who use pool noodles to disturb/touch from the side. (Desensitization to irrelevant stimuli).
+*** *Olfactory Irritation* (Olfactory Distraction): A cloth on the mask with menthol or the use of unusual odors in the gym. (Sounds absurd, but it's a massive stressor for the limbic system—one you've got to learn to "breathe through").
+
+** *Social/Cultural*: +
+  Here, we manipulate pressure, hierarchy, and emotions. Examples:
+*** *Unfair Referees* (The Bad Ref): The judge makes intentionally and obviously incorrect calls or heavily disadvantages a fencer. (Trains frustration tolerance and focus on "undoubted" hits).
+*** *Trash-Talk & Provocation*: The opponent or spectators may (within agreed limits) verbally provoke, insult, or tease. (Trains emotional stability / stoicism).
+*** *Hierarchy Inversion* (David vs. Goliath): A beginner gets "domiciliary authority" and may set the rules; the pro must comply. Or: The "star" must fence with the worst equipment. (Breaks up status thinking).
+*** *Alliance Formation* (2 vs. 1): Two fencers may coordinate (e.g., via shouts or signals) on how to tactically wear down the third. (Simulates the pressure of fencing against a "club bloc".)
+*** *The "Traitor"* (Sabotage): In team matches, a team member works (secretly) against their own team (gives false tips, cheers quietly for the opponent). (Increases social uncertainty and forces independent thinking.)
+*** *Artificial Consequences* (High Stakes): "Whoever loses this bout has to sweep the gym / pay for the cake / sing." (Simulates final-pressure through real social costs).
+*** *Role-Playing* (Fake Identity): "Fence as if you were the most arrogant Olympic champion in the world" or "Fence like a fearful beginner". (Undoes your own inhibitions and behavioral patterns).
+*** *Commentator Pressure*: A "live commentator" loudly narrates every action through a microphone (critically, praisingly, or mockingly). (Trains the filtering out of external evaluation.)
+*** *Scoreboard Manipulation*: The display shows incorrect scores or runs backward. (Forces focus to be on the action, not on the outcome).
+*** *Silence* (Isolation): Absolute quiet in the gym; no one may talk, clap, or shout. (Often creates more pressure than noise, because you hear every breath—the "library effect").
+
+
+*3. Task Constraints (The Task):*
+
+* *Rules* +
+  Here we change the physics of the game and force the system to adopt new tactics. Examples:
+** *The Ground Is Lava* (Zone of Death): Anyone standing with both feet in the rear third of the piste (the last 2 meters) loses the point immediately. (Forces aggressive forward defense and neutral zone engagement).
+** *Freeze-Tag* (Stop Dance): At the whistle, both must immediately "freeze" in their positions. Anyone who wobbles loses. (Tests balance and stability in every phase of movement).
+
+* *Equipment*: +
+  Here we defamiliarize the material to recalibrate sensory input. Examples:
+
+** *The Heavy Hand* (Heavy Weapon): Fencing with a weight cuff (200–500 g) on the wrist or directly on the bell guard. (Forces an extremely economical hand movement, since "flailing" becomes impossible).
+** *The Bludgeon*: Fencing with 4mm steel balls attached directly to the tip ("flailing" becomes almost impossible)
+
+* *Target Specification* (Goal / Task Goal) Here we define what "success" means. Examples:
+
+** *Sniper Mode* (Precision only): We put an old T-shirt with "water bomb" balloons on a fencer. Their opponent is supposed to make them burst.
+** *The Provocateur* (Draw the Foul): The goal isn't to score, but to lure the opponent into an invalid action (e.g., stepping out of the piste, touching the ground, weapon contact with the wrong arm). (Teaches psychological warfare).
+
+=== Training Practice: Representative Learning Design (RLD)
+
+Traditional fencing training often separates technique (movement execution) from tactics (decision-making): We practice steps in lines or thrusts on pads, we practice Kreissixt thrust, we practice parade-counterpareade thrust.
+
+All of it in the hope that our female athletes will later be able to put these isolated skills together in the bout.
+
+Research on *Representative Learning Design* (RLD) shows that this hope is misplaced. An exercise is effective for learning in relation to competition only if it contains *information from the competitive environment*. If the specific information (e.g., the distance to the opponent) is missing, the brain learns a movement that neurologically has nothing to do with the fencing action
+include::partial$gen/bibliography.adoc[tags=pinder_representative_2011]
+.
+
+RLD doesn't require that training look exactly like competition (attire, judging). It does require that the *perception-action coupling* remain intact.
+
+The scientific problem with traditional drills: When an athlete performs a lunge at a fixed wall pad or at a cooperating training partner, they decouple the action from perception:
+
+* *Missing Variability*: The training partner hardly moves. And if they do, it's only to cushion the pain upon landing. In combat, however, the lunge must constantly be adjusted to the fluctuating distance (Seifert et al., 2013).
+
+* *Wrong Trigger*: The athlete often initiates the lunge on their own or in response to an acoustic signal (a clap). In a bout, however, the trigger is almost always visual (a gap, a movement by the opponent). Few training partners can realistically simulate these _affordances_ in an isolated training setting.
+
+* *Transfer loss*: Studies show that skills trained in isolation can hardly be recalled under stress (competition), since the brain has not linked the movement to the corresponding trigger
+include::partial$gen/bibliography.adoc[tags=davids_dynamics_2007]
+.
+
+That's why we never train actions without the context of an opponent. Even in the simplest drills, a partner must be present—one whose behavior (distance, blade position) triggers the action and who credibly tries to prevent success.
+
+==== Information and Affordances: Learning to Read the "Invitations"
+
+Fencing is primarily the management of *affordances* (opportunities for action).
+
+After
+include::partial$gen/bibliography.adoc[tags=gibson_ecological_1979]
+, we don't perceive the environment in meters or seconds—we perceive it in possibilities: _"Is the opponent close enough for a hit?"_ or _"Is the blade far enough away for a direct lunge?"_.
+
+Eye-tracking studies in fencing
+include::partial$gen/bibliography.adoc[tags=hagemann_visual_2010]
+show that experts place their visual anchor points on the opponent's torso and armed hand in order to read the opponent's intentions early. Beginners often look at the blade or into space.
+
+* *Implication*: When we do drills without an opponent, we deprive the athlete of the opportunity to train this "reading."
+* *Practice*: We must create situations in which the partner offers real affordances. The partner must not artificially reveal the opening (cooperatively); instead, they must reveal it in such a way that it constitutes a real but fleeting invitation
+include::partial$gen/bibliography.adoc[tags=withagen_affordances_2012]
+  . Only in this way does the system learn to recognize time windows.
+
+==== Problem Handling: Missing Suitable Partners
+
+Often, specific opponents (e.g., left-handers or extremely fast fencers) are missing in training. Here, we use constraints to simulate the information, not the person:
+
+* To simulate speed, we reduce the distance or use resistance bands to speed up the partner. This forces the athlete to process information more quickly without needing a world-class partner.
+
+==== Simplification (Vereinfachung) vs. Decomposition (Zerlegung)
+
+*Not very functional: Decomposition (Zerlegung)*
+
+Here, a complex movement is broken down into parts: e.g., first isolate the footwork, then isolate the arm work, or first the preparation and feint, then the bypass and lunge.
+
+Scientific Critique: *Part-Task Transfer* is low
+include::partial$gen/bibliography.adoc[tags=fontana_whole_2009]
+for continuous movements like fencing
+. Putting the parts together under time pressure often fails because the dynamic interactions (synergies) between the legs and the arm weren't learned during isolated training.
+
+*Faster and More Stable: Simplification (Vereinfachung)*
+
+Here, the holistic nature of the task (opponent + decision + movement) is preserved, but *the complexity* is reduced through constraints
+include::partial$gen/bibliography.adoc[tags=chow_nonlinear_2022]
+.
+
+Examples:
+
+* _Time_: We fence in slow motion (both partners move slowly) to train perception. The coupling remains intact.
+* _Space_: We shorten the distance but remove the footwork (fencing while sitting/standing) to focus on the hand. However, the opponent remains active and uncooperative.
+* _Equipment_: Use of lighter weapons or foam to reduce fear.
+
+=> We simplify the conditions under which fencing takes place, but we never decompose fencing itself.
+
+Simplification is a powerful tool, but it carries a risk: if we maintain the simplifying constraints for too long, the athlete will adapt _to the exercise_, not _to fencing_. She'll become world champion at slow-motion fencing, but will fail at real speed.
+
+According to the *Challenge Point Framework*
+include::partial$gen/bibliography.adoc[tags=guadagnoli_challenge_2004]
+, we align the functional task difficulty with the athlete's ability:
+
+The system has stabilized when the success rate is above roughly 70 %. By then at the latest, the simplifications will be removed again.
+
+_Example: If, in "Fencing While Sitting" (no footwork), the student lands a touch with the hand 7 out of 10 times, we stand up right away._
+
+We often don't remove simplifications abruptly; instead, we let them *fade out* (Fading)
+include::partial$gen/bibliography.adoc[tags=porter_systematically_2010]
+.
+
+_Example: We don't remove the tennis ball (large target) and immediately go for the tip (smallest target); instead, we use the whole arm as an intermediate step._
+
+=== The Turbo Learning Method: Differential Learning (DL)
+
+Let's move on to perhaps the most radical method in our toolbox. In classical instruction, *variation* is regarded as the enemy. When a student performs the lunge short at times, long at other times, with the arm low at times and high at other times, the classical coach shouts: _"Concentrate! Do it properly!"_
+
+Better would probably be: "Perfect! Do it differently again!"
+
+Here, we use the insights of Wolfgang Schöllhorn
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+. His research on *Differential Learning (DL)* has shown that we don't learn a movement by copying it but by *circumscribing the solution space*.
+
+==== Using Noise: Why Variability Is Good (Repetition without Repetition)
+
+Remember Bernstein? There's no identical repetition. If you try to force an "ideal technique," you're fighting biology. With Direct Learning, we turn the tables: we deliberately amplify the noise!
+
+*The Principle of Interpolation*: +
+Imagine you want to hit the center of a target.
+
+* *Classic*: You always aim at the center. If you miss, you get frustrated.
+* *Differential*: You deliberately miss to the left once, to the right once, over once, and under once.
+* *The Effect*: Your brain unconsciously calculates the mean value (*Interpolation*) from these extreme edge points. It learns the _structure_ of the target much faster than if it were practicing only the center.
+
+In fencing, this means: we let the athlete probe the *peripheral region of the solution space*. A student who has learned to score from an extremely deep squat _and_ with straight legs has a stable solution for everything in between
+include::partial$gen/bibliography.adoc[tags=kerr_specific_1978]
+.
+
+Anyone who only practices the "neutral stance" will collapse as soon as they lose balance
+include::partial$gen/bibliography.adoc[tags=stergiou_optimal_2006]
+.
+
+include::partial$methodik/image-classic-vs-differential.adoc[]
+
+*Important*: The goal is *overall stability through small-scale adaptability*. The hit remains stable, but the path to it (the joint positions) varies constantly.
+
+=== Play as Teacher: Small-Sided Games (SSG) & Game-Based Approach
+
+Many coaches (and, unfortunately, many parents too) have a completely wrong idea of play in training. They see it as a "reward" at the end of the session or as a "break-up activity" to keep the kids from running away. When things get "serious," though, the games get put away and the drills get taken out.
+
+But play isn't a break from learning. *Play is the highest form of learning*.
+
+In modern sports science (especially in soccer and rugby), the term *Small-Sided Games* (SSG) has become established. These are games played in a reduced space with few players, yet they contain the _entire complexity_ of the real sport.
+
+include::partial$methodik/image-poolnoodle-fencing.adoc[]
+
+Why is this better than any drill? Because a game never lies. It delivers *immediate consequence* (win/loss), *maximum variability* (opponents are unpredictable), and *high repetition rates* of decisions.
+
+==== What Makes a "Good" Game (The Quality Check)
+
+Not every game is good fencing training. "Blind Man's Buff" may be fun, but it has nothing to do with epee fencing. Based on Thompson's (2008) criteria and the principles of Ecological Dynamics, an SSG must meet three strict criteria:
+
+*1. Inclusion Instead of Elimination (The "Respawn" Principle):*
+
+Many classic games (like "Musical Chairs" or some tag games) are based on elimination. If you make a mistake, you're out and have to watch.
+
+This is pedagogically problematic: precisely the weaker athletes—the ones who need the training most—get eliminated first and practice the least.
+
+=> The rule: Nobody gets eliminated! We're using the *"Respawn" principle* from video games. Anyone who gets hit/caught has to do a quick "penalty task" (e.g., run to the baseline, do 3 squats) and can _immediately_ jump back into the game.
+
+*2. High Engagement Level (No Waitlines):*
+
+Games like "Ochs am Berg" or relay races often involve long wait times. One person runs while ten watch.
+
+=> The rule: A good small-sided game keeps all athletes engaged at the same time. If we need breaks, it's because of exhaustion—not because of organizational shortcomings.
+
+*3. Fencing-Specific Issues (Representativeness):*
+
+Here we need to critically extend Thompson (2008). For us, a game is valuable only if it solves a problem that also arises in a bout: distance, timing, feinting, or stress.
+
+* _Völkerball_: Trains throwing and dodging. Dodging is "semi-useful"; for fencers, throwing is almost useless.
+* _Glove Fencing_: Trains distance, Braking Distance, and second intention. That's worth its weight in gold.
+
+==== Develop Technical & Tactical Intelligence (Implicit Learning)
+
+The biggest advantage of SSGs is that they teach tactics without you having to give a lecture. We call this *Implicit Learning*.
+
+*Example: "Glove Fencing" (Handschuh-Fechten)*
+
+* Setup: Two fencers, no weapons, each holding a fencing glove by the tip.
+* Rule: You must strike the opponent's shoulder or back with the glove (whip it). Hits on the arm don't count.
+* What happens:
+** The fencers notice right away: "If I just charge in, he'll dodge and whack me on the back."
+** Without explanation, they start using *Second Intention*: they feint an attack, provoke the opponent to evade, and use that movement to land the real hit.
+** They learn *distance management*: they must get close enough to score, but stay far enough away so they don't get scored on.
+
+If you had tried to explain "Second Intention" on the board, the kids would have zoned out. In the game, they experience that mindless attacking hurts and clever feinting gets rewarded. The system self-organizes into tactical intelligence.
+
+*Can these skills be transferred to fencing?*
+
+Critics will say, "A glove isn't an epee. The weight is missing; the length is missing. That screws up the sense of distance!" That sounds logical, but it's neurobiologically wrong:
+
+The transfer of skills doesn't depend on whether the equipment is identical, but on whether the *information-regulating variables* are identical.
+
+include::partial$gen/bibliography.adoc[tags=hristovski_how_2006]
+For example, it shows that in boxing, the decision to act depends almost entirely on the _scaled distance_ to the opponent (the ratio of the gap to one's own reach). The specific distance doesn't matter here—what matters is the ratio: the trigger remains *structurally identical*.
+
+The brain trains the "reading" of the critical moment ("Here he comes!"). Whether this moment occurs at 2 meters (epee) or 1 meter (glove) is purely a matter of calibration.
+
+The _competence_ to recognize the closing of the gap and to find the timing for the start is transferred 1:1, since it is based on reading the opponent's *prepared body movements* (Advance Cues)
+include::partial$gen/bibliography.adoc[tags=rosalie_model_2012]
+.
+
+*The Secret Longing for the Game*
+
+Just observe adults standing at the edge of a rope climbing course and watching their eight-year-old children play "Climbing Tag." If you ask honestly, many will whisper, _"I wish there was something like that for us too."_
+
+We often deprive adults of play because we regard it as "unserious." Yet their nervous system longs precisely for this exploratory freedom. The assumption that the adult brain needs "hard, joyless repetitions" in order to change further is false. Studies on motor cortex plasticity in adults
+include::partial$gen/bibliography.adoc[tags=kami_functional_1995]
+,
+include::partial$gen/bibliography.adoc[tags=dayan_neuroplasticity_2011]
+demonstrate that even the mature brain learns fastest through sensory noise, intrinsic motivation, and variability.
+
+*Why Small-Sided Games Are Indispensable Even at the World-Class Level*
+
+_"Games are for kids; drills are for pros."_ This statement has long been refuted in modern sports science. Let's look at professional soccer, rugby, or hockey: there, *Small-Sided Games* (SSG) are the primary training tool for millionaires:
+
+In
+include::partial$gen/bibliography.adoc[tags=gabbett_reactive_2009]
+, Tim Gabbett studied elite athletes (Rugby League) and compared "Skill Drills" (isolated technique) with "Game-Based Training":
+
+* *The result*: Drills did improve technique in the isolation test, but often fell apart under competition pressure. Game-Based Training, by contrast, significantly improved *decision quality* (Decision Making) under high physical pressure.
+* *For fencers*: A senior world champion doesn't lose because they forgot the lunge. They lose because, under stress, they make the wrong decision. SSGs simulate exactly this decisional stress—which drills completely ignore.
+
+A meta-analysis of SSGs in combat sports and team sports
+include::partial$gen/bibliography.adoc[tags=halouani_small-sided_2014]
+: Heart rate and lactate levels are often *higher* in SSGs than in linear drills because the emotional component ("I want to win!") pushes the athletes.
+
+*Implication*: A drill is often a "comfort zone." A game like "Piranha" (one vs. all in a tight circle) forces the elite fencer into a frequency of actions and reactions that he would never achieve in regular sparring.
+
+Precisely elite athletes suffer from "reinvestment" (overthinking) when they are technically corrected
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+. Small-Sided Games force them to find solutions implicitly (unconsciously).
+
+-> Anyone who wants to train world champions must place them in environments that are more complex and chaotic than the World Championship final. A drill is always simpler than reality. A well-designed small-sided game is often tougher than reality. That's why pros use games.
+
+==== Insert: The Science of Efficiency: Drill vs. Game
+
+Are there studies showing how much more efficient small-sided games are? Yes. Here we're looking at *transfer rates* and *decision quality*.
+
+*1. Decision-making competence*
+
+Daniel Memmert
+include::partial$gen/bibliography.adoc[tags=memmert_developing_2006]
+(German Sport University Cologne) compared groups that trained in a classical technical manner with groups that trained using game-based approaches (Teaching Games for Understanding) in long-term studies.
+
+* *The result*: The game groups developed significantly greater *tactical creativity* and made better decisions under time pressure than the drill groups. The drill groups did close the technical gap, but in complex situations (transfer), they remained inferior.
+* *Efficiency Factor*: To achieve the same tactical variability as the game group, the drill group would have to memorize an unwieldy number of "if-then" scenarios—which is hardly possible cognitively.
+
+*2. The Transfer Loss*
+
+In a study with elite rugby players (comparable to fencing regarding tackling/distance), technical drill training was compared with skill-based games
+include::partial$gen/bibliography.adoc[tags=gabbett_game-based_2009]
+.
+
+* *The result*: The drill group did improve on the drill test, but this improvement *hardly transferred to the real game*. The game group improved directly in competitive performance.
+* *The math*: One hour of drills often yields only a *fraction of transfer value* (e.g., 10–20%) for competition. One hour of small-sided games yields almost 100% transfer value because the coupling of perception and action remains intact. So you've got to drill an enormous amount to offset the low transfer through sheer volume.
+
+*3. Implicit vs. Explicit*
+
+Markus Raab demonstrated
+include::partial$gen/bibliography.adoc[tags=raab_decision_2003]
+that "implicit learners" (learning through play with little explanation) make better decisions than "explicit learners" (rule knowledge acquired through drills) in high-complexity situations:
+
+Under stress, explicit learners (drill) were more likely to buckle, whereas implicit learners stayed stable. This means: drill training has to be "tempered" with even more drill in order to be stress-resistant, while game training is inherently more stress-resistant.
+
+=> Tomorrow's world champions won't have more time than yesterday's. But they'll have to solve more complex problems. That's why they can't afford to train inefficiently.
+
+=== The Body Thinks Along: Embodied Cognition & Focus of Attention
+
+For centuries, we've split humans into two parts: the mind, which thinks and plans (tactics), and the body, which carries out these plans like a mindless order-taker (technique). This split is why we so often misunderstand fencing as "chess with muscles."
+
+Modern cognitive science, especially Embodied Cognition (Embodied Cognition), has shattered this mechanistic worldview
+include::partial$gen/bibliography.adoc[tags=lakoff_philosophy_1999]
+. The brain isn't a lone pilot in a flesh robot. Your thinking happens throughout your entire body. Neuroscience studies even show that merely hearing action verbs activates the motor areas in the brain that are responsible for performing that movement
+include::partial$gen/bibliography.adoc[tags=friedemann_pulvermuller_brain_2005]
+. Thinking and acting are physiologically inseparable.
+
+==== The Epee as a Sensory Organ (Why Tactics Reside in the Body)
+
+In the Old World, the fencer plans the attack in their head and then sends the signal to the legs. In the reality of embodied cognition, the movement itself is an integral part of the thought process. When you take the epee in your hand, something fascinating happens: your brain neurologically "maps" the 90 centimeters of steel as a physical extension of your body.
+
+Research on *tool incorporation* demonstrates that, after a short period, the brain treats tools as its own limbs and expands the receptive fields of neurons accordingly
+include::partial$gen/bibliography.adoc[tags=maravita_tools_2004]
+.
+
+You feel your opponent's pressure, tension, and intent through the blade contact long before this information is processed consciously. This is due to the enormous speed of *haptic perception* compared to visual processing. While conscious cognitive processes have a latency of about 300 to 500 milliseconds, fencing interactions often take place in fractions of that time
+include::partial$gen/bibliography.adoc[tags=zeuwts_ability_2017]
+.
+
+Decisions on the piste are therefore mostly pre-reflexive; the system acts before the "I" has finished thinking the thought
+include::partial$gen/bibliography.adoc[tags=libet_unconscious_1985]
+.
+
+That's why tactics aren't something you learn while sitting on the bench. Tactics are in the legs. The theory of *Embodied Choices* shows that our tactical decisions are inextricably linked to our current motor abilities
+include::partial$gen/bibliography.adoc[tags=raab_judgment_2021]
+. Decision-making and movement preparation aren't separate processes in the brain—they influence each other in real time
+include::partial$gen/bibliography.adoc[tags=lepora_embodied_2015]
+.
+
+This means: What you "see" tactically depends on what your body can actually do right now. A fatigued fencer "sees" different tactical solutions than a well-rested one.
+
+When we force fencers to stand still and listen to a lengthy tactical lecture, we deprive them of their actual thinking apparatus. According to the concept of enactivism
+include::partial$gen/bibliography.adoc[tags=noe_action_2006]
+, perception is not a passive reception of data but an active exploration through movement.
+
+==== The Attention Trap: External vs. Internal Focus
+
+If we accept that the body itself "thinks," then as coaches we must stop constantly interfering with it through incorrect instructions. The most effective way to sabotage the body's intelligence is the classic movement correction.
+
+Here we enter Gabriele Wulf's research domain on Focus of Attention (attention focus). She distinguishes two ways in which we can direct our attention
+include::partial$gen/bibliography.adoc[tags=wulf_attentional_2013]
+:
+
+1. *Internal Focus*: Concentration on one's own body parts and joints. (e.g., _"Extend your arm!"_, _"Bend your knees lower!"_)
+2. *External Focus*: Concentration on the effect of movement in the environment. (e.g., _"Drive the tip into the vest!"_, _"Push the ground away!"_)
+
+For you (dear old-school coaches), internal focus feels extremely competent. But for the athlete, it's poison. Research here supports the so-called Constrained Action Hypothesis
+include::partial$gen/bibliography.adoc[tags=wulf_automaticity_2001]
+. It states that an athlete who focuses internally unconsciously interferes with their own automatic, self-organizing processes.
+
+The consequences are overwhelmingly supported by studies: the muscles start working against each other (co-contraction), movement economy declines, accuracy decreases, and force development gets blocked
+include::partial$gen/bibliography.adoc[tags=wulf_attentional_2013]
+: A fencer who thinks about their elbows is measurably slower than a fencer who thinks about the target.
+
+*The Parrykeet Way*: We banish internal focus from the gym. We never instruct the body—we always instruct the environment.
+
+Instead of shouting: _"Pull your wrist inward on the thrust!"_, we shout: _"Thrust as if you're flying in a curve around a tree!"_
+
+Your body instinctively knows better than your consciousness how it must organize the joints to achieve this goal.
+
+*The New Language of Coaching: Images Instead of Biomechanics*
+
+If we can no longer name body parts, then how do we talk? We use the language of implicit learning
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+. We package highly complex biomechanical problems into simple images and analogies.
+
+In his work
+include::partial$gen/bibliography.adoc[tags=winkelman_language_2020]
+, Nick Winkelman shows that the most effective "Cues" (hints) are brief, vivid, and always directed away from the body. Every word you call out during the drill is often one word too many. If you intervene, do so with no more than three words: "Slice through the air!", "Seek contact!", "Stay like a shadow!"
+
+If we conceive of the fencer as a complex, self-organizing ecosystem, then language isn't meant to read an operating manual to them. Language is meant to ignite their imagination and direct their focus to where the bout is decided: outward, toward the opponent's blade.
+
+
+=== Athlete-Centric Coaching: Mental Models and the Architecture of Language
+
+So far, we've talked a lot about biomechanics, constraints, and perception. But there's one factor that looms over everything: How do we turn a beginner into a resilient, confident, world-class athlete?
+
+In the old world, people believed the coach was the undisputed general who forged the "material" (the athlete) in the fire of criticism—a role conception known in sports science as *"Command Style"*, which views the trainer as an autocratic dictator
+include::partial$gen/bibliography.adoc[tags=martens_successful_2012]
+,
+include::partial$gen/bibliography.adoc[tags=mosston_teaching_2002]
+.
+
+*Athlete-Centric Coaching* is based on a fundamentally different insight: The athlete is not a recipient of orders but a highly complex neurobiological ecosystem. And the most powerful tool for shaping or poisoning this ecosystem is language.
+
+==== The Coach-Athlete Relationship and the Power of Words
+
+The quality of communication between the coach and the athlete is the central influencing factor in sports training. It influences the perception of training content, self-efficacy, and action and emotion regulation
+include::partial$gen/bibliography.adoc[tags=jowett_olympic_2003]
+. Communication in the coaching process is never neutral: it exerts—intentionally or unintentionally—a massive influence on the athletes' mental model
+include::partial$gen/bibliography.adoc[tags=mageau_coachathlete_2003]
+.
+
+To understand why this is so, we have to look inside the brain. _Embodied Cognition_ research shows that language and movement are inextricably linked. When a word like "grab" or "pull the trigger quickly" is heard, motor areas in the premotor cortex
+include::partial$gen/bibliography.adoc[tags=friedemann_pulvermuller_brain_2005]
+fire already.
+
+Their words are stored in the athlete's so-called *mental lexicon*
+include::partial$gen/bibliography.adoc[tags=levelt_speaking_1989]
+. This lexicon isn't a static dictionary but a dynamic network of terms, movement memories, and—crucially—_emotional evaluations_.
+
+* *Associative Imprinting*: When the term "lunge" is associated with "fear," "failed attempt," or "coach's bawling out," the willingness to execute it plummets
+include::partial$gen/bibliography.adoc[tags=collins_spreading-activation_1975]
+.
+* *Fluency Effect* (Cognitive Ease): When a verbal instruction (e.g., a metaphor like "feathers in the legs") attaches to existing positive schemas
+include::partial$gen/bibliography.adoc[tags=dervent_examination_2016]
+, the brain perceives it as pleasant, thereby immediately facilitating motor execution
+include::partial$gen/bibliography.adoc[tags=reber_processing_2004]
+.
+
+*The Myth of "Hardness":*
+
+Here, athlete-centric coaching clashes hard with traditional martial arts culture. Delivering *destructive feedback* is still often seen as a sign of "leadership strength": _"You've been doing this for five years, but you don't have a clue!"_ or _"You're hopping around like a crazy chicken!"_
+
+The old (and false) theory held that one had to "shake the athlete out of it" through harsh criticism in order to improve them
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+.
+
+Neurology says: This is poison for performance development. Highly emotionally charged negative feedback activates the limbic system (fear center). This leads to an emotional block that floods working memory and massively reduces access to motor programs
+include::partial$gen/bibliography.adoc[tags=arnsten_stress_2009]
+.
+
+Motor exploration behavior—the core of all learning—is demonstrably inhibited
+include::partial$gen/bibliography.adoc[tags=baumeister_how_2007]
+. The negative metaphors become anchored as strong emotional markers
+include::partial$gen/bibliography.adoc[tags=citron_neural_2011]
+.
+
+Suddenly, the athlete starts paying attention to how they come across externally ("How do I look?") instead of focusing on the process ("How does this feel?"). The movement fragments.
+
+==== Performance processes: Mastery orientation, motivation, and feedback
+
+If we don't lead through harshness and fear, then how do we generate performance? The answer is: We shift the focus. We don't train for performance (_Performance/Ego_); we train for mastery (_Mastership/Task_).
+
+We don't train for short-term performance (_Performance_); instead, we go with a *Mastery Orientation*.
+
+While a performance-oriented climate often drives athletes into the stress of social comparison, a mastery-oriented climate focuses on individual competence development and task mastery
+include::partial$gen/bibliography.adoc[tags=ames_classrooms_1992]
+. Success here isn't defeating the opponent—it's mastering the process—an attitude that makes athletes immune to the pressure of failure
+include::partial$gen/bibliography.adoc[tags=leonard_mastery_1992]
+.
+
+This shift directly addresses the three psychological basic needs of *Self-Determination Theory*
+include::partial$gen/bibliography.adoc[tags=ryan_self-determination_2000]
+, which are absolutely essential for genuine intrinsic motivation:
+
+1. *Autonomy*: The fencer feels that they _may_ find their own solutions (through Differential Learning and free solution spaces).
+2. *Competence*: The fencer feels that they _are growing_ (because the training challenges them but doesn't humiliate them).
+3. *Social Embeddedness*: The fencer feels _accepted_ within a peer group that tolerates mistakes and by the coach.
+
+
+*Feedback as a Mirror, Not as a Judge: The Mindset of Exploration*
+
+In athlete-centric coaching, we don't evaluate the person—we moderate the process. This requires a profound shift in thinking: when a solution fails in training, it's not "failure"; it's valuable information for the athlete's nervous system.
+
+We need to let go of the notion that we just have to "frame criticism positively." This isn't about rhetorical makeup—it's about a genuine *mindset of neutrality*.
+
+*1. Errors as Search Processes (Search Strategies)*
+
+In Ecological Dynamics, we regard a failure as a "search process" in the solution space
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+. When the fencer thrusts past the target, their system is currently testing a boundary.
+
+* *The Mindset*: The coach doesn't think, "He did it wrong." He thinks, "His system is currently calibrating the distance."
+* *The Consequence*: When we say, "An interesting attempt!", that doesn't mean, "You did poorly, but I'm being nice." It means, "Your system has just marked an important boundary. What did you learn from that?" We *validate the exploration*, not the (failed) outcome.
+
+*2. Moving Away from the Deficit Orientation*
+
+Classic coaching is often a "search for the error." The coach's brain is programmed to find deviations from the ideal image. Athlete-Centered Coaching is *resource-oriented*.
+
+* *Training for Mastership*
+include::partial$gen/bibliography.adoc[tags=duda_childrens_1992]
+: We create a climate in which the goal is task completion (_Task Orientation_). In such a climate, an error isn't a negative event—it's a necessary friction point from which competence only emerges.
+* *Authenticity*: A coach who truly believes in *self-organization* doesn't have to lie. They see the "ugly" or failed action as a courageous hypothesis of the body. Therefore, their feedback isn't a "correction" but an invitation to the next hypothesis.
+
+*3. The Shifting of Agency (Agency of Action)*
+
+Instead of feeding the athlete the solution ("You have to..."), we give them back control through our language. This is the core of *Autonomy and Self-Efficacy*
+include::partial$gen/bibliography.adoc[tags=deci_what_2000]
+,
+include::partial$gen/bibliography.adoc[tags=bandura_self-efficacy_1997]
+.
+
+* *Reflection questions instead of judgments*: "What felt different in the hand during this attempt?" or "What do you think surprised the opponent the most just now?"
+* This turns the athlete into an expert on their own movement. The coach goes from being a "judge" who renders judgments to being a "mirror" that helps the athlete sharpen their own perception.
+
+Genuine positive framing isn't a sales trick. It's the deep belief that the athlete is an intelligent system that _needs_ mistakes to become stable. We don't praise failure—we celebrate the *courage to embrace variability*. Those who dare to be "wrong" in training will find the most stable solution in competition.
+
+==== Shaping and purpose-driven development of talents
+
+Here, we revisit our principle: *Talent is a process, not a fate*.
+
+Talented fencers don't fall from the sky, and they can't be reliably identified at age 10 using talent-spotting templates.
+
+They are _shaped_ by continuously feeding their system the right dose of challenges (Constraints) and noise (Differential Learning).
+
+Modern sports science relies here on the _Long-Term Athlete Development (LTAD) Model_
+include::partial$gen/bibliography.adoc[tags=balyi_long-term_2013]
+. Got it—the LTAD isn't based on chronological years but on training age and biological/mental developmental phases.
+
+include::partial$methodik/image-ltad.adoc[]
+
+* *The Misstep of Seriousness*:
+** _The Old Doctrine_: Adult training must look like work (drill, lesson, repetition).
+** _The LTAD Facts_: Acquiring complex skills requires a broad, exploratory foundation _at every age stage_ - sampling per
+include::partial$gen/bibliography.adoc[tags=cote_influence_1999]
+. A 21-year-old beginner benefits from playful constraints (SSGs) just as massively as a child, because their nervous system has to map the space first before it becomes specialized.
+
+* *The Misconception of Early Medals:*
+** _The Old Doctrine_: Anyone who wins tournaments at their current level is doing everything right. Training is geared toward the next victory (_"Train to Win"_).
+** _LTAD Facts_: We breed "Early Winners" who later crash and burn. A large, strong beginner (whether 13 or 23 years old) often wins their first tournaments because they're physically dominant, not because they're tactically smart. If we let them be, they'll develop a dead end of minimal technique and force-based play. In the early phases, LTAD strictly requires "_Train to Train_" (learning to train). A quick win is irrelevant if it's bought with a rigid system.
+
+*The 4 Guiding Principles for the Parrykeet Coach*
+
+From these models, we derive four concrete guiding principles that you will apply when supporting each athlete—from an 8-year-old child to a 30-year-old Olympian:
+
+
+*1. Movement Repertoire Over Specialized Narrowsightedness (Physical Literacy):*
+
+No matter what age an athlete starts at, the foundation has to be broad. A 25-year-old beginner who only stands in en garde and drills lunges will become a rigid fencer. Let adults too throw, balance, and jump asymmetrically. A nervous system that has solved many different movement problems will later adapt to complex fencing tactics much faster.
+
+=> The fencer is carved out of the athlete—not the other way around.
+
+*2. Moderating Transition Phases (Systems in Flux):*
+
+Dynamic systems change. This could be a 14-year-old's pubertal growth spurt (Adolescent Awkwardness), but it could just as well be a 20-year-old's massive muscle gain or a 28-year-old's return after knee surgery. The leverage ratios shift, and the brain has to get to know the body all over again.
+
+* _Wrong_: "Snap out of it—you could do this before!" (Destructive feedback).
+* _Correct_: Accept the instability. Modify the _Environmental Constraints_ to give the system time to recalibrate. Use _Differential Learning_ to integrate the new levers playfully.
+
+*3. Prevent "cheap wins" (The Trap of Physical Dominance):*
+
+If you have a fencer who is very fast, very tall, or extremely quick to react, she will initially win in her performance class by simply extending her arm and waiting for counters.
+
+=> _Coach Intervention_: Destroy this comfort zone in training! Apply _Task Constraints_: "Today, you're only allowed to score by moving forward." Take away her primary physical advantage so she's forced to learn tactical depth and _Braking Distance_. Sacrifice the cheap success on the weekend for genuine World Cup readiness in three years.
+
+*4. Mental Resilience Through Scaled Chaos:*
+
+The development of _Confidence_ (self-confidence) and resilience doesn't grow from constantly repeating things you already can do. Build learning environments where failure is the norm. For the beginner, the game "Hit the Hand" is already chaotic enough. For the elite fencer, scale the game by limiting time and shrinking the space. The game remains a game, but the constraint becomes harsher. A talent isn't someone who never loses. A talent is someone who has learned to reorganize themselves over and over again in chaos.
+
+*Conclusion:*
+
+Purpose-driven talent development is temporary architecture. Whether you're 5 or 25 years old—we're not pouring a foundation for a garden shed (the short-term victory through sheer strength); we're building the foundation for a skyscraper (the open, antifragile championship).
+
+As a coach, this requires you to have the ability to adapt the methodology of the game and the constraints to the respective performance level—without ever falling back into the trap of linear "seriousness".
+
+== Summary: The Parrykeet Manifesto
+
+In this chapter, we've taken you on a wild journey through neuroscience, systems dynamics, and modern sports pedagogy. If you close the book now and head to the gym tomorrow, forget the foreign terms. Just keep these eight essential principles in mind—they're your new operating system as a modern coach.
+
+=== The Magical 8 Insights (Your Checklist for the Gym)
+
+. _Mistakes Are Your Fuel_: +
+  If your fencers hit 9 out of 10 times, the training is too easy. Aim for a success rate of around 50%. The nervous system only learns through failure.
+. _Correct the exercise, not the person_: +
+  Put the whistle away. If a movement is dysfunctional, change the space, the time, the rules, or the weapon (constraints) until the right solution emerges on its own.
+. _Repetition is a lie_: +
+  Never let your athletes do exactly the same thing twice. Vary (Differential Learning) height, width, rhythm, and equipment. Artificial chaos in training makes them stable for the real chaos on the piste.
+. _Stop lecturing_: +
+  Consciousness is too slow for fencing. Use at most three words and external images ("Explode like a cork!", "Slice through the air!") instead of dictating joint angles. Internal focus makes you weak and slow.
+. _No training without an opponent_: +
+  Isolated practice on the wall pad or running steps in a group is like swimming on dry land. Always train the whole thing (Representative Design). A feint with no one willing to react to it is meaningless gymnastics.
+. _Function beats form_: +
+  An "ugly" technique that lands on the opponent and protects against counters isn't a poor posture—it's a brilliant bodily adaptation (degeneracy). The rigid technical ideal is dead.
+. _Playfully to World-Class_: +
+  Small-Sided Games (SSGs) aren't a reward break for kids—they're the most efficient tactical training for Olympians. Play teaches decision-making; drilling destroys it.
+. _The body is smarter than your head_: +
+  On the piste, consciousness is too slow. Your whole body has to "understand" the situation and react before you can form a clear thought. So: less theory while standing, more tactical decisions in full motion.
+
+=== The Literary 8 Knowledge Bits (the Parrykeet Library)
+
+If you ever find yourself in a discussion with an advocate of the old "Linear Pedagogy" or are yourself looking for tools for more modern training—here are the eight most important references on which this book is built:
+
+. *Rob Gray (2021) – How We Learn to Move*: +
+    The currently most important book for modern coaches. Gray dispels the myth that there's "one correct technique" and instead explains how, through variation and problem-solving, we become true experts. A real eye-opener for practice.
+
+. *Wolfgang Schöllhorn (2005) – Differential Teaching and Learning of Movement*: +
+    The radical rejection of mindless grind in. Schöllhorn proves: Variability (noise) isn't a mistake—it's the solution for an extremely rapid and stable adaptation of the nervous system.
+
+. *Johan Harmenberg (2023) – Epee 2.6*: The tactical bible of modern epee fencing. Harmenberg shows how to destroy the opponent's "system" by refusing to play by their rules. This book provides the tactical goal for many of our training methods.
+
+. *Gabriele Wulf (2013) – Attentional focus and motor learning*: +
+    Wulf demonstrates across hundreds of studies why your instructions must be directed outward (at the target). Those who think about their body lose—those who think about the target win.
+
+. *Sian Beilock (2010) – Choke*: Beilock unflinchingly explains why athletes fail under pressure when coaches have trained them to consciously control their movements. A plea for intuitive, unconscious fencing.
+
+. *Eric Thompson (2008) – Using Games in Fencing Instruction*: The practical proof that fencing can be learned through play. Thompson provides the evidence that Small-Sided Games (SSGs) aren't just child's play but the most efficient way to awaken tactical intelligence in fencers.
+
+. *Nick Winkelman (2020) – The Language of Coaching*: +
+    The standard work on language in the gym. Winkelman shows you how to spark the athlete's brain with analogies and short "cues" instead of paralyzing it with long explanations.
+
+. *Markus Raab (2017) – Judgment, Decision-Making, and Embodied Choices*: The scientific proof that tactics and the body are one. Raab shows that Your legs and Your hand have already "decided" before Your head has even understood the problem.

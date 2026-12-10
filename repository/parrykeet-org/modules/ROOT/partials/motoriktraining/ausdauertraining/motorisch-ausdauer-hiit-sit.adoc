@@ -1,0 +1,148 @@
+= Training Plan: HIIT/SIT Combination
+:keywords: exercise
+:uebung-group: Ausdauertraining
+
+ifndef::ownpage[]
+
+xref:page$practices/motoriktraining/ausdauertraining/motorisch-ausdauer-hiit-sit.adoc[Only this exercise]
+
+endif::[]
+
+
+The following training plan, based on
+include::partial$gen/bibliography.adoc[tags=koch_rahmentrainingskonzeption_2017]
+(34), uses alternating high-intensity interval training and sprint interval training.
+
+The "normal run" (unspecified) in the session refers to 95% of the pace of a 6-minute run, which is determined at the beginning of the multi-week session. Depending on the equipment available, the pace or—preferably—the heart rate can serve as the target.
+
+The "Sprint" sessions are always run at the maximum possible speed.
+
+[cols="1,4,1,1"]
+|===
+|Session|Description|Type|Duration
+
+|1
+a|
+* 2 repetitions:
+** 10 times:
+*** 30 s run
+*** 30 s Pause
+** Set rest: 3:30 min |HIIT |22:30 min
+
+|2
+a|
+* 4 repetitions
+** 4 min run
+** 3 min Pause |HIIT |24 min
+
+|3
+a|
+* 2 Repetitions:
+** 8 times:
+*** 8 s sprint
+*** 15 s Pause
+** 3 min series pause |SIT |9:40 min
+
+|4
+a|
+* 7 reps:
+** 2 min run
+** 2 min Pause |HIIT |26 min
+
+|5
+a|
+* 3 Reps:
+** 10 times:
+*** 30 s run
+*** 20 s Pause
+** 3:30 min Set Rest |HIIT |27:50 min
+
+|6
+a|
+* 4 repetitions
+** 4 min run
+** 3 min Pause |HIIT |24 min
+
+|7
+a|
+* 2 Repetitions:
+** 8 times:
+*** 8 s Sprint
+*** 15 s Pause
+** 3 min set rest |SIT |9:40 min
+
+|8
+a|
+* 7 Reps:
+** 1 min run
+** 1 min Pause +
+* 3 min Series Pause +
+* 6 Repetitions:
+** 30 s run
+** 1 min Pause |HIT |25 min
+
+| | *4-6 Days Pause* | |
+
+|9
+a|
+* 4 Reps
+** 4 min run
+** 3 min Pause |HIIT |24 min
+
+|10
+a|
+* 2 Reps:
+** 8 times:
+*** 8 s Sprint
+*** 15 s Pause
+** 3 min set rest |SIT |9:40 min
+
+|11
+a|
+* 10 Reps:
+** 10 times:
+*** 40 s run
+*** 20 s Pause
+** 4 min Set Rest |HIIT |23:20 min
+
+|12
+a|
+* 2 Repetitions:
+** 8 times:
+*** 8-second sprint
+*** 15 s Pause
+** 3 min series rest |SIT |9:40 min
+
+|13
+a|
+* 4 reps
+** 4 min run
+** 3 min Pause |HIIT |24 min
+
+|14
+a|
+* 2 Repetitions:
+** 8 times:
+*** 8 s Sprint
+*** 15 s Pause
+** 3 min set rest |SIT |9:40 min
+
+|15
+a|
+* 3 Reps:
+** 10 times:
+*** 15 s Sprint
+*** 20 s Pause
+** 3 min set rest |HIIT |23 min
+
+|16
+a|
+* 2 repetitions:
+** 8 times:
+*** 8 s Sprint
+*** 15 s Pause
+** 3 min set rest |SIT |9:40 min
+
+| | *3-5 Days Rest* | |
+
+|===
