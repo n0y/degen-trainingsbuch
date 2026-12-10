@@ -1,3 +1,5 @@
+:translate-hint: never
+
 * xref:einleitung.adoc[]
 * xref:methodik.adoc[]
 * xref:coaches-corner.adoc[]

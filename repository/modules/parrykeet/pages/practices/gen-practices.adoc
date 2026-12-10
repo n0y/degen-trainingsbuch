@@ -1,0 +1,69 @@
+
+== Training-Cards
+
+xref:page$practices/mentale-aspekte/destruktive-kritik/cards/kurzintervention-eigene-peergroup.adoc[Brief Intervention: Destructive Criticism from One's Own Peer Group]
+
+xref:page$practices/mentale-aspekte/destruktive-kritik/cards/kurzintervention-sofort.adoc[Brief Intervention: Accidental Self-Directed Destructive Criticism]
+
+xref:page$practices/mentale-aspekte/destruktive-kritik/cards/kurzintervention-tage-danach.adoc[Brief Intervention: Destructive Criticism with a Time Lag]
+
+xref:page$practices/mentale-aspekte/destruktive-kritik/cards/trainingskarte-destruktive-kritik.adoc[Training Card: Staying Strong with Emotionally Negative Feedback]
+
+
+== Endurance Training
+
+xref:page$practices/motoriktraining/ausdauertraining/motorisch-ausdauer-hiit-sit.adoc[Training Plan: HIIT/SIT Combination]
+
+xref:page$practices/motoriktraining/ausdauertraining/motorisch-ausdauer-hiit.adoc[Training Plan: High-Intensity Endurance Training]
+
+xref:page$practices/motoriktraining/ausdauertraining/motorisch-ausdauer-vo2max.adoc[Training Plan: Increase in VO<sub>2</sub>max]
+
+
+== Coordination
+
+xref:page$practices/motoriktraining/koordinationstraining/motoriktraining-koordinationstraining-bsp1.adoc[Exercise: Coordination Drill — Parry/Riposte]
+
+xref:page$practices/motoriktraining/koordinationstraining/motoriktraining-koordinationstraining-bsp2.adoc[Exercise: Coordination Drill — Free Attacks — Competition Format]
+
+
+== Partner Drills (tactical)
+
+xref:page$practices/taktiktraining/partneruebung/fokuskontrolle-treffflaeche.adoc[Focus control: Hit instead of blade]
+
+xref:page$practices/taktiktraining/partneruebung/taktische-preparation-1.adoc[Tactical Preparation: Octave Thrust]
+
+
+== Practice bouts
+
+xref:page$practices/taktiktraining/wettkampfformen/runde-mit-aufgaben.adoc[Round bouts with self-chosen tasks]
+
+
+== Technique training
+
+xref:page$practices/techniktraining/koerperbewegungen/beinarbeit/fleche/uebung-fleche-mit-matten.adoc[Exercise: Fléche on foam mats]
+
+xref:page$practices/techniktraining/techniktraining-treffbewegung-einheit.adoc[Training Session: Thrust Drills]
+
+
+== Lessons
+
+xref:page$practices/techniktraining/lektionstraining/uebungen/technisch/angriff-direkt-beobachtung.adoc[Direct attack with observation of the opponent:]
+
+xref:page$practices/techniktraining/lektionstraining/uebungen/technisch/angriff-kavation-als-reaktion.adoc[Attacks with cavation as a response to parry]
+
+xref:page$practices/techniktraining/lektionstraining/uebungen/technisch/gegenangriff-meidbewegung.adoc[Counterattack with evasion movement]
+
+xref:page$practices/techniktraining/lektionstraining/uebungen/technisch/parade-tief-wurfstoss.adoc[Parry against inside/low attacks, Riposte with a throwing thrust]
+
+
+== Training Plans
+
+xref:page$practices/trainingsplanung/trainingsplaene/120min/2022_2023_120_5a.adoc[Training Plan: Partner Drill and Free Fencing]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-5a.adoc[Training Plan: Steps and Jumps]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-6a.adoc[Wheelchair Fencing Training Plan]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-7a.adoc[Thrust-Thigh Training Plan]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-9a.adoc[Training Plan: Footwork and Fencing Drills]

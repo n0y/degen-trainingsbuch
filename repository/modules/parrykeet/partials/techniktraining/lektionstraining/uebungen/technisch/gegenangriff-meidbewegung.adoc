@@ -1,0 +1,61 @@
+= Counterattack with evasive movement
+:keywords: exercise
+:uebung-group: Lektionen
+
+ifndef::ownpage[]
+
+xref:page$practices/techniktraining/lektionstraining/uebungen/technisch/gegenangriff-meidbewegung.adoc[Only this exercise]
+
+endif::[]
+
+Lesson length: approx. 5 minutes.
+
+.Purpose of the Lesson
+
+* Safety in blade and point control, even under pressure
+* Conscious Management of Defensive Reflexes
+* Improvement of Managing the Available Space on the Fencing Piste
+* Adaptation to changes in anthropometry (e.g., during growth phases)
+* Experiencing the Effectiveness of Various Evasive Movements
+
+.Task Description
+
+Maintain distance with steps. The coach attacks different openings and announces them in advance. The athlete evades the point with their body and scores on any opening themselves. No blade contact!
+
+Consecutively attack the following openings each time:
+
+* Upper inner body
+* Upper outer body
+* Flank
+* Chest center
+* *Thigh*
+* Hand up
+* Foot
+* Mask
+
+.Additional Tasks
+
+Randomly select from these tasks until the lesson length is reached.
+
+* Variation in Movement Execution - Terminal Condition:
+** Hit with arm half/fully/not extended
+** Then stand at close-combat range
+** *Run* right past the coach *yourself* after hitting them
+** ...
+* Variation in Movement Execution - Initial Condition
+** Fence in Quart/Sixt/Oktav/... engagement
+** From Forward/Backward movements of varying speeds (Coach)
+** Standing on the back line
+** ..
+* Variation in spatial/temporal execution
+** Against different attack depths
+** Against attacks with a jump/a lunge/a fléche
+* Spatial execution variation
+** Make yourself as small/large as possible
+** Wide/Narrow Footwork Stance
+* Variation: dynamic execution
+** Hit as fast as possible!
+** First evade, then hit
+** ...
+* Variation Materials/Equipment
+** Unarmed; score by touching with the hand

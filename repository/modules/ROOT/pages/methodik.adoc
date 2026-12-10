@@ -2,6 +2,9 @@
 :description: Trainingsmethoden für das Fechten verglichen: klassische Ansätze gegenüber systemdynamischen Ansätzen
 :keywords: Fechten,Degen-Fechten,Training,Grundlagen,differenzielles Training
 :figure-caption!:
+:translate-glossary: Mensurdisruption -> Braking Distance
+:translate-glossary: Lernens am Modell -> observational learning
+:translate-glossary: einschleifen -> grind in
 
 Seit Camillo Agrippa im Jahr 1553 versuchte, das Fechten mit Zirkel und Lineal zu erklären, träumen wir den Traum der perfekten, berechenbaren Technik. Doch erst mit der Industriellen Revolution vor gut 100 Jahren wurde aus diesem Traum ein Korsett:
 

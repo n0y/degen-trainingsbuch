@@ -1,0 +1,113 @@
+= Training Plan: High-Intensity Endurance Training
+:keywords: exercise
+:uebung-group: Ausdauertraining
+
+ifndef::ownpage[]
+
+xref:page$practices/motoriktraining/ausdauertraining/motorisch-ausdauer-hiit.adoc[Only this exercise]
+
+endif::[]
+
+
+The following training plan, based on
+include::partial$gen/bibliography.adoc[tags=engel_hochintensives_2018]
+, implements high-intensity interval training with two sessions per week (under 30 minutes per session) and has been successfully applied with adults and schoolchildren (12 years old).
+
+The "normal run" (unspecified) during the session refers to 90% of the speed of a 6-minute run, which is determined at the beginning of the 6-week unit. Depending on the equipment available, either the speed or—preferably—the heart rate can serve as the target. When the heart rate is used, the performance pressure is also eliminated; that pressure can be demotivating, especially when starting endurance training.
+
+The "sprint" sessions are always run at the maximum possible speed.
+
+[cols="1,4 ,1"]
+|===
+|Session|Description|Duration|
+
+| 1
+a|
+* 7 repetitions:
+** 1-min run
+** 1-min break +
+* 3-min set break +
+* 6 reps:
+** 30 s run
+** 1 min Pause |25 min
+
+| 2
+a|
+* 4 Reps:
+** 4 min run
+** 3 min Pause |25 min
+
+| 3
+a|
+* 4 Reps:
+** 10 times:
+*** 10 s Sprint
+*** 20 s Pause
+** 2 min Pause |26 min
+
+|4
+a|
+* 12 Reps:
+** 30 s Sprint
+** 30 s Pause
+* 5 repetitions
+** 1 min run
+** 2 min Pause |25 min
+
+|5
+a|
+* 7 Reps:
+** 2 min run
+** 2 min Pause |26 min
+
+|6
+a|
+* 3 Reps:
+** 10 times:
+*** 15 s Sprint
+*** 20 s Pause
+** 3 min set rest |23 min
+
+|7
+a|
+* 9 reps:
+** 1 min run
+** 2 min Pause |25 min
+
+|8
+a|
+* 4 reps:
+** 4 min run
+** 3 min Pause |25 min
+
+|9
+a|
+* 8 Reps:
+** 30 s run
+** 3 min Pause |25 min
+
+|10
+a|
+* 12 Reps:
+** 30 s Sprint
+** 30 s Pause
+* 5 Reps:
+** 1 min run
+** 2 min Pause |25 min
+
+|11
+a|
+* 5 reps:
+** 90 s run
+** 90 s Pause
+* 2 Repetitions:
+** 4 min run
+** 3 min Pause |26 min
+
+|12
+a|
+* 7 repetitions:
+** 2 min run
+** 2 min Pause |26 min
+
+|===

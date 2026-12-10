@@ -1,0 +1,11 @@
+= Mental Aspects
+:description: Efficient training of the fundamental motor skills for epee fencing.
+:keywords: Fencing, Epee Fencing, Training, Combat Sport, Endurance, Speed, Maximum Strength, Coordination, Flexibility
+
+TIP: All content in this chapter is still current. However, we're moving it piece by piece and incorporating it into the new chapter structure.
+
+Mental aspects play a major role in fencing. Lifting and communication determine a large part of training and competition success.
+
+include::partial$mentale-aspekte/kommunikation-coach-athlet.adoc[leveloffset=+1]
+
+include::partial$mentale-aspekte/destruktive-kritik.adoc[leveloffset=+1]

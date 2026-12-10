@@ -1,0 +1,98 @@
+== Individuality of Movements
+
+In addition to the impossibility of performing identical movements
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+, it is now known that the range of variation in individual movements is remarkably wide
+include::partial$gen/bibliography.adoc[tags=schollhorn_identifying_1998]
+at every performance level. For example, analyses of Olympic-level fencers reveal systematic differences in hand posture, step frequency, and hit angle—despite comparable targeting technique.
+
+An ideal technique across individuals can no longer stand as such. It must be distinguished that some variations in movement execution are plainly unsuitable or highly problematic. But learners will in any case quickly eliminate such variations if better-suited variations are offered to them. The prerequisite for this is a rich yet functionally designed practice situation with observable feedback effects.
+
+For coaches too, ideal technique and habit-forming teaching methods are risky: no one can spot all the errors and deviations or reliably assess the consequences of each individual execution. There's a danger of unconsciously reinforcing faulty executions. Fortunately, in the end, habit formation isn't possible anyway, since every repetition must inevitably exhibit new deviations. In any case, the result is a significantly longer learning time.
+
+Building on this, more recent learning methods and theories advocate a considerably more dynamic view of the learning process:
+
+* *Differential Learning*
+include::partial$gen/bibliography.adoc[tags=schollhorn_individualitat_1999]
+assumes that amplifying the fluctuations that naturally occur in the learning process has a performance-enhancing effect and that these fluctuations are used deliberately.
+* The *Dynamic Systems Theory* per
+include::partial$gen/bibliography.adoc[tags=kelso_dynamic_1995]
+uses self-organization and phase transitions in behavior to promote motor development.
+* The *Constraint Led Approach*, e.g., in
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+, introduces the idea that training must shape learning environments—rather than teach idealized technique.
+
+Therefore, we don't want to prescribe an ideal target technique; instead, we want to train within possible (quite broad) solution spaces and learning environments. We assume that human interpolation capacity makes it possible to determine the individual ideal between values already experienced.
+
+NOTE: A fencing-specific example is executing a quart parry: classical technical templates have a precise idea of hand position and movement magnitude. But neither of these are technical goals—they're means that must be adjusted each time depending on the opponent and the environment. +
+ It helps if many hand positions and movement magnitudes are tried out, and if the athlete intuitively chooses the hand position and execution magnitude "somewhere between" previously trained values.
+
+The central goals and ideas are:
+
+* *Self-organization*: Behavior arises from the interaction of system components, not from central control.
+* *Learning as a process of adaptation* to constraints (task, environment, individual)
+* *Nonlinearity*: Small changes (e.g., maturation, tactical training) can have major effects on behavior
+* *Degeneracy*: Different structures can perform the same function—a fencer doesn't need perfect technique; they need a technique that works for them
+* *Emergence*: Talent and performance don't exist beforehand; instead, they arise over time through complex interaction
+
+[[foundations-training-differential-method]]
+== Differential Learning Method
+
+For this training, the peripheral region of the solution space is probed, and within that region the athlete then interpolates in relation to the situation.
+
+NOTE: *Solution Space*: For a straight thrust, the solution space consists of all components that can be varied in order to hit the target without changing the lunge position. For example, the hand can be rotated, or the thrust can be executed with constant or accelerating motion.
+
+Throughout the entire learning process, no task is repeated unchanged; instead, the athlete is always confronted with new tasks. The central approach is to prepare the athlete for the new in an intensified form, since it anyway appears in a attenuated form during simple repetition
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+. So, adaptability to new tasks is emphasized.
+
+One aspect of repetitive learning is the high number of repetitions. This is indeed necessary for the learning process, since only many repetitions lead to relevant neuroplastic changes in the brain
+include::partial$gen/bibliography.adoc[tags=kami_functional_1995]
+. However, care must be taken to ensure that high error rates can still be achieved: If movements are performed almost without errors, then learning can hardly take place anymore.
+
+We want to explain a technique that's new to our students only briefly. Detailed explanations and demonstrations should give way to a high number of repetitions and exploring a broad solution space. In doing so, we must pay attention to intensive feedback: through conscious experience and by making the effects visible.
+
+Constant confrontation with new tasks is one of the core elements of the differential learning method and not only enables interpolation and adaptation to new situations but also ensures that the students make a high number of errors that provide the necessary feedback for neuroplastic adaptations.
+
+Stability at the whole level emerges as an emergent outcome that is cultivated and achieved through adaptability at the small-scale level.
+
+An additional benefit is gained when teaching children and adolescents who, due to continuously changing influencing factors (growth, changes in proportions, …), require constant adjustments to their technique—adjustments that, at least within the group, can no longer be provided by a single instructor
+include::partial$gen/bibliography.adoc[tags=dorner_differentielles_2013]
+.
+
+What's important here is that, when implementing it, the theoretically optimal concrete solution isn't merely stabilized against other solutions through variation. Instead, a solution space is circled around in order to definitely execute new, situationally optimal solutions.
+
+NOTE: For example, a fencer trains attacks from 10 different distances to sharpen reactional adaptation to situational demands.
+
+== Effectiveness and Efficiency of Differential Teaching Methods
+
+In various sports, the differential teaching method has been applied successfully. Studies have been published on a whole range of them. For example, in soccer
+include::partial$gen/bibliography.adoc[tags=trockel_differenzielles_2003]
+, shot put
+include::partial$gen/bibliography.adoc[tags=beckmann_differenzielles_2003]
+, golf
+include::partial$gen/bibliography.adoc[tags=wewetzer_motorisches_2008]
+, tennis
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2008]
+, handball
+include::partial$gen/bibliography.adoc[tags=grubinger_wurftraining_2007]
+, volleyball
+include::partial$gen/bibliography.adoc[tags=romer_differenzielles_2014]
+, and cycling
+include::partial$gen/bibliography.adoc[tags=bauer_veranderung_2007]
+.
+
+In all cases studied, the prediction of greater effectiveness of the differential learning approach—through noise amplification in both beginners and advanced learners—was confirmed (significant to highly significant, p=0.02 to 0.04).
+
+Already by the end of the interventions studied, the advantage over other approaches becomes measurable. In retention tests, not only is a smaller decline in performance measurable, but—contrary to expectations—performance improvements have even been demonstrated.
+
+.Presentation of the Integration of All Learning Theories Using the "Noise" Parameter
+image::int-lernm.png[]
+from
+include::partial$gen/bibliography.adoc[tags=schollhorn_stochastic_2010]
+
+An important criterion when selecting suitable learning methods for club training is their applicability in larger groups. In this context, it should be assumed that each learner brings with them entirely their own, differing prerequisites, which must each lead to different performance optima.
+
+Differential Learning systematically uses task variety so that each person can gain individually relevant movement experiences—even without personal, one-on-one correction from the coach.
+
+If a group is presented with three exercises over 60 minutes, the probability of meeting the prerequisites of all group members is significantly lower than when ten exercises are offered.

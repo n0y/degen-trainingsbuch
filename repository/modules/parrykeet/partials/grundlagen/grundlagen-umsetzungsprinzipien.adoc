@@ -1,0 +1,90 @@
+[[fundamental-implementation-principles]]
+== Implementation Principles
+
+The methodology of differential learning can be successfully applied across a wide variety of domains. This ranges from the studies already mentioned in various individual and team sports to endurance and strength training and all the way to coordination training
+include::partial$gen/bibliography.adoc[tags=rottger_training_2009]
+.
+
+Implementation is based on the principle of variation
+include::partial$gen/bibliography.adoc[tags=wastl_anwendungsmoglichkeiten_2009]
+:
+
+* Orientation toward the individual solution domain
+* Stability Through Variability/Uniqueness
+* Parameter Variation, including contrast formation in the domain of "Invariants" (e.g., rules, including "Attack Without Sight", ...)
+* Errors as a Necessary Prerequisite for Learning
+* Self-optimization
+* self-organizing, nonlinear learning process
+
+In this process, the classic approach of methodical sequences—e.g., according to
+include::partial$gen/bibliography.adoc[tags=heymen_lernen_1986]
+—is also dismantled: in the blocked approach, each exercise is performed, for example, 10 times in a row before moving on to the next one. In the system-dynamic approach, the order is changed randomly. Whereas in the classic blocked approach, major adjustments are needed only at the start of a new exercise, here the number and magnitude of the adjustments vary, leading to faster comprehension and learning of the content
+include::partial$gen/bibliography.adoc[tags=lee_locus_1983]
+.
+. Additionally, variety for the learners increases—and thus their motivation to participate.
+
+If a movement pattern is to be trained, then the goal should be to train the complete movement pattern as quickly as possible—ideally from the start—even if this approach initially produces very high error rates. According to
+include::partial$gen/bibliography.adoc[tags=lee_role_2015]
+, introducing a complex movement in stages leads to poorer learning and retention rates. However, care must be taken to ensure that errors arise from the learners' actions and do not occur randomly, since only such errors improve learning. Complex technique can be practiced holistically but with adaptive difficulty—e.g., with reduced opponent dynamics, a larger target area, etc.
+
+Already
+include::partial$gen/bibliography.adoc[tags=barth_fechttraining_2005]
+indicates that "independent practice" is the fundamental method for learning and training the (technical) elements. With the differential learning method, the variations in the exercises are to be deliberately increased, and no repetitions with identical parameters are to be carried out.
+
+For example,
+include::partial$gen/bibliography.adoc[tags=wastl_anwendungsmoglichkeiten_2009]
+can be varied:
+
+[[umsetzungsprinzipien-variabilitaet]]
+
+* Movement Execution
+** Initial and final conditions (e.g., "crouched fencing stance")
+** Spatial execution (e.g., target heights)
+** Spatiotemporal execution, speed (e.g., lunge from a run)
+** dynamic execution (acceleration)
+** temporal execution (rhythm)
+** Extent
+** Duration
+* Sensory perceptions (restrictions, reinforcement)
+* Materials, equipment
+* Surface, terrain
+* Framework conditions, rules (e.g., only one attack per minute)
+
+In doing so, the adjustments may extend into the program domain—that is, they may alter the technique itself, e.g., by excluding a body part or deliberately using "incorrect" technique.
+
+// TODO das ist ein abrupter Übergang, das sollte man mal besser einführen
+In the group, open play and exercise formats as well as inquiry-based learning should also be used, e.g., according to
+include::partial$gen/bibliography.adoc[tags=beckmann_differenziell_2009]
+.
+
+In motor learning, high error rates should be aimed for. We aim for over 75% of all movements to be performed incorrectly, because only deviations from the desired behavior lead to adaptation in brain structures. This also entails that deviations and their consequences for the learners must be visible
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+.
+
+=== Implementation of Variation in the Sport of Fencing
+
+In the sport of fencing, all parameters can be varied as long as they remain within the limits permitted by the rules and do not lead to avoidable injury risks. When variations fall outside the scope of the rules, care must be taken to preserve a fundamental similarity: variations that are far outside the possible solution space are excluded.
+
+NOTE: Principled similarity means: The movement goal and the fundamental biomechanical structure are preserved, even when situational or kinematic parameters are changed.
+
+In principle, the following variation options are available in technical training:
+
+. Different body positions (normal, stay low, crouched, leaning forward/backward, …)
+. Different hand and weapon grips (engagements, hand rotation, type of grip on the weapon, grip strength, …)
+. Different initial movement types (standing, advancing, retreating, jumping, …)
+. Different speeds (slow, fast, submaximal, maximal, …)
+. Different accelerations (constant, accelerating, decelerating, reversing, ...)
+. Different joint positions (bent, extended, straight arm, bent arm, …)
+. Different muscle tension
+. Different foot positions
+. Different rhythm, number of steps, …
+
+In the simplest case, the selection and combination of the variations to be trained happen at random. The alternative is selection based on the respective training goal, e.g.:
+
+|===
+|Goal | primary variation dimension
+
+|Improve timing | Rhythm, acceleration |Technical robustness | Starting position, joint angle |Situational adaptation | Foot position, opponent distance |Reaction training | Type of movement, speed
+|===
+
+To learn a complex technique, no more than 60 actions (each consisting of different variation combinations) should be completed per training session, across 2 to a maximum of 3 training sessions per week. At the latest by then, the practiced movement should be changed. Complexity should be increased during a single training session.

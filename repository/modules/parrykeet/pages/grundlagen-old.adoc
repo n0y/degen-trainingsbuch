@@ -1,0 +1,21 @@
+= Fundamentals and Methodology (OBSOLETE)
+:description: Fencing Training Methods Compared: Classical Approaches Versus System-Dynamic Approaches
+:keywords: Fencing, Epee Fencing, Training, Fundamentals, Differential Training
+
+**This text is obsolete. See xref:page$methodik.adoc[] instead**
+
+Especially in the case of children and adolescents, but also in the case of every other person, body and mind are subject to constant change. On top of that, every bout and every training session takes place under new conditions. No situation is identical to any previous one.
+
+Therefore, we must not give in to the temptation of overgeneralizing too much and seeking too many commonalities with regard to technical and tactical ideals. The particular qualities of each individual would very quickly fall through the cracks:
+include::partial$gen/bibliography.adoc[tags=kimmerle_jacques_2000]
+.
+
+Instead, we must aim to recognize and train adaptation to new conditions and demands as the most important skill. The key point is that fencers, in every situation—which must always be new and never have been experienced before—must at least remain able to act and must maintain the ability to make appropriate changes quickly.
+
+include::partial$grundlagen/grundlagen-training-klassisch.adoc[]
+
+include::partial$grundlagen/grundlagen-training-differenziell.adoc[]
+
+include::partial$grundlagen/grundlagen-trainerrolle.adoc[]
+
+include::partial$grundlagen/grundlagen-umsetzungsprinzipien.adoc[]

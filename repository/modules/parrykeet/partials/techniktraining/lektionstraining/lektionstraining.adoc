@@ -1,0 +1,70 @@
+= Technical Lesson Training
+
+Fencing lesson training refers to a type of training in which a coach trains individual athletes separately.
+
+Rarely do forms emerge in which multiple athletes are coached simultaneously.
+
+_Technical_ lesson training focuses on teaching the athlete individual technical elements or simple combinations. The combination of multiple actions and their situationally appropriate use are part of xref:page$agilitaetstraining.adoc[].
+
+The selection of the techniques to be trained in each case is primarily the coach's responsibility. Especially with adolescents and adults, they should be included in the selection process.
+
+Especially when building more complex techniques (e.g., Quart-Coupé, Wurfstoß Schulter), methodological sequences are often used that train individual elements independently and combine them only later.
+
+According to the xref:page$grundlagen-old.adoc#grundlagen-umsetzungsprinzipien[Implementation Principles], it's better to break up this blocked approach and randomly vary the order of learning
+include::partial$gen/bibliography.adoc[tags=heymen_lernen_1986]
+.
+
+Additionally, a sufficiently high error rate should be aimed for so that the prerequisite for neural plasticity is met. This failure rate should fall between 60% and 80%.
+
+== For Interacting with Learners
+
+When working with the athlete, the following principles should be observed:
+
+* The need for high error rates must be explained to the athlete in advance, so that acceptance of frequent failure is ensured as a necessary prerequisite: "If you're too good at something, I'll make the exercise harder. That's necessary for learning. If I make it harder for you, that means you're already too good at the exercise."
+
+* An athlete is not reprimanded or criticized. Feedback on the effectiveness of the learned movement always comes implicitly through the experience of success and failure. Unexpected execution variants must be questioned through movement tasks. The athlete will correct them if they are actually ineffective. Otherwise, the variant may be retained.
+
+* *Every* successful execution must be earned by the athlete. Under no circumstances does the coach ensure that an action is successful. The unfiltered feedback from effective actions is the foundation for motor learning.
+
+* Practice session time is drill time. The athlete should be actively doing things themselves for as much of the session as possible. Explanations of theory and background are part of tactical training or, if there's interest, can be done separately. The methods "Learning by Observation," "Learning by Insight," and "Learning by Making Movement Conscious" are considerably less efficient (see xref:page$grundlagen-old.adoc#grundlagen-klassische-trainingsmethoden[Classical Training Methods]).
+
+== Principle of Lesson Work
+
+Fundamentally, technical lessons are structured so that a single technical element is singled out and then performed in as many variations as possible.
+
+For variation, the xref:page$grundlagen-old.adoc#umsetzungsprinzipien-variabilitaet[variables of differential training] and the xref:page$motoriktraining.adoc#koordination-druchbedingungen[pressure conditions of coordination training] are available.
+
+In accordance with the xref:page$grundlagen-old.adoc#grundlagen-umsetzungsprinzipien[Implementation Principles], even in lesson work, a single exercise (=a combination of action and chosen variation) is never repeated. It always moves on to the next combination.
+
+== Examples of technical lessons
+
+The examples are grouped by _attack_, _parry_, _counterattack_, and _engagement_. It should be noted that the distinction between the groups in epee fencing is very blurry—especially between _parry/riposte_ and _counterattack with blade displacement_.
+
+We use the terms as follows:
+
+* The _Attacks_ group assumes that the fencer initiates an action to score a hit on their own.
+* The _Counterattack_ group assumes that the coach initiates an action that the fencer responds to with the intention of scoring a hit themselves and, optionally, avoiding the counter-hit in the process.
+* The _Parrykeet_ group assumes that the coach initiates an action and the fencer foils it while optionally scoring a hit themselves.
+* The _Engagement_ group assumes that the fencer tries to suppress the opponent's initiative and optionally scores a hit themselves in the process.
+
+A complete lesson can last anywhere from 15 minutes to one hour. The duration should be chosen so that the athlete can maintain concentration.
+
+In a lesson, we try to train multiple elements. No single element—including all trained variations—should be trained for more than five minutes straight. After that, we should switch to another element. This is intended to create variation pressure that increases the conditions for neuroplasticity.
+
+== Attack lesson elements
+
+include::partial$techniktraining/lektionstraining/uebungen/technisch/angriff-direkt-beobachtung.adoc[leveloffset=+2]
+
+include::partial$techniktraining/lektionstraining/uebungen/technisch/angriff-kavation-als-reaktion.adoc[leveloffset=+2]
+
+== Counterattack lesson elements
+
+include::partial$techniktraining/lektionstraining/uebungen/technisch/gegenangriff-meidbewegung.adoc[leveloffset=+2]
+
+== Lesson elements for the Parrykeet/ riposte
+
+include::partial$techniktraining/lektionstraining/uebungen/technisch/parade-tief-wurfstoss.adoc[leveloffset=+2]
+
+== Lesson elements for engagement
+
+

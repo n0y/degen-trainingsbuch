@@ -1,0 +1,153 @@
+= Communication from and with Athletes
+
+The quality of communication between coach and athlete is a central influencing factor in sports training. Among other things, it influences the perception and applicability of training content, self-efficacy expectations, and action and emotion regulation in training and competition. Motivation and goal commitment can also be deliberately fostered or hindered through verbal interaction
+include::partial$gen/bibliography.adoc[tags=jowett_olympic_2003]
+.
+
+However, communication in the coaching process is neither neutral nor random: *It is largely determined by the behavior and attitudes of coaches* and—whether consciously or unconsciously—affects athletes' mental models. This gives rise to high demands regarding the *goal orientation and emotional quality* of coach communication
+include::partial$gen/bibliography.adoc[tags=mageau_coachathlete_2003]
+.
+
+[ditaa, format="svg"]
+....
+                           +--------------------------+
+                           | Trainer:in-Kommunikation |
+                           +--------------------------+
+                                        |
+      +---------------------------------+---------------------+
+      |                                 |                     |
++-----------------------+  +--------------------+   +--------------------+
+| Verständnis & Nutzung |  | Selbstbild &       |   | Handlungs- &       |
+| von Trainingsmitteln  |  | Selbstwirksamkeit  |   | Emotionsregulation |
++-----------------------+  +--------------------+   +--------------------+
+                                        |
+                           +------------------------------------+
+                           | Motivation & Zielbindung           |
+                           +------------------------------------+
+                                        |
+                     +---------------------------------------------+
+                     | Grundbedürfnisse nach SDT:                  |
+                     | Autonomie, Kompetenz, Zugehörigkeit         |
+                     +---------------------------------------------+
+....
+
+Effective communication should not only convey information but also address psychological basic needs such as autonomy, competence, and social relatedness in order to enable long-term motivation and development
+include::partial$gen/bibliography.adoc[tags=deci_what_2000]
+.
+
+== Foundations and Mechanisms of Action
+
+Language serves not only communication but also the structuring of experience—especially in motor learning. Athletes often encode and recall movement tasks with linguistic support, such as through instructional phrases like _"jump loosely from the ankle"_. These linguistically encoded units can be understood as part of a motor script and exhibit functional parallels with the so-called chunks in cognitive psychology
+include::partial$gen/bibliography.adoc[tags=miller_magical_1956]
+.
+
+The way movements are described or stored in the mental lexicon significantly influences how easily they can be imagined, recalled, or varied
+include::partial$gen/bibliography.adoc[tags=schack_cognitive_2004]
+.
+
+Embodied Cognition research shows: language and movement are closely linked in the brain. When a word like _"greifen"_ is heard or thought, measurable partial activation of motor areas occurs, particularly in the premotor cortex
+include::partial$gen/bibliography.adoc[tags=friedemann_pulvermuller_brain_2005]
+.
+. This means: if, for example, the phrase _"quickly press the trigger"_ is used, it can trigger a direct *sensorimotor representation*.
+
+Linguistic metaphors—such as _"feathers in the legs"_—effectively support motor learning, provided they attach to existing semantic schemas in the mental lexicon
+include::partial$gen/bibliography.adoc[tags=dervent_examination_2016]
+.
+
+The so-called mental lexicon encompasses the representations stored in the brain of words and their meanings, forms, grammatical properties, as well as their semantic and emotional connections. It is not a static "dictionary" but a dynamically networked, experience-based system that is continuously reorganized through use
+include::partial$gen/bibliography.adoc[tags=levelt_speaking_1989]
+.
+
+In the thinking, language, and movement processes, a part of this network is activated each time. Through spreading activation, neighboring or associated nodes are co-activated, which influences thinking processes and actions
+include::partial$gen/bibliography.adoc[tags=collins_spreading-activation_1975]
+.
+
+The mental lexicon influences the evaluation and implementation of movement tasks through multiple mechanisms:
+
+* *Associative Imprinting*: When the term _"straight jump"_ is associated with terms such as _"fear"_, _"failed attempt"_ or _"teacher"_, willingness to execute the movement decreases. A negative semantic neighborhood can inhibit motivation and movement execution.
+
+* *Connotations & Emotions*: Words in the mental lexicon carry emotional evaluations. These often influence decision-making processes and the execution of motor tasks
+include::partial$gen/bibliography.adoc[tags=citron_neural_2011]
+unconsciously.
+
+* *Cognitive Fluency*: When a verbal instruction is familiar, clearly structured, and well interconnected, it is perceived as simpler and more pleasant. This is known as the Fluency Effect
+include::partial$gen/bibliography.adoc[tags=reber_processing_2004]
+.
+
+However, language can not only trigger responses but also act in a structuring and compensatory manner. Particularly effective are:
+
+* *Metaphors*: Figurative language makes it easier to latch onto existing schemas.
+* *Rhythmization*: Speech rhythm and beat aid in sequencing and timing.
+* *Chunking*: Complex movement sequences are broken down into manageable units.
+* *Verbal anchor*: Individual terms serve as triggers for entire movement patterns.
+
+These effects make language a highly effective tool in motor learning—far beyond pure instruction.
+
+== Model of Language- and Representation-Supported Motor Acquisition (SRBA Model)
+
+.Initial Position
+
+. Mental lexicon contains
+.. Terms, descriptions, metaphors ("powerful push-off", "springiness")
+.. Emotional and social evaluations (e.g., "embarrassing," "cool," "dangerous")
+.. Contextual couplings (e.g., "competition," "error," "success")
+. Movement representations:
+.. Motor schemes (e.g., take-off patterns, balance strategies)
+.. Body sensation and body awareness
+.. Remembrance of past experiences (prior experiences)
+. Influencing factors that had an impact on this state:
+.. Individual Prior Experience
+.. Social attributions (e.g., teacher comments like "no motor talent")
+.. Third-party language (metaphors, labels like "Fail", "Athlete", "unsportlich")
+.. Emotional Markers (e.g., prior shame, pride, fear, group pressure)
+
+.Presentation of the Motor Task
+
+. Forms of Presentation
+.. Language (instructions, metaphors, verbs, analogies)
+.. Demonstration
+.. Visualization (videos, images)
+.. Contextualization (Why is the exercise meaningful?)
+. Interactions / new information collide with existing structures
+.. Anchoring succeeds when linguistic terms can dock onto existing nodes.
+.. Confusion/defense arises when the task is incompatible with existing schemas or contains negatively connoted terms.
+
+.First Reaction to the Presentation / Mental Change Without Movement
+
+. Construction or modification of semantic nodes:
+.. For example, the word "Strecksprung" is ideally reinterpreted from "unpleasant" to "powerful".
+. A new movement representation is formed through imagination.
+. Construction of mental prototypes ("This is what it looks like / feels like").
+
+.Performance of the Movement
+
+.Motor Implementation
+.. Activation of existing motor schemas + attempt at adaptation.
+.. Feedback systems (visual, proprioceptive, auditory)
+. Assessment (ideally internal, partly external)
+.. Subjective feeling: successful/missed, embarrassing/proud
+.. Social feedback: praise, criticism, evaluation by peers or coaches
+
+.Change Through Execution
+
+. Mental Lexicon
+.. New associations (e.g., "jump off" = "easy" instead of "complicated")
+.. Reinterpretation of terms (e.g., "rotation" is de-frightened)
+.. New linguistic labels (e.g., "works," "my thing," "a flow moment")
+. Motor representations
+.. Refinement: The movement is stored more clearly and in greater detail
+.. Construction of procedural knowledge (e.g., a feel for timing, force dosing)
+.. Integration into existing motor patterns (Transfer)
+
+
+**Poor outcomes during execution are a necessary part of the learning process:**
+
+For failure and errors to bring about positive changes, various conditions are necessary or helpful so that the mental model is positively influenced. At the mental level, these are:
+
+* *Positive Verbal Framing*: "That was a valuable attempt," "Interesting solution approach" → prevents negative encoding
+* *Self-Efficacy Focus*: Emphasizing learning progress rather than goal attainment
+* *Permission to Explore*: Failure is experienced as room to maneuver, not as defeat
+* *Explicit Reflection / Follow-Up Questions*: "What did you feel? What was new?" strengthens semantic depth
+* *Available anchors in the lexicon*: If similar movements or terms are already known, the movement can still be understood and embedded despite errors.
+
+NOTE: An illustration here would be helpful.

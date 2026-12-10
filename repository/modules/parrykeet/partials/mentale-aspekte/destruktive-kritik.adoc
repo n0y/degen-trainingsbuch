@@ -1,0 +1,69 @@
+= Dealing with Destructive Feedback
+
+Especially in combat sports, athletes frequently encounter destructive feedback. We define feedback that is negative and highly emotionally charged as destructive feedback.
+
+On the one hand, the source is feedback from coaches who are unaware of the destructive effect (e.g., also because such feedback was regarded as performance-enhancing well into the 1980s). For instance, they use put-downs ("You've been doing this for five years, but you don't know anything about it") or even strong imagery ("You're hopping around like a crazy chicken").
+
+The second source consists of remarks from opponents who deliberately use the tactic before a bout in order to induce uncertainty and doubt.
+
+Especially in combat sports, athletes often encounter destructive feedback. We define feedback of this kind as comments that are framed in a negative, highly emotional, and demeaning manner.
+
+Two main sources of such feedback can be identified:
+
+. *Coach feedback without awareness of negative effects*: Particularly in training cultures that rely on authoritarian or confrontational modes of instruction—such as those that were widespread in sports pedagogy through the 1980s—deprecating remarks like _"You've been doing this for five years, but you still have no idea."_ or metaphorical humiliations like _"You're hopping around like a crazy chicken."_ can still be found today +
+. Such remarks can significantly impair self-image, motivation, and motor performance
+include::partial$gen/bibliography.adoc[tags=goleman_emotional_1995]
+, as well as
+include::partial$gen/bibliography.adoc[tags=jowett_olympic_2003]
+.
+
+. *Psychological warfare by opponents* or their team: In competitive sports—especially in combat sports involving direct confrontation—destructive communication is deliberately used as a means of unsettling the opponent. Such "trash talk"* tactics are meant to provoke doubt, anger, or nervousness in order to undermine cognitive and motor performance.
+
+Such feedback often activates the limbic system and can lead to an emotional block that impairs working memory and reduces the potential to access learned motor programs
+include::partial$gen/bibliography.adoc[tags=arnsten_stress_2009]
+.
+
+An effective approach to dealing with destructive feedback therefore relies on emotion regulation, metacognitive strategies, and language-supported resilience techniques (e.g., reframing, semantic decoupling, or perspective shifting) to neutralize or redirect negative semantic activations in the mental lexicon
+include::partial$gen/bibliography.adoc[tags=gross_emotion_2002]
+.
+
+== Dealing with Destructive Criticism
+
+Destructive criticism refers to a form of feedback on athletic performance, motor behavior, or training behavior that does not aim at constructive improvement but, through derogatory, nonspecific, or emotionally demeaning communication, negatively affects the athlete's motivation, self-concept, or willingness to learn.
+
+NOTE: Examples: +
+  "Others nail it with ease—you're just too slow." +
+  "That was embarrassing—be ashamed!" +
+  "Just give up—there's no point with you."
+
+include::partial$mentale-aspekte/destruktive-kritik/auswirkungen.adoc[leveloffset=+2]
+
+include::partial$mentale-aspekte/destruktive-kritik/ueberwindung-lokaler-optima.adoc[leveloffset=+2]
+
+include::partial$mentale-aspekte/destruktive-kritik/gegenmassnahmen.adoc[leveloffset=+2]
+
+== Building Resilience Against Destructive Criticism
+
+The targeted development of psychological resilience is among the most effective measures for protecting athletes in the long term from the negative effects of destructive feedback. Resilient athletes are better able to process emotional slights, external belittlement, or excessive criticism without their self-concept or motor learning being negatively affected
+include::partial$gen/bibliography.adoc[tags=fletcher_grounded_2012]
+.
+
+For practical resilience building, the following methods have proven effective:
+
+. *"What are you thinking right now?" – Training Cognitive Redirection* Right after genuine but constructive feedback, athletes are asked: +
+_"What was going through your mind just now?"_ +
+This trains athletes to notice automatic thoughts and, if needed, redirect them (reattribution) and to consciously deal with external feedback +
+Example: Instead of "I'll never be able to do this!" say "That was a hint about my timing." +
+Goal: Building metacognitive control over spontaneous self-evaluations
+include::partial$gen/bibliography.adoc[tags=beck_cognitive_1979]
+.
+
+. *Movement Rituals After Setbacks* Small routines like shaking out the arms, conscious breathing, or a symbolic "reset gesture" help process failures physically and emotionally. +
+Example: *"Shake-it-Off" Ritual* after a failed attempt: "I let go—next try." +
+Goal: Embodied Recovery, that is, body-supported self-regulation after a negative stimulus
+include::partial$gen/bibliography.adoc[tags=fustos_embodiment_2012]
+.
+
+Additionally, after a group discussion with the athletes in which the relevant points are addressed, it is advisable to also hand out a training card that the athletes can always keep on hand.
+
+include::partial$mentale-aspekte/destruktive-kritik/cards/trainingskarte-destruktive-kritik.adoc[leveloffset=+2]

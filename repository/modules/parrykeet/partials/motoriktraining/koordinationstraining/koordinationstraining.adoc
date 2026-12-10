@@ -1,0 +1,109 @@
+= Coordination Training
+
+According to
+include::partial$gen/bibliography.adoc[tags=golle_koordinative_2019]
+, coordination refers to the ordered interaction of various parts and processes of a system toward an intended goal.
+
+The current scientific state of knowledge regarding coordinative skills is incomplete. Research gaps exist, and empirically verified alternative approaches
+include::partial$gen/bibliography.adoc[tags=golle_koordinative_2019]
+are present.
+
+Nevertheless, some coordinative exercise formats are sensible and yield good results.
+
+== Fundamentals of Coordination Training
+
+The separate examination of coordination abilities is problematic, therefore, because they are not directly observable, hypothetical constructs
+include::partial$gen/bibliography.adoc[tags=roth_fahigkeitsorientierte_1999]
+and a specific configuration of several abilities with varying weights is always relied upon
+include::partial$gen/bibliography.adoc[tags=hirtz_koordinative_2007]
+.
+
+The viability of the coordination-abilities approach is increasingly being called into question. This particularly applies to the concept of general, overarching coordination abilities. The findings point more toward high skill specificity: there is a strong training effect on performances that are part of the training, but the effects can hardly be transferred to other tasks (see, e.g.,
+include::partial$gen/bibliography.adoc[tags=muehlbauer_relationship_2013]
+and
+include::partial$gen/bibliography.adoc[tags=hartmann_sport_2011]
+).
+
+Nevertheless, general coordination training is often regarded as sensible, with the goals of maintaining out-of-sport action competence, countering training monotony, and preserving confidence in action within problem situations.
+
+As proportions of training,
+include::partial$gen/bibliography.adoc[tags=reischle_swimstars_2016]
+cites, for example, 5% for general coordination training and 10–15% for sport-specific coordination training.
+
+In
+include::partial$gen/bibliography.adoc[tags=golle_koordinative_2019]
+, it is shown that training in general coordination abilities and skill-related technical training are the two poles of the same continuum. Thus, technical training is always also sport-specific coordination training
+include::partial$gen/bibliography.adoc[tags=olivier_grundlagen_2008]
+.
+
+The primary training method in ability-conceptual coordination training is variable practice
+include::partial$gen/bibliography.adoc[tags=hirtz_koordinative_2007]
+.
+
+The variation methods of program-variable, parameter-variable, and condition-variable practice presented there show a clear similarity to differential learning.
+
+== Specific Coordination Training
+
+The maxim holds that the coordination demands in training must always be higher than those in later reproduction. So, exercises that are more difficult and have a greater action density than in the real situation.
+
+For sport fencing, the usual technical elements—used in game formats and partner drills—serve as the foundation. Variable pressure conditions are then always added, ensuring the development of the desired coordinative abilities.
+
+Per
+include::partial$gen/bibliography.adoc[tags=hirtz_koordinative_2007]
+:
+
+*Coordination training = mastered ability + sensory diversity + pressure conditions*
+
+[[koordination-druchbedingungen]] .Pressure Conditions of Coordination Training |==== |Pressure Condition|Dimensions|Exercise Example
+
+|Time a|* available movement time
+* Target speed a|* Parry-Riposte at maximum tempo
+* Choice reaction under time pressure
+
+|Precision a|* Body Position
+* Body Position
+* Hand position
+* Blade position
+* Point Position a|* Targeting Criteria When Hitting
+* footwork on a long bench
+* Stop strikes with a specified contact point
+
+|Complexity a|* simultaneous movement components
+* successive movement parts
+* Included body parts a|* Fencing on an obstacle course
+* Imitation of engagement phrases
+* Engagement against multiple opponents
+
+|Situation a|* Variability of the environment
+* Complexity of the environment
+* Situational Variability
+* Situational Complexity a|* Selection Exercises with Multiple Options
+* Practice bouts with rapidly changing opponents
+
+|Load a|* physical load
+* psychological load a|* exercise after conditional preload
+* simultaneous solving of a mental arithmetic problem |====
+
+include::partial$motoriktraining/koordinationstraining/motoriktraining-koordinationstraining-bsp1.adoc[leveloffset=+2]
+
+include::partial$motoriktraining/koordinationstraining/motoriktraining-koordinationstraining-bsp2.adoc[leveloffset=+2]
+
+== Neuroathletik Training
+
+Neuroathletics deals with the processes of the brain and nerves in the development of movement programs before an action takes place.
+
+The focus is on training perception.
+
+* of the visual system (sight)
+* of the vestibular system (balance)
+* and of the proprioceptive system (body awareness).
+
+The foundation is that the quality of perception and processing in the brain is decisive for whether the athlete as a whole system can deliberately produce maximum performance. When there are problems with perception, the brain responds by reducing the available performance in order to rule out injury risks.
+
+This processing can be optimized in all athletes. Often, deficits in this area can be identified with the naked eye:
+
+* The movements appear awkward.
+* Actions are carried out hesitantly and cautiously.
+* Movements appear inconsistent, are interrupted, or are aborted.
+* Actions are taken cautiously; the athletes seem to lack confidence in their own abilities.
+* The athletes turn away (e.g., during Parrykeet defenses and counterattacks), collapse inward, and draw one leg or the unarmed arm toward the center of the body.

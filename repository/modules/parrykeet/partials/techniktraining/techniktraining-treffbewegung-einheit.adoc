@@ -1,0 +1,109 @@
+= Training Session: Thrust Drills
+:keywords: exercise
+:uebung-group: Techniktraining
+
+ifndef::ownpage[]
+
+xref:page$practices/techniktraining/techniktraining-treffbewegung-einheit.adoc[Only this exercise]
+
+endif::[]
+
+
+.Materials (something similar will do too)
+
+* Foam matting (against the wall), or similar
+* Tennis balls, styrofoam balls, or similar on a string
+* Adhesive tape (painter's masking tape, or similar)
+* Box, bench, or similar
+* Matchboxes
+* felt-tip pen
+* 6-sided cube
+* possibly laser pointer
+* Possibly different "weapons"
+
+.Principle
+
+Thrusts at different targets that are marked. The starting position and thrust variation are varied. Learners form small groups that set tasks for themselves. Two to three people is ideal.
+
+.Notes
+
+* A total of 5 minutes should be practiced at each station.
+* Different "weapons" can be provided: tubes, wooden sticks, ...
+* It has proven effective to play music during the drill.
+* (Unless otherwise specified) the focus should be on *high execution speed*. This is more important than "clean execution". If the drills are performed too slowly, then proprioceptive perception won't match that in real engagement situations, and this will also lead to slower execution in combat.
+* If applicable, execution time can occasionally be measured.
+
+.Stations
+
+_Station 1: Soft Floor Mats_
+
+* Using adhesive tape, five targets are marked between head height and foot height.
+* In front of the mat, six foot positions are marked and numbered, spaced 1 to 3 meters apart.
+
+The learners take turns.
+
+. Roll for foot positions: 1–6 corresponding to the floor markings. If the same number comes up twice, it applies to one of the feet: in the air
+. Dice-based extra task (Alternative: learners come up with their own tasks)
+[numeric]
+ .. Hit as fast as possible.
+ .. Weapon on the ground before every hit
+ .. Close your eyes while thrusting
+ .. Hit with the line, very slowly and carefully
+ .. Between each hit, perform a stretching jump each time
+ .. The weapon-free hand grasps the front ankle
+. Stance-Ready-Go as the starting signal
+
+_Station 2: Swinging Targets_
+
+* The balls are hung on a cord (e.g., on a handball goal).
+
+Learners take turns. Make sure to keep enough distance!
+
+. Roll for the starting position: 1–6 meters of distance between the point and the Ball
+. Roll for footwork (if necessary, you may first need to back up with steps to adjust the distance.)
+[numeric]
+.. With steps
+.. With steps and lunges
+.. with a jump and a lunge
+.. with steps, step back, lunge
+.. with lunge, following through, lunge
+.. with Fléche
+. Position-Ready-Go as the start signal
+
+_Station 3: Box_
+
+* The matchboxes are positioned upright on the edge of the box.
+* Before the station, six foot positions are marked.
+
+The learners must knock over the matchboxes with a thrust.
+
+. Roll for foot positions: 1–6 corresponding to the floor markings. If you roll the same number twice, it applies to one of the feet: in the air
+. Dice Roll Bonus Task (Alternative: Learners Come Up with Their Own Tasks)
+[numeric]
+.. Hit as fast as possible.
+.. Weapon on the ground before every hit
+.. Close your eyes when thrusting
+.. Hit on the line, very slowly and carefully
+.. Between each hit, perform a stretching jump each time
+.. The weapon-free hand grasps the front ankle.
+. Stellung-Fertig-Los as the starting signal
+
+_Station 4: Laser Pointer_
+
+* One person receives the laser pointer
+* The other person starts in such a way that, during footwork, they always stay two meters away from the target.
+
+. Footwork determined by a dice roll:
+[numeric]
+.. Advance, step back
+.. Leapt forward, stepped back
+.. Advance - Leap forward, two steps back
+.. Advance - Lunge, step back
+.. Tripling in place
+.. free footwork
+. Stellung-Fertig-Los as the starting signal
+. After 1-10 seconds, a target is displayed on the wall.
+. The learner must hit this target with a lunge as quickly as possible and stay in the lunge.
+. *Immediately afterward*, another target is displayed.
+. The learner must score with a remise
+. 5 repetitions each

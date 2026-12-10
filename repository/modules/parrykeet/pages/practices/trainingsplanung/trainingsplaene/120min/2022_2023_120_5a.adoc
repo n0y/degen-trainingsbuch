@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$trainingsplanung/trainingsplaene/120min/2022_2023_120_5a.adoc[]

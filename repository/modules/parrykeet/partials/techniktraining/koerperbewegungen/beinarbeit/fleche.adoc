@@ -1,0 +1,34 @@
+= Fléche
+
+The Fléche (also: Dive Attack) is a fundamental action, especially in epee fencing, and is frequently used. It is described in detail, for example, in
+include::partial$gen/bibliography.adoc[tags=molter_erlebniswelt_2006]
+.
+
+A defining characteristic is that balance is sacrificed in favor of greater acceleration. Because of this, a Fléche can't be aborted.
+
+*Crucial* to the success of the Fléche is the correct choice of *mensur* and one's own blade position. In the most common successful execution, one scores the hit before the rear foot touches the ground again—and thus also before equilibrium is restored.
+
+A frequently used element is, after the Fléche, while retreating, dodging to the right or left of the opponent and running past them. This does give the opponent a (direct) lunge backward, but no further scoring opportunities exist.
+
+The run-off sometimes leads to leaving the piste laterally even before the opponent is passed. Technically speaking, this should be assessed as "leaving the piste to avoid a hit." In practice, though, this infraction is penalized only very rarely and can therefore usually be used.
+
+It is permitted to leave the piste laterally with one foot directly before one's own hit, provided that one is hit afterward without any further blade action or change of position. This makes it possible to achieve very steep angles relative to the opponent's target area, especially when the Fléche is combined with an angle thrust.
+
+Details on the coordination between arm and leg during the Fléche can be found under "Thrust and Hit Motion".
+
+That's why we constrain the solution space to be trained like this:
+
+* The starting point is a fencing stance within the valid parameters. Initiation movements are explicitly permitted.
+* The goal is to hit a defined point on the opponent as quickly as possible with the point of one's own weapon.
+* *During this*, the body should be leaned forward so far that the center of gravity is in front of the front foot.
+* The touch should be scored no later than when the rear foot contacts the ground again.
+
+All other parameters should be covered through variations. This applies to, for example (but not exclusively):
+
+* The direction in which balance is abandoned: straight ahead, diagonally forward inward/outward, ...
+* The height and length of the executed jump
+* The goal to which the Fléche leads: hand, arm, body
+* One's own blade position absolutely (high line, low line, ...) and relative to the opponent's blade
+* Movement of the rear shoulder: constant, further forward or backward, ...
+
+The Fléche can, for example, be trained in a partner exercise or with soft-floor mats. It's important to消除 the fear of losing balance by establishing this action as part of the normal movement repertoire.

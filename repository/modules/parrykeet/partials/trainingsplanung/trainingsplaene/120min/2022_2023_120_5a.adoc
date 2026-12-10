@@ -1,0 +1,61 @@
+= Training Plan: Partner Drill and Free Fencing
+:keywords: exercise
+:uebung-group: Trainingspläne
+
+ifndef::ownpage[]
+
+xref:page$practices/trainingsplanung/trainingsplaene/120min/2022_2023_120_5a.adoc[Only this exercise]
+
+endif::[]
+
+:ownpage!:
+
+Duration: 120 min
+
+[cols=".^8,.^1"]
+|===
+
+
+a|
+=== Warm-up
+|*20{nbsp}min*
+
+a|
+==== Rebound Ball
+|15{nbsp}min a|
+==== Drink break and changing
+|5{nbsp}min
+
+a|
+=== Partner exercise
+In two groups, any grouping
+
+include::partial$taktiktraining/partneruebung/fokuskontrolle-treffflaeche.adoc[leveloffset=+3]
+
+include::partial$taktiktraining/partneruebung/taktische-preparation-1.adoc[leveloffset=+3]
+
+|*15{nbsp}min*
+
+a|
+=== Drink, set up electrical pathways
+|*15{nbsp}min*
+
+a|
+=== Free Fencing
+
+Three-person and four-person rounds will be fenced. Pairings will be assigned at random.
+
+The athletes enter the bouts themselves and evaluate and update the bracket on their own.
+
+After that, direct elimination to 10 points. Lower-seeded fencers get a 3-point head start.
+
+_Parallel: Lessoning_
+
+|*60{nbsp}min*
+
+a|
+=== Dismantle
+|*10{nbsp}min*
+
+
+|===

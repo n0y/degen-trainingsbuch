@@ -1,0 +1,2 @@
+.Reaction Time as a Function of the Number of Choice Options
+image::diag-auswahlreaktion.svg[]

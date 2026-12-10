@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$motoriktraining/ausdauertraining/motorisch-ausdauer-vo2max.adoc[]

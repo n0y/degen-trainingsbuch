@@ -14,14 +14,14 @@
     "@djencks/asciidoctor-mathjax": "0.0.9",
     "@types/node": "^26.6.11",
     "citation-js": "0.9.0",
-    "node-llama-cpp": "3.22.4",
     "npm-run-all2": "9.1.0",
     "onchange": "7.1.0",
     "rimraf": "6.1.4",
     "tsx": "^4.23.15"
   },
   "optionalDependencies": {
-    "kirograph": "^1.6.4"
+    "kirograph": "^1.6.4",
+    "node-llama-cpp": "3.22.4"
   },
   "overrides": {
     "vinyl-fs": {
@@ -35,8 +35,7 @@
     "build:generate:practice-pages": "node src/create-practice-pages.js",
     "build:antora": "antora antora-playbook.yml",
     "build": "run-s build:clean build:generate:* build:antora",
-    "translate": "tsx src/translate.ts",
-    "translate:book": "tsx src/translate-book.ts",
+    "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook.yml' --exclude-path .gitignore -i -- npm run build"
   },
   "repository": {

@@ -1,0 +1,50 @@
+== Countermeasures
+
+Of course, destructive feedback should generally be prevented. Experience shows, though, that it still occurs time and again—whether because a coach inadvertently and spontaneously acts wrongly themselves (and, ideally, notices it right away), or also because, for example, at coaching courses, camps, or tournaments, there's contact with untrained coaches who wrongly use destructive criticism as a training tool.
+
+To buffer negative effects, a number of measures are effective. These can be learned in advance (building resilience) or applied afterward (intervention). Particularly effective are:
+
+* *Reframing*: Negatively connotated terms must be actively replaced or devalued by new semantic nodes. +
+e.g.: "What was called a 'crazy chicken' might have been an interesting ad hoc solution."
+* *Trusting social contexts*: A safe space with supportive language ("I see you're up," "Look at what's improved") can overlay damaged nodes.
+* *Metaphorical Work*: New positive metaphors help rebuild the mental lexicon: "Land like a cat" instead of "Flail like a chicken."
+* *Foster self-reflection*: Questions like "What did you feel?" and "What would you have done differently?" strengthen the connection to one's own body schema and create a counterbalance to external devaluation.
+
+
+Destructive feedback should generally be avoided. It is considered one of the most common causes of reduced motivation, self-doubt, and performance blocks in sports
+include::partial$gen/bibliography.adoc[tags=galli_bouncing_2008]
+. Nevertheless, practice shows that such feedback still occurs—due to spontaneous emotional reactions, unskilled communication, or encounters with external coaches (e.g., at training camps or tournaments) who mistakenly regard destructive feedback as performance-enhancing.
+
+To buffer or even reverse negative effects, several compensatory strategies have proven effective. These can be used both preventively (through resilience building) and reactively (as an intervention):
+
+* *Reframing – semantic restructuring*: Negatively charged terms are replaced or devalued by new meaning networks. +
+Example: Instead of "crazy chicken" → _"an unusual, creative ad hoc solution"_ +
+The goal is recoding in the mental lexicon to break the emotionally negative anchoring
+include::partial$gen/bibliography.adoc[tags=schack_representation_2006]
+.
+
+* *Creating socially safe contexts*: Building trust through empathetic, validating language such as: +
+_"I see that you're sticking with it."_ or _"Your landing was already noticeably more stable."_ +
+Such statements strengthen self-concept and counteract dysfunctional knots in the semantic network
+include::partial$gen/bibliography.adoc[tags=ryan_self-determination_2000]
+.
+
+* *Metaphorical Recoding*: Positive, body-proximate images help overwrite damaged movement representations. +
+Example: Instead of _"don't flail like a chicken"_ → _"land softly like a cat"_ +
+Supports mental restructuring through Embodied Semantics
+include::partial$gen/bibliography.adoc[tags=lakoff_philosophy_1999]
+.
+
+* *Self-Reflection Through Targeted Questions*: Questions like _"What did you feel?"_ or _"What could you have done differently?"_ activate the body schema and shift control back to the athlete. +
+Goal: Strengthen agency and self-efficacy to relativize external evaluation
+include::partial$gen/bibliography.adoc[tags=bandura_self-efficacy_1997]
+.
+
+These strategies combine linguistic-semantic reorganization with emotional re-securing and, in the long term, promote resilience against adverse influences on motor learning.
+
+include::partial$mentale-aspekte/destruktive-kritik/cards/kurzintervention-sofort.adoc[leveloffset=+1]
+
+include::partial$mentale-aspekte/destruktive-kritik/cards/kurzintervention-tage-danach.adoc[leveloffset=+1]
+
+include::partial$mentale-aspekte/destruktive-kritik/cards/kurzintervention-eigene-peergroup.adoc[leveloffset=+1]
+

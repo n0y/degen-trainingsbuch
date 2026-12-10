@@ -1,0 +1,58 @@
+= Game: Epee Kabaddi
+
+"Guys: Epee Kabaddi! 1 raider vs. 2 defenders. Person four is Fight Master."
+
+*Playing area:*
+
+Quarter of a volleyball court (or roughly the same size). +
+Defenders stand in the back court. +
+Raider (attacker) at the center line.
+
+*Rules:*
+
+1. The *raider* runs toward the defenders. There, they may land *as many touches* as they want. +
+  Then they run *back across the center line* +
+  And they must *never be touched*!
+2. For the *first touch*, the raider has *12 seconds*. +
+  The Fight Master _counts down aloud_.
+3. Each *defender* has _exactly one_ thrust. +
+  Anyone who misses (or gets parried) may *only defend* and dodge from then on.
+4. If a *defender is hit*, then they shout _"GO!"_ out loud. +
+  From now on, defenders may *thrust as many times as they like* to chase the raider.
+5. Points: +
+  *Only the raider* scores: one point per hit +
+  *Defenders score*: each defender gets one point; the raider gets none +
+  *12 seconds elapsed*: each defender gets one point
+6. Rotation: +
+  Raider -> Fight Master +
+  Fight Master -> Defender 2 +
+  Defender 2 -> Defender 1 +
+  Defender 1 -> Raider +
+  _Everyone counts their own points. It goes on immediately._
+
+*Safety Rules*
+
+* Eyes toward the opponent!
+* No attack from behind
+* Stop interrupts the raid (regardless of who initiates it)
+
+*In case of disputes/uncertainties*: +
+_Fight Master_ decides. Alone. No discussion.
+
+*Bonus Rules (optional)*:
+
+* "All Against Me!" — the Raider can declare this. The Fight Master immediately takes the field as the third defender. The Raider's points are doubled!
+* "I'm unbeatable!" - with this declaration, the defenders may lunge as many times as they like. The Raider's points are doubled!
+
+*Variants*
+
+* With pool noodles and no protective gear (suitable for beginners)
+* Half the width of the playing field: _no more flanking possible; often develops binding_
+* Fight Master shows the seconds with a finger instead of calling them out loud: _develops peripheral vision and prevents tunnel vision_
+* Each defender carries a medicine ball: _trains balance_
+
+*Why This Works:*
+
+We create an environment in which fencing-perfect behavior self-organizes. A raider who lands a hit with an uncontrolled lunge is immediately taken down while fleeing. In this way, the nervous system corrects one's own balance and sense of distance upon landing a hit—completely automatically, with no technical corrections at all.
+
+Tactically, the 1-vs-2 setup enforces precisely Johan Harmenberg's principles of Mensur disruption and Asymmetric Engagement. Since a direct, frontal attack against two blades (In-Strength Engagement) is hopeless, the raider must disrupt the rhythm, provoke the defenders into footwork errors, and destroy their formation (System-Destruction). Perception and action become coupled—and real decision-making is trained under real stress.
