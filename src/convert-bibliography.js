@@ -3,7 +3,11 @@ const path = require('path');
 const Cite = require('citation-js');
 const parse = Cite.parse.input.chain;
 
-const targetDirectory = path.join(process.cwd(), 'repository', 'modules', 'ROOT', 'partials', 'gen');
+const targetDirectories = [
+    path.join(process.cwd(), 'repository', 'modules', 'ROOT', 'partials', 'gen'),
+    path.join(process.cwd(), 'repository', 'modules', 'parrykeet', 'partials', 'gen')
+];
+
 const fileContent = fs.readFileSync(path.join(process.cwd(), 'repository/modules/ROOT/literatur.bib'));
 const cite = new Cite().set(parse(fileContent.toString()));
 
@@ -30,8 +34,7 @@ if (!fs.existsSync(targetDirectory)) {
 }
 
 
-fs.writeFileSync(
-    path.join(targetDirectory, 'bibliography.adoc'), cites);
+fs.writeFileSync(path.join(targetDirectory, 'bibliography.adoc'), cites);
 
 console.log('OK');
 
