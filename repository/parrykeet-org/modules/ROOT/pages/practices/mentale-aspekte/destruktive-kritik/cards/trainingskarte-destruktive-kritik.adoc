@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$mentale-aspekte/destruktive-kritik/cards/trainingskarte-destruktive-kritik.adoc[]

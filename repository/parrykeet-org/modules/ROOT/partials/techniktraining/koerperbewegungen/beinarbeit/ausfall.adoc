@@ -1,0 +1,22 @@
+= The lunge
+
+As one of the fundamental elements of fencing movements, the lunge holds great significance. It is described in detail in countless publications, e.g., in
+include::partial$gen/bibliography.adoc[tags=molter_erlebniswelt_2006]
+. The movement actually performed by athletes almost always deviates from the description. This applies both to the starting position, in which considerably more weight rests on the front foot
+include::partial$gen/bibliography.adoc[tags=stewart_kinematic_2005]
+, and to the foot movement, in which, in all observed cases, the front heel leaves the ground first
+include::partial$gen/bibliography.adoc[tags=gholipour_kinematics_2008]
+.
+
+The solution space to be trained could be constrained as follows:
+
+* The starting point is a fencing stance within the valid parameters or a position that can be reached through rule-compliant actions.
+* The goal is to hit a distant point as quickly as possible with the tip of your own weapon.
+* In doing so, the front foot should be propelled further forward explosively.
+* In doing so, the feet should not cross, and the movement should end thereafter. (Distinction from the fléche and the sabre-specific "flunge")
+
+All other parameters should be part of the variations to be trained. This applies in particular, but not exclusively, to: the sequence of arm and leg movement; acceleration/deceleration during execution; foot position before, during, and after execution; arm and hand position during execution. When specifying the foot position—especially—care must be taken to avoid injury-inducing prescriptions (e.g., the knee must not collapse inward).
+
+The lunge can also be trained with a partner exercise. In that context, reacting to the opponent's disruptions during the lunge can also be trained.
+
+Details on the coordination between the arm and leg during the lunge can be found under "Thrust and Hit Movement".

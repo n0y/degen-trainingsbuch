@@ -1,0 +1,51 @@
+= Thrust and hit movements
+
+The key influencing factors that determine whether desired target zones are successfully struck remain largely unexplored to date. There are only a few findings supported by studies.
+
+For example, it is known that the technique for throws does not correlate with that of hand guidance during engagement movements in fencing
+include::partial$gen/bibliography.adoc[tags=bober_original_2016]
+. Furthermore, it is known that even during a lunge or a Fléche, the time until the hit lands (500–600 ms, from
+include::partial$gen/bibliography.adoc[tags=borysiuk_fleche_2019]
+) is sufficient to successfully change the target (200 ms, from
+include::partial$gen/bibliography.adoc[tags=zeuwts_ability_2017]
+).
+
+== Regarding the "arm before leg" rule
+
+The "arm before leg" rule states that, in combined lunge actions involving arm extension and body movement, the arm extension occurs first before the leg movement begins
+include::partial$gen/bibliography.adoc[tags=gaugler_history_1998]
+. In the attenuated form, the leg movement is initiated *shortly* before the arm movement finishes
+include::partial$gen/bibliography.adoc[tags=dfb_ausbildungskonzeption_2008]
+.
+
+An analysis of all offensive touches in the final round of the 2024 World Cup in Doha found that not a single attack involving both arm and leg movement was executed in that manner. Attacks either required only an arm movement or were initiated with the leg.
+
+No attack that required only an arm extension was directly continued thereafter; instead, the arm was always withdrawn.
+
+The necessary 500–600 ms required for an attack involving a lunge or a fléche are sufficient for several fencing actions at once. Therefore, it is important to protect the weapon arm from counterattacks for as long as possible and to maintain maneuverability for as long as possible. Both of these things require an arm that is bent at least halfway, as explained in
+include::partial$gen/bibliography.adoc[tags=molter_erlebniswelt_2006]
+(on the fencing stance).
+
+It is advisable to achieve maximum arm extension only at the moment the tip makes contact. Since a simple lunge takes about 500 ms, whereas explosive arm extension takes less than 100 ms
+include::partial$gen/bibliography.adoc[tags=abazari_kinematic_2016]
+, the arm should be extended only during the attack movement.
+
+== Training of the thrust and contact movement
+
+The pure thrust and contact movement can be trained through variable thrust drills. Variability is precisely one of the most important factors here, since contact movements must be able to be executed safely and quickly from the most diverse situations and body/hand positions.
+
+For thrust drills, it makes sense to run the exercises in short blocks: Across multiple exercises, several variations are performed with respect to one parameter (e.g., six different target areas in succession; four different initial blade positions). For each block, a combination of variations is introduced (e.g., performing the thrust with an Advance, slowing down the hitting motion, and with one eye closed).
+
+As aids, for example, the following can serve:
+
+* Markings on the floor, which can be used to randomly assign different footwork positions
+* Different "weapons," e.g., pipes, wooden sticks, sections of hose
+* Moving targets, e.g., swinging balls, thrusts at table tennis balls that are sent into a goal
+
+A timed execution or one based on the most hits per attempt in small groups has proven effective.
+
+To set changing targets, they can be planned in advance. Alternatively, they are displayed, e.g., using a Fencing Hit Target or a laser pointer.
+
+Blade actions can also be practiced by positioning opponents beside the target in small groups. In contrast, thrust training with a person as the target has not proven effective, since the reluctance to possibly land a painful hit or to be hit makes focused training hardly possible.
+
+include::partial$techniktraining/techniktraining-treffbewegung-einheit.adoc[leveloffset=+1]

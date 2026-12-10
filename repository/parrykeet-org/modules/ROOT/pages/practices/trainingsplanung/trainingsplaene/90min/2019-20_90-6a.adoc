@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$trainingsplanung/trainingsplaene/90min/2019-20_90-6a.adoc[]

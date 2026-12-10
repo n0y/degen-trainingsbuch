@@ -1,0 +1,165 @@
+= Fundamentals of Fencing Technique
+
+When you open up old fencing books, you inevitably stumble upon the classic "fencing schools"
+include::partial$gen/bibliography.adoc[tags=gaugler_history_1998]
+. In the past (and for some old-school coaches even today), these schools were regarded as set-in-stone instruction manuals for the perfect fencer. In these traditional systems, instructions were often given in meticulous, isolated detail:
+
+* *The "How" of Execution*: How a fencing element must look—down to the last angle—in exact detail (often as isolated, decontextualized technical training without a real opponent).
+* *The Combinations*: In what rigid order these elements should be strung together (pre-made patterns instead of creative problem-solving).
+* *The Curriculum*: A strict, linear chronology in which elements must be worked through before anyone can even think about free fencing.
+* *The Strategy*: Pre-fabricated tactical templates and "if-then" rules meant to be run through in the bout, rather than letting tactics emerge from the constant _Perception-Action Coupling_.
+* *The Training Proportions*: Exactly how the training time is divided among technique, tactics, strength, and coordination within the modular system.
+
+In the wild frontier of fencing gyms, luckily, you'll now rarely find these schools in their extreme pure form—in the past, "Emil Beck"'s highly formalized and drill-heavy system might have been an exception; that system was long regarded as sacrosanct. These days, we mostly encounter hybrid forms.
+
+Why do we still look at these historical approaches in this reference section anyway?
+
+Absolutely not—not to impose a new, rigid curriculum on you! Rather, we view these schools as a vast archive of movement solutions. We measure these old constructs against our principles (such as the _Constraints-Led Approach_, _differential learning_, and _ecological dynamics_) and free the techniques from their rigid corset.
+
+We examine the various techniques and their countless variations, and we highlight the pros and cons they have in specific situations. Whether on the piste or in a wheelchair, a technique is never inherently "right" or "wrong." It's always just one of many possible responses to a problem that our opponent and the situation are presenting us with right now. So let's take a look at what fencing history has to offer—and how we can use this knowledge to develop adaptable, self-determined fencers rather than just programming robots.
+
+== The "Emil Beck" System
+
+[cols="1,2"]
+|===
+
+|*Tactical Fundamental Principle* |Control of the Opponent's Blade +
+ Principle of Covering
+
+|*Combination of Elements* |Simple basic elements combined into phrases +
+ Combinations automated
+
+|*Teaching Principle* |from simple to difficult +
+ frequent before rare +
+ automation through repetition
+
+|*Training Focus Areas* |
+1. Technical Automation +
+2. Execution Speed +
+3. Tactical Adaptation (Action Selection)
+
+|*Main Problems* | low learning rate, high number of repetitions, high time commitment, risk of _Choking under Pressure_ +
+against a fencing style involving blade withdrawal
+
+|===
+
+The "Emil Beck" System was initially the result of intensive *observations of actions* that were *actually used successfully* in fencing. The teaching sequence is determined by the fact that learners *learn frequent actions first and rare ones later*.
+
+First, learners should be provided with the basic repertoire as quickly as possible; this repertoire enables participation in competitions and thereby makes it possible to learn from real bout situations.
+
+Additional actions will be added later, so that later on, the learners will already have seen *a wide variety of possible actions* and will be hard to surprise in competition situations.
+
+The "Emil Beck" System is designed for *controlling the opponent's blade*, which should be maintained in as many engagement situations as possible. Additionally, the system is based on the assumption that fencers *defend attacked openings*. Therefore, a *following action is always directed toward a new target*.
+
+The "Emil Beck" System consists of a series of lessons that are always structured the same way:
+
+. The learner executes a blade strike (or a blade engagement) and then attacks a forward-target zone (hand above/below, thigh, foot).
+. Optionally, the first action is repeated.
+. Optionally, a riposte is made to another opening.
+. Finally, there's a securing action with blade control directed at another opening.
+
+All lessons are conducted using all the different footwork patterns: standing, with a step, with a jump, with a double step, with a lunge, with a step-lunge, with a jump-lunge, with a fléche, and with a step back. Each combination of an action and a footwork sequence is performed only once and not repeated.
+
+Four levels are trained, each with 2 or 4 lessons. The lessons are structured so that they are *easy for coaches to handle* and require as few skills as possible. Due to their structure and requirements, they can be *used effectively by a large coaching staff*.
+
+However, experience shows that *a very large number of lessons are necessary* to teach the technique to a competitive level. It is assumed that learners *practice lessons at least every day*. Moreover, due to the static structure, *a feeling of boredom* soon sets in—especially among younger learners—which negatively affects learning rates.
+
+Due to the *focus on blade control*, the system has trouble with opponents who use *blade withdrawal*.
+
+.Evaluation from the perspective of our <<grundlagen-umsetzungsprinzipien,implementation principles>>
+
+*Corresponds to the implementation principles*:
+
+* Introduce *a multitude of elements* and their combination: *A wide variety* within the solution space is available and is actively offered.
+* In a single lesson, each *combination is performed only once* and is not repeated: this aligns with the principles of the <<grundlagen-training-differenzielle-methode,differential teaching method>>.
+* Ensures *high repetition counts*: creates the prerequisites for neuroplastic changes.
+* By selecting and independently assembling the lessons, a *nonlinear learning process* can be achieved, but this process is *not self-organizing*.
+
+*Contradicts the implementation principles*:
+
+* Aims for a *rigid technical paradigm*: it doesn't take into account the *individual solution area* of learners and doesn't explore the solution space. Individual solution-finding through variability must *instead be acquired in competitions*.
+* It relies on rapid *minimization of deviation* from the technical target image; actions "succeed" quickly and are then optimized: but for rapid neuroplastic changes, the *error rate is too low*.
+* Minimize the time learners spend in the "Frustration Stage": the neurotransmitters released during the Frustration Stage are necessary for neuroplasticity.
+* Varied only *one part of the possible solution space*: Vary the spatiotemporal and temporal execution and the initial and final conditions (restricted). Do not vary: spatial execution, extent, duration, sensory perceptions, materials, equipment, surface, and contextual conditions.
+
+*Possibilities for Adjustment*
+
+The "Emil Beck" System can be modified so that it better aligns with the implementation principles:
+
+. Acceptance of actions *outside the technical ideal model*. The ideal model can still be used to provide beginners with a starting point. However, very quickly, attention must shift to the *effectiveness of the actions*. Through *additional tasks*, learners must be offered *the entire possible solution space*, and even implementation variants that appear erroneous must be incorporated.
+. Making *the effects of changes in the movement sequence* visible: emerging weaknesses (gaps, balance problems, ...) must be made visible, execution times must be measured and displayed.
+. Increasing *error rates*: Once an action succeeds in more than 25% of cases, *additional tasks*, *constraints*, and *adjusted contextual conditions* must be introduced to sustain the high error rate.
+. Early introduction of complex actions and selection actions: The "from simple to difficult" system and blocked drills must be broken up to achieve higher learning rates. The focus should be on *self-organizing learning*.
+
+== The "Harmenberg" System
+
+[cols="1,2"]
+|===
+
+|*Tactical Fundamental Principle* |Restriction of Possible Actions +
+ Dominance Through Physical Superiority and Anticipation
+
+|*Combination of Elements* |Selection of fewer, simpler action sequences per athlete: +
+ Execution as soon as the precondition fits
+
+|*Teaching Principle* |Training of concrete combination sequences +
+ Automation through repetition and drilling
+
+|*Training Focus Areas* |1. Fitness (Speed) +
+2. Technical Automation
+
+|*Main Problems*|Physical superiority at the elite level is now hard to achieve
+
+|===
+
+== The Italian School
+
+[cols="1,2"]
+|===
+
+|*Tactical Fundamental Principle*|Surprising the opponent through the selection of technique and speed
+
+|*Combination of Elements* |High variation in action selection +
+Integration of unorthodox movements
+
+|*Teaching Principle* |from simple to complex +
+early integration of fencing tactics +
+few fixed movement sequences
+
+|*Training Focus Areas* |
+1. Fencing-specific technique training +
+2. Fitness (Speed)
+3. Tactics Training
+
+|*Main Problems* |Due to high variability, slower reaction speed +
+Time-consuming training
+
+|===
+
+
+== The Hungarian School
+
+_None of the authors have experience with the Hungarian School. Contributions are welcome._
+
+== The French School
+
+[cols="1,2"]
+|===
+
+|*Tactical Fundamental Principle* |Maintaining the Ability to Act +
+Establishing Technical Superiority
+
+|*Combination of Elements* |Action sequences with minimal blade movements +
+High variability of simple movements
+
+|*Teaching Principle* |From Simple to Complex +
+Increasing Movement Ergonomics Through Drilling
+
+|*Training Focus Areas* |
+1. Fencing-specific technique training +
+2. Tactical adaptation (action selection)
+
+|*Main Problems*|Surprising via unconventional engagement tactics +
+High time investment in training
+
+|===

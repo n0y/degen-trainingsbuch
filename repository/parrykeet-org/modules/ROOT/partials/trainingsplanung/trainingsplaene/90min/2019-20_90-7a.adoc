@@ -1,0 +1,132 @@
+= Thrust-Thigh Training Plan
+:keywords: exercise
+:uebung-group: Trainingspläne
+
+ifndef::ownpage[]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-7a.adoc[Only this exercise]
+
+endif::[]
+
+
+Duration: 90 min
+
+Materials: long benches or similar
+
+[cols="8,.^1"]
+|===
+
+a|
+=== Warm-up
+|*15 min*
+
+a|
+==== Borg Tag
+Source:
+include::partial$gen/bibliography.adoc[tags=thompson_using_2008]
+, p. 49
+
+.Description: (Named after the cybernetic threat from the Star Trek series).
+
+A player starts as the _Borg_ and is armed with a soft ball. They try to tag the other players ("Federation" members) and assimilate them into the Borg Team.
+
+This game is a combination of tag and dodgeball.
+
+.Rules One player is chosen as Borg and receives a foam ball/softball.
+
+Borgs may only take 5 steps while holding the ball (no dribbling, etc.).
+
+Non-Borgs wear a fencing glove, a cap, or another simple piece of clothing that identifies them.
+
+The Borgs throw the ball to assimilate the Non-Borg players. Those who have been marked and assimilated take off their glove and join the Borg team.
+
+The winner is the last remaining Non-Borg. |10 Min
+
+a|
+==== Drink
+|5 Min
+
+a|
+=== Partner exercise
+|*20 min*
+
+a|
+==== Direct Thrust to the Thigh
+Organization: Lane
+
+A - Teacher, B - Student +
+Note: Coaches communicate only with A
+
+1. Stance: wide mensur, both in 6
+2. A moves evenly backward at a moderate pace
+3. B follows, closes the gap
+4. B: Line on the inner side of the body, centered
+5. B: Lunge, with a change of target: hit on the thigh
+6. B: Securing HK-6
+7. Then switch, 10x each
+
+.Variants (after each repetition): body posture, hand position, execution speed
+
+Make sure that the target is changed only during the lunge.
+
+Focus on speed; accuracy comes later. |*10 min*
+
+
+a|
+==== Thrust to the Thigh as Cavation
+
+* 1 to 4 as above
+* A: 4-stroke parry, body riposte
+* B: Opposite parry: Cavation low, thrust to the thigh
+* B: HK-6 protection
+* Then switch, each 10x
+
+.Variants (after each repetition): acceleration, step length, strike strength |10 min
+
+a|
+=== Drink, Change Clothes, Set Up
+|*15 Min*
+
+a|
+=== Electric Practice Engagements
+|*35 Min*
+
+a|
+==== Fencing with a Fencing Task
+H: Fencer Gym Side, W: Fencer Wall Side
+* Wall Side Task: Hit with Parrykeet, Riposte to the Body
+* Gym Side Task: Hit directly or with feints (any kind) |5x 2 min
+
+a|==== Free Drill Fights|25 Min
+
+a|
+==== Parallel: Lessoning
+
+Defense Against Fast Lunge Attacks +
+Goal: Circumvention Counterattack
+
+.Execution
+* Execute quick attacks with various engagements; the students are defending.
+* 4-Bindung → Circle-6, upper/outer body thrust with Opposition 6
+* 6-Bindung → Circle-4, upper/inner body thrust with Opposition 4
+* 5-Circle-4 → Upward Cavation, Arrêt to the inner scapula
+* 8-Bindung → as above
+* 1-Bindung → Circle-1, Arrêt toward the inner shoulder blade
+
+.For Pros:
+* Binding 5/Transfer-6 → Offering-Coupé
+* Wurfstoß upper arm
+* Coverage: Arrêt: Body
+
+
+|35 Min
+
+a|
+=== Dismantle
+| 10 min
+
+a|
+=== Stretching
+| 5 Min
+
+|===

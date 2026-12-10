@@ -1,0 +1,31 @@
+= Round bouts with self-selected tasks
+:keywords: exercise
+:uebung-group: Übungsgefechte
+
+ifndef::ownpage[]
+
+xref:page$practices/taktiktraining/wettkampfformen/runde-mit-aufgaben.adoc[Only this exercise]
+
+endif::[]
+
+.Goals
+* Implementation of tactical tasks in competition bouts
+* Assessment of the opponent's abilities and possibilities:
+* Exploiting the opponent's strengths and weaknesses
+
+.Category
+
+Round bouts with a maximum of seven participants. Each person fences twice against each other person.
+
+.Preparation
+
+* The coach specifies a set of possible additional tasks—preferably more tasks than fencers in the round.
+* Prepare a tableau with possible tasks to fill in
+
+Here is a xref:attachment$tableau-mit-aufgaben.pdf[tableau template with space to fill in and prepared additional tasks] for download.
+
+.Performance
+
+Each fencer, in turn, selects an additional task for their opponent. The bout is to five touches.
+
+Once everyone has gone, a second round will be fenced.

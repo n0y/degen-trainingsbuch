@@ -1,0 +1,13 @@
+:translatable-discussion-title: to start a discussion
+:translatable-book-title: the Parrykeet Training Book on Github
+:translatable-license: License
+:translatable-authors: The authors
+:translatable-create-issue: Create Issues
+:translate-glossary: Verwendung -> Usage
+
+== Usage
+
+* You can use the book under our xref:lizenz.adoc[{translatable-license}], the Creative Commons Share-Alike License.
+* If you want to use content in your training, we expect you to cite the source.
+* We'd be glad to receive help, contributions, and collaboration. To that end, you can fork https://github.com/n0y/degen-trainingsbuch/[{translatable-book-title}] and create pull requests. However, https://github.com/n0y/degen-trainingsbuch/blob/main/AUTOREN.adoc[{translatable-authors}] reserve the right to decide on the inclusion and modification of content. That's why it might make sense to check https://github.com/n0y/degen-trainingsbuch/discussions[{translatable-discussion-title}] before you put in the work.
+* You're welcome to reach out to us regarding your concerns, suggestions, and correction notes https://github.com/n0y/degen-trainingsbuch/issues[{translatable-create-issue}].

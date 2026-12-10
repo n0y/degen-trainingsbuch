@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$taktiktraining/wettkampfformen/runde-mit-aufgaben.adoc[]

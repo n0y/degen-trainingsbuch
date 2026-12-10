@@ -1,0 +1,5 @@
+name: fintenfisch-de
+title: Degen Trainingsbuch
+version: HEAD
+nav:
+  - modules/ROOT/nav.adoc

@@ -1,0 +1,27 @@
+:stem:
+= Training of Endurance Abilities
+
+To build endurance efficiently, interval training is superior to the continuous method. The same performance gains are achieved with less time investment (e.g.,
+include::partial$gen/bibliography.adoc[tags=eddy_effects_1977]
+).
+
+This applies not only to maximal oxygen uptake (VO~2~ max) but also to anaerobic capacity. According to
+include::partial$gen/bibliography.adoc[tags=tabata_effects_1996]
+, four minutes of high-intensity interval training can improve VO~2~ max just as effectively as 60 minutes of continuous training.
+
+For physical training, we adopt the definitions from
+include::partial$gen/bibliography.adoc[tags=ruddock_high-intensity_2021]
+, page 8.
+
+* Sprint Interval Training (*SIT*): <30 sec maximal effort (RPE 10/10), e.g., 30 sec maximal sprint
+* Speed Endurance Training (*SET*): 30-60 sec at https://www.crossfitwiesbaden.com/blog/rpe-training-was-bedeutet-das[RPE] 9/10, e.g., 8 x 30 sec with 3 min rest
+* Muscle Buffer Training (*BUF*): Load resulting in 8 to 10 mmol/L, at RPE 8/10, e.g., 6 x 2 min with 3 min rest
+* High-Intensity Interval Training (*HIIT*): Intervals of 2–20 min at RPE 9/10, 90% of maximum heart rate or 90–95% VO~2~max, e.g., 4 x 8 min with 2 min rest
+
+However, the transitions between the types of training are fluid.
+
+include::partial$motoriktraining/ausdauertraining/motorisch-ausdauer-hiit.adoc[leveloffset=+1]
+
+include::partial$motoriktraining/ausdauertraining/motorisch-ausdauer-hiit-sit.adoc[leveloffset=+1]
+
+include::partial$motoriktraining/ausdauertraining/motorisch-ausdauer-vo2max.adoc[leveloffset=+1]

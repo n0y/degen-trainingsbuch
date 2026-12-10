@@ -1,0 +1,431 @@
+= For Coaches: From Drill Sergeant to World Builder [alpha]
+:description: The Coach as a Designer of Learning Environments – Why We Stop Giving Orders and Start Programming.
+:keywords: Coaching, Ready Player One, Constraints, learning environment, Gamification
+:figure-caption!:
+
+Imagine that _Shigeru Miyamoto_ (the inventor of _Super Mario_ and _Zelda_) would take over your fencing club tomorrow.
+
+Would he line the kids up in a row and give them a 20-minute lecture on the physical parabola of a jump? Would he force them to practice "dry hopping" for weeks before they're allowed to see their first Goomba?
+
+Of course not. +
+He would build *Level 1-1*.
+
+== We create worlds
+
+In _Super Mario Bros._, there's no text box that explains, "Mushrooms are good; abysses are bad." The level is designed so that if you don't jump, you'll inevitably run into the first Goomba. And the first mushroom bounces off a pipe and comes straight toward you—you can hardly dodge it.
+
+You don't learn the game mechanics by listening. You learn them through inevitable experience.
+
+Welcome to your new job. From today on, you're no longer an instructor. You're a game designer.
+
+include::partial$coaches-corner/image-level11.adoc[]
+
+=== Nobody reads the manual
+
+Hand on your heart: When you start a new game, do you first read the 50-page PDF manual? Or do you hammer on the "Skip Intro" button because you finally want to play?
+
+Why then, in training, do we think our athletes think differently?
+
+The classic fencing session is often like a bad tutorial you can't skip. The coach (an NPC with too much text) spends minutes explaining the biomechanical details of a Parrykeet. The athletes just stand around, cool down, and their brains go into standby mode.
+
+Game designers have known for 40 years what sports science is only now painstakingly proving: explicit explanations destroy flow.
+
+Your job isn't to reveal the solution ("Keep your arm higher!"). Your job is to design the level so that the athlete has to find the solution themselves in order to survive.
+
+=== The Dopamine Loop: Why "Dry Training" Is the Final Foe
+
+Why can kids (and adults) play _Fortnite_ or _Minecraft_ for hours on end, but lose focus after five minutes during the footwork block? +
+
+An important answer to that has to do with *dopamine*—but it's not quite as simple as it's often portrayed.
+
+Dopamine isn't simply the "reward hormone." Among other things, it plays an important role in motivation, readiness to act, and learning. Particularly interesting in this context is the question: _Was the outcome better or worse than expected?_ It's precisely such deviations between expectation and the actual outcome that influence the reward and learning systems.
+
+And video games are damn good at it.
+
+A "ping" here, a hit marker there, points, animations, the opponent goes down, the next target appears. The consequence of an action is visible in a fraction of a second. You do something—and your brain instantly gets information about what resulted from it.
+
+This is extremely valuable for learning and motivation: Action → Outcome → Information → Next Action.
+
+The light on the alarm system has exactly this purpose in training: that solid "beep" that tells you: _That was good. Store that away!_
+
+But there's so much more: The opponent's blade trembles briefly under pressure. She takes a step back. You drive her off the line. At the last moment, during a Parrykeet, her point just barely scrapes across your upper arm. You see her blade deflect. You hear the contact. You feel the Parrykeet in your hand. Your opponent reacts. Maybe she even looks at you in surprise.
+
+*All of this is feedback.* These are our hit indicators, sound effects, and animations.
+
+And that's exactly why we have to teach our athletes to actually perceive this information. Because learning doesn't just require repetitions. Learning requires information about the consequences of our actions.
+
+The consequence doesn't always have to be a lamp. It can be a hit. An opponent backing away. A blade deflecting. A body going off line. A palpable contact.
+
+Or the training partners who shout from the sidelines: "YES! Exactly that parry!"
+
+Without this immediate feedback, the feedback loop weakens. The engine runs more sluggishly. The brain is missing a key piece of information that supports motivation and learning: "That worked—keep going!" And when actions repeatedly yield no discernible consequence, it becomes harder to sustain attention and readiness to act across many repetitions.
+
+As a game designer, your top rule is therefore: Kill the Silence. Turn the equipment on. Provide feedback. Without dopamine drive, there's no focus; and without focus, there's no neuroplasticity.
+
+include::partial$coaches-corner/image-dopamin-ruler.adoc[]
+
+=== The Art of Balancing
+
+A game that's too hard leads to a _Rage Quit_ (frustration). A game that's too easy leads to an _Uninstall_ (boredom). Good game designers use "Dynamic Difficulty Adjustment." The game notices how good you are and adjusts the opponents accordingly.
+
+That's exactly your task at the edge of the piste:
+
+* Does your fencer always hit? The level's too easy. Make the opponent faster or make the target area smaller.
+* Is she just getting pummeled? The level's too hard. Give her an advantage (e.g., a shield) or give the opponent a handicap (tie them down with a rubber band).
+
+You're searching for the "sweet spot," the flow channel, where the challenge is just doable. That's where—and only there—real learning happens.
+
+=== Glitches are features (The Meta)
+
+Developers code the game, but the community finds the best tactics (the "Meta"). Speedrunners find glitches—strange movements that weren't supposed to work but lead to the goal faster.
+
+The classic coach sees a sloppy movement and shouts: _"Wrong! That's not in the manual!"_ +
+The game designer sees a fencer contorting themselves strangely and still landing a hit, and says: _"Wow. They've tricked the physics engine."_
+
+We've got to stop imposing an "ideal technique" on our athletes—a technique that doesn't even exist.
+
+*We build the arena where they can develop their own technique—their optimal solution—specifically for themselves.*
+
+== Just enough method
+
+You skipped xref:page$methodik.adoc[]? No problem. Right here, there's just enough background for you to get started right away.
+
+TIP: All nerds who have read xref:page$methodik.adoc[] may skip this.
+
+We use four tools. You don't have to understand all the physics behind them to use them—just like you don't have to know how an internal combustion engine works to drive a car. Here's your key.
+
+CAUTION: *Trigger Warning* +
+  You're reading this, and your inner fencing master is shouting: _"What a modern-day load of nonsense! Where's the proper school of thought?"_ +
+  + *Easy does it*. If you need hard evidence that the Earth isn't a disc and that drill slows learning: +
+  + *Flip back*. In xref:page$methodik.adoc[], we'll lovingly overwhelm you with studies, biomechanics, and footnotes. +
+  + For everyone else, the old gamer rule applies: Meta changed - git gud or rage quit.
+
+===  Constraints-Led Approach: The Level Editor
+
+*The Problem*: When you say, "Make the Advance longer!", you're fighting against the athlete's body. They hear you, try it for a moment, and then fall back into their old pattern.
+
+*The Parrykeet Approach*: We don't fix the fencer—we fix the environment.
+
+In CLA, you manipulate constraints (limitations/framework conditions). These are the rules of the learning world you build.
+
+* *That's how it's done*: +
+  Do you want them to stay low? +
+  -> Don't say it. Stretch a clothesline at head height. Whoever touches it loses. +
+  They lower their heads at the line? +
+  -> Great, they've found a glitch. _Praise them_ and then let them balance their rolled-up socks on their heads.
+* *The Logic*: The body is smart (self-organization). If the environment (the line) poses a problem, the body automatically finds the solution (ducking) without the brain having to think about it.
+* *Note*: Change the rules, the equipment, or the space. Never change the person directly.
+
+=== Differential Learning: The Rush Generator
+
+*The problem*: We used to think people learn through repetition. "Do this lunge exactly the same 1,000 times."
+
+No way. Nobody moves exactly the same way twice (the Bernstein Problem).
+
+*The Parrykeet Approach*: We learn through differences.
+
+In DL, we force the athlete to do every movement _a little differently_. Sometimes with an open mouth, sometimes with one eye closed, sometimes on tiptoe, sometimes extremely slowly.
+
+* *That's how it's done*: +
+  Never let them "grind it in". +
+  -> Say: "The next hit has to come with a twisted hand!" or +
+  -> Say: "Now hop only on the left leg!"
+* *The Logic*: +
+  The brain needs "noise" to find the stable center. Those who wobble in training stand firm in competition. Those who look "perfect" in training collapse under stress.
+* *Note*: Variability isn't a mistake—it's fuel for the brain.
+
+=== Embodied Cognition: The Body Is the Controller
+
+*The Problem*: We often treat fencers like brains on sticks. We give intellectual commands ("Angle alpha must be 45 degrees"), but the body only understands feeling and goal.
+
+*The Parrykeet Approach*: Thinking happens in the muscles.
+
+We use an *external focus*. We direct attention away from the body (internal: "Straighten your elbow") and toward the effect in the world (external: "Hit the vest with a pop").
+
+* *That's how it's done*: +
+  Instead of "Hand higher!", +
+  -> say: "Aim at the mask!" +
+  Instead of "Straighten your leg!", +
+  -> say: "Push the ground away!" *The logic*: If you think about your movement, you'll be slow and tense (Centipede Effect). If you focus on the target, your body will organize the joints on its own. *Remember*: Command the outcome, not the path.
+
+=== Athlete Development Model: The Skill Tree
+
+*The Problem*: We often wait for "The Chosen One". We believe talent is a magical trait you rolled at birth. Anyone who doesn't have it gets weeded out.
+
+*The Parrykeet Approach*: Talent isn't a fluke—it's bars with experience points. +
+Talent is nothing more than the ability to adapt to an environment. And we develop this ability systematically.
+
+* *It scales*: The genius of this system is that the method stays the same every time—whether it's for a 7-year-old beginner or a 25-year-old Olympic champion. We don't suddenly stop playing when things get "serious".
+* *Level 1 (Noob)*: The constraints are wide. The task is: "Hit the opponent somewhere with the pool noodle." (Goal: Courage & Fun).
+* *Level 99 (Ubers)*: The constraints are brutally tight. The task is: "Hit the wrist within a 0.5-second window while you're tired." (Goal: Precision & Stress Resilience).
+* *Note*: We're not looking for talents. We create them. Anyone who trains long enough in intelligent, ever-more-difficult environments (constraints) will inevitably get good. There's no "drill phase" for pros—there's only the hardcore mode of the same game.
+
+
+== From Corrector to Architect: Your New Role in the Parrykeet System
+
+Before we get into practice, Coach, you need to update yourself. The methods of the _Constraints-Led Approach_ and _Differential Learning_ call for radically different coach behavior than the classic school does. Don't worry—you won't become redundant. On the contrary.
+
+Here are the 6 core protocols that will be in effect in your gym from now on:
+
+=== Protocol 1: Courage to Leave Gaps (The Principle of Overchallenge)
+
+*The old rule*: _"Only when the foundation is perfect does the next step come."_ +
+This leads to years of stagnation. The real bout doesn't wait for perfection.
+
+*The new rule (per Heymen & Leue):* +
+We introduce new, complex elements before the old ones are mastered securely.
+
+* *Why?* An isolated technique (e.g., "perfect lunge") is worthless in a vacuum. It must prove itself immediately under stress and chaos.
+* *The Practice*: Your beginner is still wobbling on their feet? Doesn't matter. Let them lunge. Let them counter. The overchallenge forces their system to organize itself faster and find stable solutions.
+
+=== Protocol 2: Tasks Instead of Solutions
+
+*The old rule*: _"Lift the arm, extend the leg, turn the hand."_ +
+You're trying to remotely control the athlete's body. It doesn't work.
+
+*The new rule*: +
+We set *movement tasks*, not movement solutions. You define the *solution space* (the framework), but not the path.
+
+* *The Assignment*: "Hit the shoulder without having your blade touched."
+* *Freedom:* Whether the fencer drops into a squat, steps aside to avoid, or jumps—that's up to them.
+* *The Goal*: We want him to _probe_ the solution space. Only those who know the edges of what's possible (too far, too close, too fast) will intuitively find the efficient middle.
+
+=== Protocol 3: The 90/10 Rule (Speech Is Silver, Silence Is Gold)
+
+*The old rule*: _The coach explains 50% of the time. The athletes stand and listen._
+
+*The new rule*: +
+Active Movement Time > 90%.
+
+* *The Science*: Every time you correct a movement ("Arm higher!"), you trigger stress in the athlete's brain. +
+  -> The learning rate drops (focus turns inward). +
+  -> Peak strength levels drop measurably(!). A corrected athlete is physically weaker than an intuitive athlete.
+* *The Consequence*: Your communication must be extremely efficient. +
+  -> Briefly explain the task ("Constraints") +
+  -> say "Go" +
+  -> and then let them do it. +
+  Correct the exercise, not the person.
+
+=== Protocol 4: The Correction Ban (Safety Override)
+
+*The old rule*: _"I must correct every mistake immediately; otherwise, it'll become ingrained."_ +
+Wrong. The brain naturally filters out inefficient movements—provided the feedback from the drill (hit/miss) is accurate.
+
+*The new rule:* +
+We only intervene harshly in two cases:
+
+* *Risk of injury*: When a movement is anatomically dangerous (e.g., the knee buckles inward extremely).
+* *Rule Violation*: When the solution is illegal (e.g., bell strike, body contact, leaving the piste). And even then: for a short time, it's okay.
+
+Everything else—no matter how "unclean" it looks—we let go. It's the athlete's necessary search process.
+
+===  Protocol 5: Hardware vs. Software (Identifying Deficits)
+
+*The new rule:* +
+We draw a strict line between software (technique/coordination) and hardware (strength/mobility). +
+If a fencer doesn't execute the lunge deeply because they lack strength in the thigh or have a blocked hip, no technical tip in the world will help.
+
+* *The Practice*: Do you recognize a hardware problem? Then stop preaching technique. Do strength training or mobility training.
+* Fix the hardware, then the software will run on its own.
+
+=== Protocol 6: Systematic Variability (Not Just Wiggling Around)
+
+*The new rule:* +
+Differential Learning (DL) is not "trial-and-error" chaos. It is highly systematic.
+
+For beginners, free experimentation is fine. But the better the fencer gets, the more deliberately you have to control the noise.
+
+* *Limiting sequential differences*: You must ensure that your athletes actually try all of the variations (e.g., standing wide at times and narrow at other times): they should scan the entire solution space.
+* Many people stop being creative when something works more or less. Get them to experiment!
+
+**Conclusion**
+
+Your job is no longer to funnel knowledge into people. Your job is to build environments where learning is inevitable. Ready for practice?
+
+In the next chapter (Arcade Mode), we'll hand you the first ready-made worlds.
+
+== Arcade Mode: Ready-Made Training Worlds (Plug & Play)
+
+No time to design drills for hours? Need something that'll work at 6:00 p.m. tonight when the horde storms into the gym?
+
+Welcome to Arcade Mode. Here's the deal: insert a coin, press Start.
+
+No theory. Just tested scenarios that work.
+
+=== Fencing Games
+
+These games are Ready-Set-Go. Announce the rules, give the start signal. Walk around, nod in approval, hand out high-fives.
+
+xref:page$spiele/poolnudel-beinarbeit.adoc[]: for beginners, let them learn footwork on their own in a fun way instead of explaining it to them
+
+xref:page$spiele/fang-die-socke.adoc[]: for beginners/advanced fencers, for learning Mensur Disruption, Second Intention, and body feints
+
+xref:page$spiele/degen-kabadi.adoc[Epee Kabaddi]: for everyone, Mensur Disruption, feints, preparations
+
+xref:page$fechtaufgaben/the-drop-zone.adoc[]: for everyone, combination with placement play, mensur dominance, defense, maneuverability
+
+xref:spiele/angriff-umlenken-innen.adoc[The Torrero Trap]: discover how you can redirect attacks inward to land a hit yourself; quart and prim parries; beat parry vs. bind parry, timing
+
+xref:spiele/parade-ripose-aussen.adoc[]: A fencing game that gives rise to the quart parry/riposte
+
+=== Partner exercises
+
+Only once the exercise is complete will you explain to them the names of the actions that were discovered.
+
+When you think of classic "partner training," you probably immediately picture this: Person A makes a lunge, Person B parries to quarte and ripostes. A rigid, choreographed dance that never—_ever_—happens that way in an actual bout. This is linear training from the last century—predictable, monotonous, and about as exciting to the brain as reading terms and conditions.
+
+We're tossing this script out the window right now.
+
+In our system, "Partner Drills" aren't rehearsed movement sequences—they're *dynamic problem-solving quests*. The goal? We're giving autonomy back to the athletes.
+
+*The New Division of Labor: "Architect" and "Actor"*
+
+In our partner exercises, there are no more passive "extras." Both fencers have highly active but completely different roles. After half the time (in a 5- to 7-minute exercise), they must switch roles.
+
+*The Architect* builds the level. They manipulate the environmental conditions (constraints) to create a specific situation.
+
+* *The Golden Rule*: The Architect keeps their mouth shut! There are no verbal corrections ("Raise your hand higher," "Take a smaller step").
+* *The Task*: Push the Actor to the edge of their comfort zone through clever adjustments to the environment.
+
+*The Actor* (The Athlete Role) enters the level and must solve the movement problem that the Architect assigns to them.
+
+* *The Golden Rule*: How the goal is achieved is entirely up to the Actor. There's no "correct" technique—only working solutions that arise from perceiving the situation (Perception-Action Coupling).
+
+*The Architect's Cockpit: Dials & Simplification*
+
+How does the Architect now control the exercise when he isn't allowed to speak? He uses *Dials (controls)*. For each exercise, we define 2 to 3 specific parameters (often from Differential Learning) that the Architect can turn:
+
+_Example Dials: Starting distance (close/medium/far), rhythm disruptions, blade engagement (hard/soft/not at all), restriction of the Actor's target area._
+
+*Simplification (Simplification via Constraints)*: If the actor can't solve the problem, we _don't intervene_ by breaking the movement into its constituent parts (Part-Task Decomposition) or "freezing" the action. Instead, the architect turns the dials. They reduce the space, cut down on the options, or slow the pace.
+
+_Important_: The "noise" (variability) must always be preserved! The situation must never become completely static.
+
+This is where the magic happens. Real learning doesn't happen when everything works out. It happens right at the edge of failure _(Edge of Failure)_.
+
+The architect must calibrate the difficulty precisely so that the Actor is constantly challenged but doesn't completely despair. A little chaos (noise) in the system helps the Actor find new, creative movement patterns.
+
+*The Reset Rule* (3-Fail Rule): To keep frustration from taking over (shout-out to Self-Determination Theory), there's a hard limit: *3 consecutive failures* = immediate dial-back. The architect must immediately simplify the task via the dials. No whining, no explaining—just adjust the constraints.
+
+*Your Takeaway as a Coach*
+
+When you lead these partner exercises, your main job is: watching and trusting. You're no longer the error-corrector who calls out every sloppy Parrykeet. You're the world-builder. You teach your athletes how to train each other, how to manipulate constraints, and how to find solutions in a self-organized way.
+
+*The Session Plan*
+
+We always plan four exercises, each lasting 5 to 7 minutes. After that, the roles are switched. I always prefer lots of exercises over long, detailed ones. Then there's probably something for everyone.
+
+xref:page$partneruebungen/stabil-nach-dem-angriff.adoc[]: Your athletes practice staying agile even after an attack ends.
+
+=== Fencing Drills
+
+
+
+// == Architect Mode
+//
+// ==== Der Coach als Architekt: Wie wir Lernumgebungen gestalten
+//
+// // TODO Das gehört eigentlich ins Trainer-Kapitel - bei Gelegenheit bewegen
+//
+// Es reicht nicht, einfach wild ein paar Constraints in den Raum zu werfen und zu hoffen, dass Fechten dabei herauskommt. Ein guter Architekt baut nicht nach Gefühl, er baut nach Statik und Funktion.
+//
+// Damit Sie (lieber Coach) nicht jedes Mal raten müssen, ob eine Übung funktioniert, geben wir Ihnen hier den *Constraint-Design-Loop* an die Hand. Das ist ein 5-Schritte-Prozess, mit dem Sie systematisch von der Fehleranalyse zur perfekten Lernumgebung kommen.
+//
+// **Der Constraint-Design-Loop: In 5 Schritten zur Lösung**
+//
+// Dieser Prozess verhindert, dass Sie Übungen „zerlegen“. Er zwingt Sie, immer das _Ganze_ im Blick zu behalten.
+//
+// **Schritt 1: Identifiziere das „Problem“ (Das Dysfunktionale Verhalten)**
+//
+// Bevor wir bauen, müssen wir wissen, was wackelt. Schauen Sie sich das Gefecht an. Was genau stört Sie?
+//
+// * Schlecht: „Die Technik ist unsauber.“ (Zu vage, führt zu internem Fokus).
+// * Gut: „Der Athlet wird bei gegnerischem Druck passiv und friert ein.“ (Funktionales Problem).
+// * Gut: „Die Ausfälle sind zu kurz, um die Mensur zu überbrücken.“ (Distanz-Problem).
+//
+//
+// 1. Einführung: Warum wir aufhören, Lösungen vorzugeben
+//
+//     Der Paradigmenwechsel: Weg von der Instruktion („Mach es so!“), hin zur Provokation („Finde eine Lösung für dieses Problem!“).
+//
+//     Das Prinzip der Selbstorganisation: Warum eine selbst gefundene Lösung stabiler und stressresistenter ist als eine nachgeahmte.
+//
+//     Biologische Intelligenz: Das Nervensystem als Problemlösungsmaschine, die nur durch Widerstand lernt (Referenz: Bernstein/Newell).
+//
+// 2. Das Dreieck der Macht: Die drei Kategorien von Constraints (nach Newell, 1986)
+//
+//     Hier definieren wir das Vokabular für den Rest des Buches.
+//
+//     Organismic Constraints (Der Fechter):
+//
+//         Feste Faktoren: Größe, Reichweite, genetische Muskelfaserverteilung.
+//
+//         Variable Faktoren: Müdigkeit, Angst, Motivation, Verletzungen.
+//
+//         Implikation: Warum ein kleiner Fechter (andere Constraints) niemals die Technik eines großen kopieren darf.
+//
+//     Environmental Constraints (Die Umwelt):
+//
+//         Physisch: Bodenbelag, Licht, Temperatur, Lärm.
+//
+//         Sozial/Kulturell: Erwartungsdruck, Zuschauer, "Angst vor dem Trainer".
+//
+//     Task Constraints (Die Aufgabe) – Unser wichtigstes Werkzeug:
+//
+//         Regeln des Spiels (Trefferfläche, Zeit, Punkte).
+//
+//         Ausrüstung (Degen, Maske, Zusatzgewichte).
+//
+//         Zielvorgabe (Treffen vs. Nicht getroffen werden).
+//
+// 3. Der Coach als Architekt: Wie wir Lösungen "designen"
+//
+//     Vom Instruktor zum Environment Architect: Wir korrigieren nicht den Athleten, wir korrigieren die Übung.
+//
+//     Manipulation der Constraints:
+//
+//         Beispiel: Wenn der Fechter zu große Bewegungen macht -> Constraint: "Fechten im engen Korridor" (Environmental).
+//
+//         Beispiel: Wenn die Beinarbeit statisch ist -> Constraint: "Treffer zählt nur, wenn beide Füße in der Luft waren" (Task).
+//
+//     Simplification by Constraints: Wie man Komplexität reduziert, ohne die Kopplung (Perception-Action) zu zerstören (Abgrenzung zur Zerlegung).
+//
+// 4. Die Werkzeugkiste: Welche Schrauben wir drehen können
+//
+//     Eine konkrete Liste von Stellschrauben für das tägliche Training.
+//
+//     Räumliche Constraints: Bahn verkürzen/verbreitern, Zonen definieren (Neutral Zone, Warning Zone).
+//
+//     Zeitliche Constraints: Zeitlimits für Angriffe ("Shot Clock"), Zeitlupen-Fechten vs. Hyper-Speed.
+//
+//     Regel-Constraints: Asymmetrische Ziele (Einer darf alles, Einer nur Hand), Handicaps.
+//
+//     Material-Constraints: Schwerere Waffen, Augenklappen, Bälle in der Hand, instabile Untergründe.
+//
+// 5. Druckbedingungen: Agilität und Stress als Katalysator
+//
+//     Integration von Aspekten aus dem Agilitätstraining.
+//
+//     Entscheidungsdruck: Mehrere Ziele gleichzeitig anbieten (Choice Reaction).
+//
+//     Präzisionsdruck: Trefferfläche extrem verkleinern (z.B. nur auf Maskenband).
+//
+//     Komplexitätsdruck: Zusatzaufgaben während des Fechtens (kognitive Dual-Tasks).
+//
+//     Belastungsdruck: Vorermüdung nutzen, um ökonomische Bewegungen zu erzwingen.
+//
+// 6. Der Athlet als sein eigener Architekt (Autonomie)
+//
+//     Partnerübungen neu gedacht: Wie Athleten sich gegenseitig Constraints setzen ("Du darfst mich nur treffen, wenn ich atme").
+//
+//     Selbstregulation: Wie der Fechter im Wettkampf seine eigenen Constraints erkennt und nutzt (z.B. "Ich bin müde, also ändere ich meine Taktik auf Ressourcensparen").
+//
+//     Hausaufgaben: Wie man Constraints ins Einzeltraining (Schattenfechten) einbaut.
+//
+// 7. Zusammenfassung: Die "Goldene Regel" des CLA
+//
+//     Manipuliere so wenig wie möglich, aber so viel wie nötig.
+//
+//     Lass dem System Zeit, die Lösung zu finden (Geduld statt Korrektur).
+//
+//     Wenn die Lösung "hässlich" ist, aber funktioniert: Lass sie!

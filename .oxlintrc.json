@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": ["src/ui-bundle/**"],
+  "plugins": ["typescript", "oxc", "unicorn"],
+  "env": {"node": true, "es2023": true},
+  "options": {
+    "typeAware": true
+  },
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  }
+}

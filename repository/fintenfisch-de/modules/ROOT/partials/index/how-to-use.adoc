@@ -1,0 +1,13 @@
+:translatable-discussion-title: eine Diskussion zu starten
+:translatable-book-title: das Fintenfisch-Trainingsbuch auf Github
+:translatable-license: Lizenz
+:translatable-authors: Die Autoren
+:translatable-create-issue: Issues erstellen
+:translate-glossary: Verwendung -> Usage
+
+== Verwendung
+
+* Das Buch kannst Du unter unserer xref:lizenz.adoc[{translatable-license}], der Creative Commons Share-Alike License verwenden.
+* Wenn Du Inhalte in Deinem Training verwenden möchtest, dann erwarten wir, dass Du auf die Quelle hinweist.
+* Über Hilfe, Beiträge und Mitarbeit freuen wir uns. Dafür kannst Du https://github.com/n0y/degen-trainingsbuch/[{translatable-book-title}] forken und Pull Requests erstellen. https://github.com/n0y/degen-trainingsbuch/blob/main/AUTOREN.adoc[{translatable-authors}] behalten sich aber vor, über die Aufnahme und Änderung von Inhalten zu entscheiden. Deswegen kann es sinnvoll sein, https://github.com/n0y/degen-trainingsbuch/discussions[{translatable-discussion-title}], bevor Du Dir die Arbeit machst.
+* Gerne kannst Du uns für Deine Anliegen, Vorschläge und Korrektur-Hinweise https://github.com/n0y/degen-trainingsbuch/issues[{translatable-create-issue}].

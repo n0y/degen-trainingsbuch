@@ -1,0 +1,69 @@
+= Training Plan: Steps and Jumps
+:keywords: exercise
+:uebung-group: Trainingspläne
+
+ifndef::ownpage[]
+
+xref:page$practices/trainingsplanung/trainingsplaene/90min/2019-20_90-5a.adoc[Only this exercise]
+
+endif::[]
+
+Duration: 90 min
+
+Materials: 30 m of masking tape
+
+[cols=".^8,.^1"]
+|===
+
+a|
+=== Warm-up
+|*15 min*
+
+a|
+==== Rollball
+
+* Two teams play against each other on overturned benches or crate pieces.
+* The ball is played with the hand and may only be rolled (must touch the ground).
+* Whoever has the ball may not move.
+* *Maintain* a distance of one step from the ball carrier.
+* A point is scored when the ball hits the opposing goal. |10 min
+
+a|==== Water Break |5 min
+
+
+a|
+=== footwork
+
+Footwork with tennis balls |*15 min*
+
+a|
+==== Each person gets a tennis ball
+
+* Toss the tennis ball (yourself) up high, Advance, catch
+* Toss the tennis ball (yourself) up high, Advance 2 steps, catch
+* Backward: Toss the tennis ball high, step back, catch
+* Advance; throw the ball as the rear foot lands; catch with a lunge |7 min
+
+a|
+==== In pairs
+
+* A stands with the ball behind B +
+  A throws the ball in a high arc over B so that B can catch it in one or two steps +
+  B: Step forward, catch
+* A stands opposite B with the ball (3 steps apart); +
+  A throws the ball IN A HIGH ARC so that it would hit B's body; +
+  B: Step back and catch the ball |7 min
+
+a|
+=== Drink, Change Clothes, Set Up
+|*15 min*
+
+a|
+=== Fencing with Task
+* Fencing without lunge
+* Hits only with steps and jumps;
+* Goal: Hit with a forward jump + line |*30 min*
+
+a|=== Pack Up|10 min a|=== Stretch|5 min
+
+|===

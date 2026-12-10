@@ -1,0 +1,11 @@
+= footwork
+
+== Basic Movements
+
+include::partial$techniktraining/koerperbewegungen/beinarbeit/fechtstellung.adoc[leveloffset=+1]
+
+include::partial$techniktraining/koerperbewegungen/beinarbeit/ausfall.adoc[leveloffset=+1]
+
+include::partial$techniktraining/koerperbewegungen/beinarbeit/fleche.adoc[leveloffset=+1]
+
+== Floating Fléche

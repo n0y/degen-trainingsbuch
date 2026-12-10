@@ -1,0 +1,27 @@
+= Tactical Preparation: Octave Strike
+:keywords: exercise
+:uebung-group: Partnerübungen (taktisch)
+
+ifndef::ownpage[]
+
+xref:page$practices/taktiktraining/partneruebung/taktische-preparation-1.adoc[Only this exercise]
+
+endif::[]
+
+.Goal: Develop tactical preparation in blade work
+
+.Partner Drill Formation; Lane; A and B stand opposite each other
+
+.Task
+* B sets the distance (in Sixt), A follows at a two-meter en-garde distance
+* B: Preparation via Octave Blade Strike
+* A: On the fourth strike, A evades the blade blow (cavation) and lands a hit to the chest.
+* B: Quarter-Parrykeet, thrust to the chest
+
+.Variants
+* in (4): Instead of a thrust to the chest, better a filo to the flank
+* in (4): Half-circle Sixt instead of Quart
+* in (2): Preparation via Circle Sixt Strike
+* A launches a cavation attack whenever A wants to
+* Execution very slow, very fast
+* in (4) with backward movement, with forward movement

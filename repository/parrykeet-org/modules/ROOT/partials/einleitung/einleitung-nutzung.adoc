@@ -1,0 +1,44 @@
+== How You Use This Book (and How You Read It)
+
+We know you've got no time to waste. The next training session is waiting, and the next tournament is just around the corner. That's why we've structured this book to offer different paths for different needs. Think of it as a buffet: take what you need right now, and feel free to put the rest aside for later.
+
+=== The Methodology Section: For the Architecture Nerds
+
+Here we head into the engine room. We'll explain the entire science behind the *Parrykeet Principle*. We'll talk about the fundamentals of *Differential Learning*, about degrees of freedom in movement, and about how pressure conditions (time, precision, opponent) affect learning. We'll talk about complex reaction and milliseconds. About Beck and Harmenberg.
+
+If you want to understand _why_ we so passionately reject footwork in lines—and exactly what's going on in the brain when you keep varying instead of repeating—then this is your section. It's the reference for everyone looking for the "why" behind the "how".
+
+_Spoiler_: You can skip this part entirely with no downside—except maybe unsatisfied curiosity. Your body understands these principles too, even without you knowing the technical terms for them.
+
+=== The Coach Section: Hands-On and Full of Life
+
+This is the heart of it for you when you're standing at the edge of the piste and want to enable real learning. Here we show how to teach people the sport—from the youngest kids' very first trial lesson all the way to the tactical finesse for super experienced fencers.
+
+We don't give you rigid class schedules (though there are examples of those too)—instead, we give you a modular system:
+
+* Small-Sided Games (SSG): Games that breathe real fencing.
+* Variation Catalogs: How you turn a simple drill into a highly complex learning environment through small changes (constraints).
+* Instructions on how you put together your own training so that it always stays exciting, always stays fresh, and always stays highly effective.
+* and psychology: How you communicate with athletes in a way that enhances performance
+
+=== The Athlete Section: Hack Your Own Training
+
+This section is for you if you're on the piste yourself. Whether your coach is already using Parrykeet methods or is still having you (dear grandmasters) line up: find out here what you can do on your own.
+
+* We'll show you how to run your free bouts so that they're not just fun but also give you targeted progress.
+* We'll hand you strategies for turning a mindless thrust drill or a repetitive partner exercise into something useful for you—without disrupting the training flow.
+* Plus, you'll learn how modern, sport-specific athletic training works—training that will actually make you quicker on the opponent, instead of just bulking up your muscles.
+
+=== The Technical Reference: Myths Put to the Test
+
+To wrap things up, we'll clean house. In the technical reference section, we'll examine almost every common fencing action. But we're not doing it to tell you how to do it "right." We'll analyze the variations and their effects.
+
+We question mantras like "arm before leg." We're not saying it's wrong—we'll show you the specific pros and cons it has in different situations. We'll discuss why, at one moment, starting the step with the heel can be genius, and why, the next moment, it's better to glide into the opponent's mensur with your toes leading.
+
+Here, you'll learn to see technique not as a dogma but as a toolbox for your tactical goals.
+
+=== A Promise
+
+No matter which path you take through this book or which part you choose: We'll stay optimistic, a bit ironic toward dusty methods, and always 100% on the side of those holding the epee.
+
+Fencing is too beautiful to ruin it with boring training. Let's get started.

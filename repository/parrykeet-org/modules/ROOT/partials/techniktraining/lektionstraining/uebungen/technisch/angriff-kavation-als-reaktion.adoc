@@ -1,0 +1,60 @@
+= Attacks with cavation as a response to parry
+:keywords: exercise
+:uebung-group: Lektionen
+
+ifndef::ownpage[]
+
+xref:page$practices/techniktraining/lektionstraining/uebungen/technisch/angriff-kavation-als-reaktion.adoc[Only this exercise]
+
+endif::[]
+
+Lesson length: approx. x minutes.
+
+.Purpose of the Lesson
+
+* Fencing Distance Behavior for Composite Attacks
+* Observation of Possible Opponent Reactions
+* Situation-Appropriate Execution of the Cavation
+
+.Task Description
+
+. The athlete moves freely along the piste; the coach follows and maintains a medium distance, both in oktav.
+. Coach opens the mensur
+. Once a wide mensur is achieved, the athlete begins a direct lunge attack to the chest with a forward jump/ a lunge.
+. Coach responds with a high half-circle terz parry/riposte
+. Athlete circumvents the parry (cavation) and scores before the riposte reaches its target
+
+.Additional Tasks
+
+Randomly select from these tasks until the lesson length is reached.
+
+* Variation in Movement Execution / Spatial Execution
+** Different parries (with call), e.g., Sixt, Quart, Oktav, Prim
+** Selection of parries (announcing the options)
+** Hits on a new opening: e.g., chest-thigh, foot-chest, hand-mask
+
+* Variation in Movement Execution: Speed
+** Execution especially fast, in slow motion
+
+* Variation in Movement Execution: Acceleration
+** Increase or slow down the movement
+** Waiting for the parry
+
+* Sensory Perception Variation
+** e.g., in partial darkness, with a light/dark background
+
+* Variation Materials
+** e.g., against unarmed coach; with mini-epées; with glove
+
+* Movement execution
+** Initial and final conditions
+** spatial execution
+** Spatiotemporal execution (speed)
+** Dynamic execution (acceleration)
+** Temporal execution (rhythm)
+** Scope
+** Duration
+* Sensory perceptions (restrictions, reinforcement)
+* Materials, equipment
+* Surface, terrain
+* Framework conditions, rules

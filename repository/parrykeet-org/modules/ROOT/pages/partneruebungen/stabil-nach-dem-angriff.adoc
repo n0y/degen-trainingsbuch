@@ -1,0 +1,79 @@
+= Partner exercise: Stay stable after the attack
+
+In modern epee fencing, we often see an energetic "collapse" at the end of the lunge: the upper body drops forward, and the system seeks the path of least resistance.
+
+If the thrust misses, the fencer becomes an easy target. The goal of this session isn't to artificially force a "nice" posture but to alter the body's search space so that it independently finds a stable, robust solution under stress.
+
+== Exercise 1: El Luchador
+
+*Whoever loses their pride hits the mat!*
+
+*Architect*:
+
+* You place a small beanbag, a flat object, or an inverted plastic cup on top of the actor's mask.
+* You control the distance and provoke the attack.
+* Right after the attack, you take a half-step toward the opponent.
+
+*Actor*:
+
+* You must execute the lunge without the object falling off the mask.
+* Strike the opponent high and explosively
+* Immediately after the hit, there must be light but stable body contact—without you losing your balance.
+
+*The Regulators*
+
+* *Simpler*: Larger, heavier object on the head
+* *Heavier*: After the hit, the participant must spin around once.
+* *Variants*:
+** Target specification for the attack (high, low, ...)
+** Timing during the step after the lunge
+
+== The Flamenco Drop
+
+*The rhythm breaks, the wave comes—catch the ball!*
+
+* *Architekt*: You clap out a continuous, mechanical beat (or use a metronome). You have a tennis ball (or a glove) in your unarmed hand.
+* *Actor*: Move to the beat. But attack off the beat (Off-Beat).
+* *Architect*: The moment the actor makes contact, you toss the tennis ball sideways in a gentle arc.
+* *Actor*: Forget the hit right away and catch the ball while it's in the air before it hits the ground!
+
+*The Regulators*
+
+* *Easier*: Throw the ball in a high, slow arc directly over the athlete.
+* *Harder*: Throw the ball low, fast, or slightly behind the athlete.
+* *Variants (optional)*:
+** The architect varies the clap tempo (first slowly, then blindingly fast).
+** Throw the ball to the left or right side of the actor.
+
+== The Statue of Sparta
+
+*Let time stand still and turn to stone.*
+
+* *Architect*: You assume a position with an extremely pliable, slightly flexible "weapon" (e.g., a pool noodle). You act in absolute slow motion.
+* *Actor*: You start from an extremely low, wide position (as if they were wearing heavy armor).
+* *Architect* should propose a target.
+* *Actor*: Hit the target from the off-balance position and, on impact, immediately become an immovable statue. Maintain contact with the weapon. If you throw too much weight forward, you'll slip.
+* *Condition*: You must freeze like a statue for exactly 3 seconds
+
+*The controls*
+
+* *Simpler*: Freeze for only 1 second.
+* *Harder*: During the 3 seconds, the architect gently pushes against the actor's front shoulder—the statue must not wobble.
+* *Variante (optional)*: Close your eyes at the moment of impact for the duration of the freeze.
+
+== The Street Rebound
+
+*Wall-pass play in the tightest space!*
+
+*Sequence*
+
+* *Architect*: Mentally (or in reality with a rubber band/rope), you set up a rigid boundary at chest height, running across the lane, and show it to the athlete. You position yourself directly behind it.
+* Then, with a blade movement, invite the athlete to attack.
+* *Actor*: Attack explosively, touch the boundary, and immediately rebound into the starting position in a smooth rhythm so you're ready right away for the next "pass".
+* Your lunge to make contact must end exactly at the boundary. The upper body may touch the band, but must not push it forward even a centimeter.
+
+*The Regulators*
+
+* *Simpler*: Allow a slight "swaying along" of the imaginary band; give more spatial tolerance.
+* *Harder*: The architect makes a quick, cooperative lunge toward the actor exactly at the moment of the hit—the rebound must be extremely fast to avoid a collision.
+* *Variant (optional)*: The architect shifts their position laterally, so the actor has to direct the rebound in different directions (like a rebound off a slanted wall).

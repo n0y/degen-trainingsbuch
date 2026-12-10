@@ -1,0 +1,2 @@
+:ownpage:
+include::partial$techniktraining/lektionstraining/uebungen/technisch/parade-tief-wurfstoss.adoc[]

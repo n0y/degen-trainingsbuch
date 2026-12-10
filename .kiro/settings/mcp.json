@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "kirograph": {
+      "command": "npx",
+      "args": [
+        "kirograph",
+        "serve",
+        "--mcp",
+        "--path",
+        "."
+      ],
+      "disabled": false,
+      "autoApprove": [
+        "kirograph_search",
+        "kirograph_context",
+        "kirograph_node",
+        "kirograph_gain",
+        "kirograph_read",
+        "kirograph_retrieve",
+        "kirograph_budget",
+        "kirograph_docs_toc",
+        "kirograph_docs_search",
+        "kirograph_docs_section",
+        "kirograph_docs_outline",
+        "kirograph_docs_refs",
+        "kirograph_data_list",
+        "kirograph_data_describe",
+        "kirograph_data_query",
+        "kirograph_data_aggregate",
+        "kirograph_data_search",
+        "kirograph_data_join",
+        "kirograph_data_correlations",
+        "kirograph_data_quality",
+        "kirograph_data_drift",
+        "kirograph_data_history"
+      ]
+    }
+  }
+}
