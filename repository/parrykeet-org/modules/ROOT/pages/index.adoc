@@ -6,26 +6,9 @@ Last updated: {localdate}
 
 include::partial$index/logo.adoc[]
 
-Fencing is a sport with a long tradition. Accordingly, textbooks have been written for several hundred years as well, e.g.,
-include::partial$gen/bibliography.adoc[tags=agrippa_trattato_1553]
-.
+include::partial$index/intro-text.adoc[]
 
-In the process, all aspects of fencing have fundamentally changed multiple times: the purpose shifted from military use through dueling situations to modern sport fencing. Equipment changed many times with regard to blade lengths and geometries, as well as the materials used. Ever more effective protective gear now makes it possible to train safely in nearly any combat scenario. Accordingly, in modern fencing, techniques and tactics can be used that were once prohibited because of the risk of critical counter-hits. On top of that, new training methods and new anthropometry bring completely different physical prerequisites.
-
-Therefore, for every aspect of epee fencing, we must question whether we truly regard agency and success as the decisive measures for our goal—or whether, at times, we are more closely emulating an historically shaped aesthetic sensibility that, however, no longer has any direct application in sport fencing.
-
-The goal of this book should be to identify and apply the most effective tactics, techniques, and methods in as many aspects as possible—effective both with regard to achievable level and competition success, and with regard to achievable learning rates.
-
-Especially adolescents who commit to years of training have a right to use their time efficiently. At the same time, we want to enable every person to capitalize on their individual strengths and opportunities.
-
-Secondarily, we want to understand why techniques or training methods are successful, and we want to provide a scientific justification for this. Implementing new findings from research seems to us to be a suitable way to continuously improve our training. The following should always hold true: The best is the enemy of the good.
-
-== Usage
-
-* You can use the book under our xref:lizenz.adoc[license], the Creative Commons Share-Alike License.
-* If you want to use content in your training, then we expect you to cite the source.
-* We'd be glad to have help, contributions, and collaboration. To do that, you can fork https://github.com/n0y/degen-trainingsbuch/[das Degen-Trainingsbuch auf Github] and create Pull Requests. However, https://github.com/n0y/degen-trainingsbuch/blob/main/AUTOREN.adoc[Die Autoren] reserve the right to decide on the inclusion and modification of content. So it might make sense to check https://github.com/n0y/degen-trainingsbuch/discussions[eine Diskussion zu starten] before you put in the work.
-* Feel free to reach out to us regarding your requests, suggestions, and correction notes https://github.com/n0y/degen-trainingsbuch/issues[Issues erstellen].
+include::partial$index/how-to-use.adoc[]
 
 == Authors
 

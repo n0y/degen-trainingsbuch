@@ -33,10 +33,11 @@
     }
   },
   "scripts": {
-    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen",
+    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/parrykeet-org/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen",
     "build:generate:generate-bibliography": "tsx src/convert-bibliography.ts",
     "build:generate:copyProjectFiles": "tsx src/copy-project-files.ts",
     "build:generate:practice-pages": "tsx src/create-practice-pages.ts",
+    "build:generate": "run-s build:generate:*",
     "build:antora:fintenfisch": "antora antora-playbook-fintenfisch.yml",
     "build:antora:parrykeet": "antora antora-playbook-parrykeet.yml",
     "build:site": "tsx src/copy-site.ts",
