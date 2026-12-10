@@ -23,7 +23,9 @@
   },
   "optionalDependencies": {
     "kirograph": "^1.6.4",
-    "node-llama-cpp": "3.22.4"
+    "node-llama-cpp": "3.22.4",
+    "oxlint": "1.97.0",
+    "oxlint-tsgolint": "7.0.2009"
   },
   "overrides": {
     "vinyl-fs": {
@@ -37,6 +39,7 @@
     "build:generate:practice-pages": "tsx src/create-practice-pages.ts",
     "build:antora": "antora antora-playbook.yml",
     "build": "run-s build:clean build:generate:* build:antora",
+    "lint": "oxlint src",
     "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook.yml' --exclude-path .gitignore -i -- npm run build"
   },

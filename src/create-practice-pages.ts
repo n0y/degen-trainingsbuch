@@ -43,7 +43,15 @@ function allFilters(filters: FileFilter[]): FileFilter {
     return (file) => filters.every((f) => f(file));
 }
 
-function isExercise(doc: ReturnType<typeof asciidoctor.loadFile>, keywordsOfExercises: string[]): boolean {
+type AsciidoctorDocument = ReturnType<typeof asciidoctor.loadFile>;
+
+/** The title of the document as text (getDocumentTitle returns an object only when it is asked to partition the title). */
+function documentTitle(doc: AsciidoctorDocument): string {
+    const title = doc.getDocumentTitle();
+    return typeof title === "string" ? title : (title?.getCombined() ?? "");
+}
+
+function isExercise(doc: AsciidoctorDocument, keywordsOfExercises: string[]): boolean {
     const keywords = doc.getAttribute("keywords");
     if (typeof keywords === "string") {
         const found = keywords.split(",").map((t) => t.trim().toLowerCase());
@@ -90,7 +98,7 @@ async function processModule(module: {name: string; keywords: string[]}): Promis
 
         const group = String(doc.getAttribute("uebung-group") || "");
         const src = relative(startDirectory, f);
-        const title = String(doc.getDocumentTitle());
+        const title = documentTitle(doc);
         console.log(`  Exercise: ${title}  (${src.split(path.sep).join("/")}, group "${group}")`);
         const dst = resolve(destDirectory, src);
         ensureDirExists(path.dirname(dst));
@@ -108,9 +116,14 @@ async function processModule(module: {name: string; keywords: string[]}): Promis
     return exercises;
 }
 
-(async () => {
+async function processModules(): Promise<void> {
     for (const module of modules) {
         await processModule(module);
     }
     console.log("\nOK");
-})();
+}
+
+processModules().catch((error: unknown) => {
+    console.error(error instanceof Error ? error.message : String(error));
+    process.exit(1);
+});

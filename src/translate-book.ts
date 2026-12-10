@@ -53,7 +53,7 @@ function parseArgs(argv: string[]): Options {
 function listFiles(root: string, relative = ""): string[] {
     const entries = fs.readdirSync(path.join(root, relative), {withFileTypes: true});
     const files: string[] = [];
-    for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name))) {
+    for (const entry of entries.toSorted((a, b) => a.name.localeCompare(b.name))) {
         const entryPath = path.join(relative, entry.name);
         if (entry.isDirectory()) files.push(...listFiles(root, entryPath));
         else if (entry.isFile()) files.push(entryPath);

@@ -83,7 +83,8 @@ export const TEMPERATURES = [0.7, 0.3, 0];
 /** Resolves a model name (FAST, MEDIUM, LARGE, FULL; case-insensitive) to the enum value. */
 export function parseTranslationModel(name: string): TranslationModel {
     const key = name.toUpperCase();
-    if (Object.keys(TranslationModel).includes(key)) return TranslationModel[key as keyof typeof TranslationModel];
+    const entry = Object.entries(TranslationModel).find(([modelName]) => modelName === key);
+    if (entry) return entry[1];
     throw new Error(`Unknown model "${name}". Choose one of: ${Object.keys(TranslationModel).join(", ")}`);
 }
 
@@ -241,7 +242,7 @@ function protectInline(text: string, tokens: TokenBuilder): string {
         if (label.trim() === "") return tokens.add(open + label + close, "inline");
         return `${tokens.add(open, "inline")}${label}${tokens.add(close, "inline")}`;
     });
-    result = result.replace(/https?:\/\/[^\s\[\]]+(\[[^\]]*\])?/g, (m) => tokens.add(m, "inline"));
+    result = result.replace(/https?:\/\/[^\s[\]]+(\[[^\]]*\])?/g, (m) => tokens.add(m, "inline"));
     result = result.replace(/\{[A-Za-z0-9_-]+}/g, (m) => tokens.add(m, "inline"));
     return result;
 }
@@ -401,11 +402,11 @@ function needsTranslation(unit: Unit): boolean {
 // ---------------------------------------------------------------------------------------------------------------------
 
 function markerIds(text: string): number[] {
-    return [...text.matchAll(/§\s*(\d+)\s*§/g)].map((m) => Number(m[1])).sort((a, b) => a - b);
+    return [...text.matchAll(/§\s*(\d+)\s*§/g)].map((m) => Number(m[1])).toSorted((a, b) => a - b);
 }
 
 function markersMatch(unit: Unit, translated: string): boolean {
-    const expected = unit.tokens.map((t) => t.id).sort((a, b) => a - b);
+    const expected = unit.tokens.map((t) => t.id).toSorted((a, b) => a - b);
     const actual = markerIds(translated);
     return expected.length === actual.length && expected.every((id, index) => id === actual[index]);
 }
@@ -423,6 +424,11 @@ function restoreTokens(unit: Unit, translated: string): string {
 
 function renderUnit(unit: Unit, translated: string): string {
     return unit.prefix + restoreTokens(unit, translated) + unit.suffix;
+}
+
+/** Removes all whitespace, used to compare texts independent of the line wrapping. */
+function squashWhitespace(value: string): string {
+    return value.replace(/\s+/g, "");
 }
 
 /** The German original as it was in the source (used when a translation cannot be trusted). */
@@ -536,8 +542,9 @@ async function loadModel(modelUri: TranslationModel): Promise<LoadedModel> {
         model = await llama.loadModel({modelPath});
     } catch (error) {
         throw new Error(
-            `${error instanceof Error ? error.message : error}\n` +
+            `${error instanceof Error ? error.message : String(error)}\n` +
             `The model ${modelUri} could not be loaded. Try a smaller one (e.g. FAST) if memory is the problem.`,
+            {cause: error},
         );
     }
     const context = await model.createContext({contextSize: sampling.maxContext});
@@ -613,8 +620,7 @@ export class TranslateServer {
         const identical = roundTrip === text.replace(/\r\n/g, "\n");
         console.log(`\nRound trip identical to source: ${identical}`);
         // Marker restoration: restoring the markers of every unit must give back its source text (ignoring line wrapping).
-        const squash = (value: string) => value.replace(/\s+/g, "");
-        const broken = units.filter((u) => squash(renderUnit(u, u.text)) !== squash(u.sourceText));
+        const broken = units.filter((u) => squashWhitespace(renderUnit(u, u.text)) !== squashWhitespace(u.sourceText));
         console.log(`Units whose markers do not restore correctly: ${broken.length}`);
         for (const unit of broken.slice(0, 5)) console.log(`  line ${unit.line}: ${renderUnit(unit, unit.text)}`);
         if (!identical) {
@@ -675,19 +681,19 @@ export class TranslateServer {
                 done++;
                 console.log(`[${done}/${total}] line ${unit.line}: ${preview(unit.text)}`);
                 const unitStarted = Date.now();
-                const text = await this.translateUnit(unit, translate, context);
-                if (text === undefined) {
+                const translation = await this.translateUnit(unit, translate, context);
+                if (translation === undefined) {
                     failed++;
                     console.warn(`          WARN: no usable translation after ${this.retries} attempts, kept the German text.`);
                 } else {
-                    translations.set(unit, text);
+                    translations.set(unit, translation);
                     translatedNow++;
-                    context.previous = contextText(text);
+                    context.previous = contextText(translation);
                     if (isHeading(unit)) context.section = context.previous;
                 }
                 const unitSeconds = (Date.now() - unitStarted) / 1000;
                 const averageSeconds = (Date.now() - started) / 1000 / done;
-                console.log(`          ${text === undefined ? "failed" : "done"} in ${unitSeconds.toFixed(1)}s, about ${formatDuration(averageSeconds * (total - done))} left`);
+                console.log(`          ${translation === undefined ? "failed" : "done"} in ${unitSeconds.toFixed(1)}s, about ${formatDuration(averageSeconds * (total - done))} left`);
                 save(false);
             }
         } finally {
