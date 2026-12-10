@@ -23,7 +23,7 @@ From the measured values, the following four training sessions are derived:
 
 [cols="1,3,2"]
 |===
-|Session|Calculation|3000m Example|
+|Session|Calculation|3000m Example
 
 |Sunday |(measured distance * 4) in 56 min |12 km in 56 minutes
 

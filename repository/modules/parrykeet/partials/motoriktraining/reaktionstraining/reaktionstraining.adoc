@@ -6,9 +6,13 @@ include::partial$gen/bibliography.adoc[tags=klebelsberg_verkehrspsychologie_1982
 
 [cols="3,1"]
 |===
-|Transmission Path|Time|
+|Transmission Path |Time
 
-|Stimulus reception in the receptor | 1 - 40ms |Transmission to the cortex | 1 - 100ms |Central processes | 70 - 300ms |Efferent transmission | 10 - 20ms |Muscle latency | 30 - 70ms
+|Stimulus reception in the receptor | 1 - 40ms
+|Transmission to the cortex | 1 - 100ms
+|Central processes | 70 - 300ms
+|Efferent transmission | 10 - 20ms
+|Muscle latency | 30 - 70ms
 |===
 
 The _central processes_ are accessible to reaction training; muscle latency can be improved through speed training. All other factors are not accessible to training.

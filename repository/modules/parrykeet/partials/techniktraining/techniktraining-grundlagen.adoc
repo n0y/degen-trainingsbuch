@@ -160,6 +160,6 @@ Increasing Movement Ergonomics Through Drilling
 2. Tactical adaptation (action selection)
 
 |*Main Problems*|Surprising via unconventional engagement tactics +
-High time investment in training|
+High time investment in training
 
 |===

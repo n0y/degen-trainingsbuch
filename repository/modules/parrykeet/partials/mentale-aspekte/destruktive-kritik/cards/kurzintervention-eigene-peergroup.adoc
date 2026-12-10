@@ -71,5 +71,8 @@ ____ Okay – for everyone, the same task again. Everyone gets one try, and ever
 
 [cols="h,e,"]
 |===
-|1. Immediate Stop | Interrupt the group norm | "Stop. No teasing here." |2. Reframing for Everyone | New Meaning of Mistake & Courage | "Who dares deserves respect." |3. Stabilize | Emotionally reassure + reinforce the victim | "That was brave—you'll do it again. I've got your back." |4. Reintegrate | New Exercise for Everyone | "Everyone's doing it—3 attempts, each in their own way."|
+|1. Immediate Stop | Interrupt the group norm | "Stop. No teasing here."
+|2. Reframing for Everyone | New Meaning of Mistake & Courage | "Who dares deserves respect."
+|3. Stabilize | Emotionally reassure + reinforce the victim | "That was brave—you'll do it again. I've got your back."
+|4. Reintegrate | New Exercise for Everyone | "Everyone's doing it—3 attempts, each in their own way."
 |===

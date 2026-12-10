@@ -19,7 +19,7 @@ The "Sprint" sessions are always run at the maximum possible speed.
 
 [cols="1,4,1,1"]
 |===
-|Session|Description|Type|Duration|
+|Session|Description|Type|Duration
 
 |1
 a|

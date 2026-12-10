@@ -212,10 +212,16 @@ const VERBATIM_DELIMITER = /^(-{4,}|\.{4,}|\+{4,}|\/{4,}|`{3,})\s*$/;
 const COMMENT = /^\/\//;
 const HEADING = /^(=+\s+)(.*)$/;
 const TRANSLATABLE_ATTRIBUTE = /^(:(?:description|keywords|uebung-group):\s*)(.*)$/;
-const ATTRIBUTE_OR_BLOCK_LINE = /^(:[^:\s]+:.*|\[[^\]]*\]\s*|image::.*|\|===\s*)$/;
+// Lines that are copied unchanged and always end a paragraph: attributes, block attributes, images, table and block
+// delimiters (|===, ____ quote, ==== example, **** sidebar, -- open block) and a lone "+" (list continuation).
+const ATTRIBUTE_OR_BLOCK_LINE = /^(:[^:\s]+:.*|\[[^\]]*\]\s*|image::.*|\|={3,}\s*|_{4,}\s*|={4,}\s*|\*{4,}\s*|--\s*|\+\s*)$/;
 const LIST_ITEM = /^(\s*(?:->|=>|\*+|-|\.+|\d+\.|[a-z]\.)\s+)(.*)$/;
 const ADMONITION = /^((?:TIP|NOTE|CAUTION|WARNING|IMPORTANT):\s+)(.*)$/;
 const INCLUDE = /^include::.*$/;
+/** Block title: ".Title" (no space after the dot, otherwise it is an ordered list item). */
+const BLOCK_TITLE = /^(\.)(?=[^\s.])(.*)$/;
+/** Start of a table cell line: "|cell", "a|cell", "2+|cell". The table delimiter "|===" is not a cell. */
+const TABLE_CELL = /^((?:\d+(?:\.\d+)?[+*]|\.\d+\+)?[adehlmsv]?\|)(?!==)(.*)$/;
 
 class TokenBuilder {
     readonly tokens: Token[] = [];
@@ -240,6 +246,16 @@ function protectInline(text: string, tokens: TokenBuilder): string {
     return result;
 }
 
+/** Like protectInline, and the cell separators "|" of a table line are protected as well (so the cells stay in their line). */
+function protectCells(text: string, tokens: TokenBuilder): string {
+    let result = "";
+    text.split(/(?<!\\)\|/).forEach((part, index) => {
+        if (index > 0) result += tokens.add("|", "inline");
+        result += protectInline(part, tokens);
+    });
+    return result;
+}
+
 function isParagraphBreak(line: string): boolean {
     return (
         line.trim() === "" ||
@@ -247,6 +263,8 @@ function isParagraphBreak(line: string): boolean {
         COMMENT.test(line) ||
         HEADING.test(line) ||
         ATTRIBUTE_OR_BLOCK_LINE.test(line) ||
+        BLOCK_TITLE.test(line) ||
+        TABLE_CELL.test(line) ||
         LIST_ITEM.test(line)
     );
 }
@@ -298,10 +316,21 @@ function segment(source: string): Chunk[] {
             i++;
             continue;
         }
+        const blockTitle = line.match(BLOCK_TITLE);
+        if (blockTitle) {
+            // single line, never continues with the following paragraph
+            chunks.push(makeUnit(startLine, blockTitle[1], protectInline(blockTitle[2], tokens), "", tokens, line));
+            i++;
+            continue;
+        }
 
         const listItem = line.match(LIST_ITEM);
         const admonition = line.match(ADMONITION);
-        if (listItem) {
+        const cell = line.match(TABLE_CELL);
+        if (cell) {
+            prefix = cell[1];
+            first = cell[2];
+        } else if (listItem) {
             prefix = listItem[1];
             first = listItem[2];
         } else if (admonition) {
@@ -318,10 +347,11 @@ function segment(source: string): Chunk[] {
         let suffix = "";
         let current = first;
         let j = i + 1;
+        const protect = (value: string) => (cell ? protectCells(value, tokens) : protectInline(value, tokens));
         for (;;) {
             const hardBreak = /\s\+\s*$/.test(current);
             const body = hardBreak ? current.replace(/\s*\+\s*$/, "") : current;
-            text += protectInline(body, tokens);
+            text += protect(body);
 
             const nextLine = lines[j];
             if (hardBreak) {
