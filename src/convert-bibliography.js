@@ -29,11 +29,12 @@ ${singleCite.get({format:'string', type:'string', style: 'citation-apa', lang: '
 `;
 }
 
-if (!fs.existsSync(targetDirectory)) {
-    fs.mkdirSync(targetDirectory, {recursive: true});
-}
 
-targetDirectories.forEach(dir => fs.writeFileSync(path.join(dir, 'bibliography.adoc'), cites));
+targetDirectories.forEach(dir => {
+    if (!fs.existsSync(dir)) {
+        fs.mkdirSync(dir, {recursive: true});
+    }
+    fs.writeFileSync(path.join(dir, 'bibliography.adoc'), cites)
+});
 
 console.log('OK');
-
