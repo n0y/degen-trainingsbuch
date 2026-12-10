@@ -1,4 +1,4 @@
-= Agilitätstraining (varaltet)
+= Agilitätstraining (veraltet)
 :description: Training für sportspezifische Agilität für das Fechten mit Schwerpunkt auf dem Degen-Fechten.
 :keywords: Fechten,Degen-Fechten,Training,Agilität,Kampfsport
 :translate-glossary: Rugby-Ligen -> Rugby Leagues

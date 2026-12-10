@@ -15,6 +15,7 @@ jobs:
         with:
           runtime: node@26
           cache: true
+          install: false
       - run: pnpm install --no-optional
       - run: pnpm run build
 
