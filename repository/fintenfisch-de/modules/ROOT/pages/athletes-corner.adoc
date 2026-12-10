@@ -168,7 +168,7 @@ Stattdessen nutzen wir *Affordance-Surfing*. Eine _Affordance_ ist eine Handlung
 Um das zu trainieren, musst du wissen, wie diese „roten Stellen“ beim Fechten aussehen. Hier sind ein paar typische Affordances (Angebote), die Gegner dir anbieten:
 
 * *Gewichtsverteilung*: Zum Beispiel wechselt das Gewicht auf den vorderen Fuß. Kann er nun nicht mehr schnell zurück (und wird angreifbar)? Oder wird er darüber abrollen und angreifen (und wird parierbar)?
-* *Waffenlage*: Hängt die Klinge plötzlich nach runter? Bietet das einen Handtreffer an? Oder lautert er genau darauf für eine Parade und Du könntest indirekt treffen?
+* *Position der Waffe*: Hängt die Klinge plötzlich nach runter? Bietet das einen Handtreffer an? Oder lautert er genau darauf für eine Parade und Du könntest indirekt treffen?
 * *Klingenaktionen*: Sucht die Gegnerin panische die Klinge? Dann lautet das Angebot vielleicht: triff auf den Oberschenkel. Oder ist es eine Falle und Sie wird genau dann einen direkten Gegenangriff setzen?
 * *Identische Schrittfolge*: Dein Gegner geht immer zwei kleine Schritte zurück und einen Sprung vor? Bietet Dir das einen Rhythmusbrecher an? Oder wird er Dich einschläfern und plötzlich verlängern?
 

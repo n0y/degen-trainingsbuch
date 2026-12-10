@@ -33,15 +33,17 @@
     }
   },
   "scripts": {
-    "build:clean": "rimraf build repository/modules/ROOT/pages/practices repository/modules/ROOT/partials/gen",
+    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen",
     "build:generate:generate-bibliography": "tsx src/convert-bibliography.ts",
     "build:generate:copyProjectFiles": "tsx src/copy-project-files.ts",
     "build:generate:practice-pages": "tsx src/create-practice-pages.ts",
-    "build:antora": "antora antora-playbook.yml",
-    "build": "run-s build:clean build:generate:* build:antora",
+    "build:antora:fintenfisch": "antora antora-playbook-fintenfisch.yml",
+    "build:antora:parrykeet": "antora antora-playbook-parrykeet.yml",
+    "build:site": "tsx src/copy-site.ts",
+    "build": "run-s build:clean build:generate:* build:antora:* build:site",
     "lint": "oxlint src",
     "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
-    "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook.yml' --exclude-path .gitignore -i -- npm run build"
+    "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook-fintenfisch.yml' --exclude-path .gitignore -i -- npm run build"
   },
   "repository": {
     "type": "git",

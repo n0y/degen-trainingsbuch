@@ -1,22 +1,19 @@
 /**
- * Creates one page per exercise (a partial with the keyword "uebung" / "exercise") and an index page, for every module
- * on its own: the partials of a module become pages of the same module. The German module (ROOT) and the English module
- * (parrykeet, created by translate-book.ts from ROOT) must never write into each other's pages.
+ * Creates one page per exercise (a partial with the keyword "uebung" / "exercise") and an index page, for every
+ * component on its own: the partials of a component become pages of the same component. The German component
+ * (fintenfisch-de) and the English component (parrykeet-org, created by translate-book.ts) must never write into each
+ * other's pages.
  */
 import fs from "node:fs";
 import path from "node:path";
 import Asciidoctor from "@asciidoctor/core";
+import {type BookComponent, COMPONENTS, rootModule} from "./book-layout";
 import {writeTextFile} from "./text-files";
 
 const {resolve, relative} = path;
 const {readdir} = fs.promises;
 const asciidoctor = Asciidoctor();
 
-/** The modules to process. The keywords are translated together with the partials: "uebung" in ROOT, "exercise" in parrykeet. */
-const modules = [
-    {name: "ROOT", keywords: ["uebung"]},
-    {name: "parrykeet", keywords: ["exercise", "uebung"]},
-];
 const pagePrefix = "page$practices";
 
 type FileFilter = (file: string) => boolean;
@@ -78,23 +75,24 @@ function writeIndex(destDirectory: string, groups: Map<string, Practice[]>): voi
     writeTextFile(resolve(destDirectory, "gen-practices.adoc"), text.join("\n"));
 }
 
-/** Creates the exercise pages and the index of one module. Returns the number of exercises. */
-async function processModule(module: {name: string; keywords: string[]}): Promise<number> {
-    const startDirectory = `repository/modules/${module.name}/partials`;
-    const destDirectory = `repository/modules/${module.name}/pages/practices`;
+/** Creates the exercise pages and the index of one component. Returns the number of exercises. */
+async function processComponent(component: BookComponent): Promise<number> {
+    const module = rootModule(component);
+    const startDirectory = path.join(module, "partials");
+    const destDirectory = path.join(module, "pages", "practices");
     if (!fs.existsSync(startDirectory)) {
-        console.warn(`WARN: module ${module.name}: ${startDirectory} does not exist, skipped.`);
+        console.warn(`WARN: component ${component.name}: ${startDirectory} does not exist, skipped.`);
         return 0;
     }
 
-    console.log(`\nModule ${module.name}: searching ${startDirectory} for exercises (keyword ${module.keywords.map((k) => `"${k}"`).join(" or ")}) ...`);
+    console.log(`\nComponent ${component.name}: searching ${startDirectory} for exercises (keyword ${component.exerciseKeywords.map((k) => `"${k}"`).join(" or ")}) ...`);
     const filters = allFilters([(file) => file.toLowerCase().endsWith(".adoc")]);
     const groups = new Map<string, Practice[]>();
     let checked = 0;
     for await (const f of getFiles(startDirectory, filters)) {
         checked++;
         const doc = asciidoctor.loadFile(f);
-        if (!isExercise(doc, module.keywords)) continue;
+        if (!isExercise(doc, component.exerciseKeywords)) continue;
 
         const group = String(doc.getAttribute("uebung-group") || "");
         const src = relative(startDirectory, f);
@@ -110,20 +108,20 @@ async function processModule(module: {name: string; keywords: string[]}): Promis
     }
 
     const exercises = [...groups.values()].reduce((sum, practices) => sum + practices.length, 0);
-    console.log(`Module ${module.name}: checked ${checked} files, ${exercises} exercises in ${groups.size} groups -> ${destDirectory}`);
-    console.log(`Module ${module.name}: writing the index ${destDirectory}/gen-practices.adoc ...`);
+    console.log(`Component ${component.name}: checked ${checked} files, ${exercises} exercises in ${groups.size} groups -> ${destDirectory}`);
+    console.log(`Component ${component.name}: writing the index ${destDirectory}/gen-practices.adoc ...`);
     writeIndex(destDirectory, groups);
     return exercises;
 }
 
-async function processModules(): Promise<void> {
-    for (const module of modules) {
-        await processModule(module);
+async function processComponents(): Promise<void> {
+    for (const component of COMPONENTS) {
+        await processComponent(component);
     }
     console.log("\nOK");
 }
 
-processModules().catch((error: unknown) => {
+processComponents().catch((error: unknown) => {
     console.error(error instanceof Error ? error.message : String(error));
     process.exit(1);
 });

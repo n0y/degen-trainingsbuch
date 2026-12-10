@@ -1,16 +1,15 @@
 import path from "node:path";
 import Cite from "citation-js";
+import {GERMAN, generatedPartialsDirectories, rootModule} from "./book-layout";
 import {readTextFile, writeTextFile} from "./text-files";
 
 const parse = Cite.parse.input.chain;
 
-const targetDirectories = [
-    path.join(process.cwd(), "repository", "modules", "ROOT", "partials", "gen"),
-    path.join(process.cwd(), "repository", "modules", "parrykeet", "partials", "gen"),
-];
+const targetDirectories = generatedPartialsDirectories();
+const bibliography = path.join(rootModule(GERMAN), "literatur.bib");
 
-console.log(`Reading bibliography: repository/modules/ROOT/literatur.bib`);
-const fileContent = readTextFile(path.join(process.cwd(), "repository/modules/ROOT/literatur.bib"));
+console.log(`Reading bibliography: ${bibliography}`);
+const fileContent = readTextFile(bibliography);
 const cite = new Cite().set(parse(fileContent));
 console.log(`Found ${cite.data.length} citations, generating AsciiDoc anchors and APA entries ...`);
 

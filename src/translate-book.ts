@@ -1,5 +1,5 @@
 /**
- * Creates a translated copy of the book: repository/modules/ROOT -> repository/modules/parrykeet.
+ * Creates a translated copy of the book: repository/fintenfisch-de/modules/ROOT -> repository/parrykeet-org/modules/ROOT.
  *
  * Usage:
  *   npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>]
@@ -17,10 +17,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import {DEFAULT_GLOSSARY, DEFAULT_MODEL, parseTranslationModel, TEMPERATURES, TranslateServer, TranslationModel} from "./translate.server";
+import {ENGLISH, GERMAN, rootModule} from "./book-layout";
 import {copyFileKeepingKind, readTextFile} from "./text-files";
 
-const SOURCE_DIR = path.join("repository", "modules", "ROOT");
-const TARGET_DIR = path.join("repository", "modules", "parrykeet");
+const SOURCE_DIR = rootModule(GERMAN);
+const TARGET_DIR = rootModule(ENGLISH);
 const NEVER_TRANSLATE = /^:translate-hint:[ \t]*never[ \t]*$/m;
 const PART_SUFFIX = ".part";
 

@@ -1,11 +1,9 @@
 import path from "node:path";
+import {generatedPartialsDirectories} from "./book-layout";
 import {copyTextFile} from "./text-files";
 
 console.log("Copying AUTOREN.adoc, LICENSE.adoc and the UI bundle license into the generated partials ...");
-for (const genDir of [
-    "repository/modules/ROOT/partials/gen",
-    "repository/modules/parrykeet/partials/gen",
-]) {
+for (const genDir of generatedPartialsDirectories()) {
     console.log(`  -> ${genDir}`);
     copyTextFile("AUTOREN.adoc", path.join(genDir, "AUTOREN.adoc"));
     copyTextFile("LICENSE.adoc", path.join(genDir, "license-cc-sa-4.adoc"));

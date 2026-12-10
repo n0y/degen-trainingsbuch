@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 /** Files with these extensions are text; all other files (images, PDF, ...) are copied byte by byte. */
-const TEXT_EXTENSIONS = new Set([".adoc", ".bib", ".txt", ".md", ".gnuplot", ".svg"]);
+const TEXT_EXTENSIONS = new Set([".adoc", ".bib", ".txt", ".md", ".gnuplot", ".svg", ".html", ".css"]);
 
 /** Removes a BOM and converts CRLF line endings to LF. */
 export function toLf(text: string): string {

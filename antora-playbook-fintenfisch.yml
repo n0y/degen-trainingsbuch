@@ -1,15 +1,17 @@
 site:
   title: Degen-Trainingsbuch by Fintenfisch
-  start_page: degen-trainingsbuch-main::index.adoc
+  start_page: fintenfisch-de::index.adoc
   url: https://www.fintenfisch.de
   robots: allow
   keys:
     repositoryUrl: https://github.com/n0y/degen-trainingsbuch
+output:
+  dir: ./build/site-fintenfisch
 content:
   edit_url: '{web_url}/blob/{refname}/{path}'
   sources:
     - url: .
-      start_path: repository
+      start_path: repository/fintenfisch-de
       branches: HEAD
       edit_url: 'https://github.com/n0y/degen-trainingsbuch/blob/{refname}/{path}'
 asciidoc:
