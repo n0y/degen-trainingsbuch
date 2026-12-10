@@ -23,6 +23,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import {readTextFile, toLf} from "./text-files";
 
 const SAVE_INTERVAL_MS = 3000;
 
@@ -38,7 +39,7 @@ export enum TranslationModel {
 }
 
 export const DEFAULT_MODEL = TranslationModel.FAST;
-export const DEFAULT_GLOSSARY = "repository/de-en.glossarry.adoc";
+export const DEFAULT_GLOSSARY = "src/de-en.glossarry.adoc";
 const TARGET_LANGUAGE = "American English";
 /** Used when a file has no ":translate-background:" attribute. */
 export const DEFAULT_BACKGROUND =
@@ -168,7 +169,7 @@ function loadGlossary(file: string): GlossaryEntry[] {
         return [];
     }
     const entries: GlossaryEntry[] = [];
-    for (const line of fs.readFileSync(file, "utf8").split(/\r?\n/)) {
+    for (const line of readTextFile(file).split("\n")) {
         if (!/^\s*[*-]\s/.test(line)) continue; // only list items
         const entry = parseGlossaryLine(line);
         if (entry) entries.push(entry);
@@ -210,7 +211,7 @@ function enforceGlossary(text: string, glossary: GlossaryEntry[]): string {
 const VERBATIM_DELIMITER = /^(-{4,}|\.{4,}|\+{4,}|\/{4,}|`{3,})\s*$/;
 const COMMENT = /^\/\//;
 const HEADING = /^(=+\s+)(.*)$/;
-const TRANSLATABLE_ATTRIBUTE = /^(:(?:description|keywords):\s*)(.*)$/;
+const TRANSLATABLE_ATTRIBUTE = /^(:(?:description|keywords|uebung-group):\s*)(.*)$/;
 const ATTRIBUTE_OR_BLOCK_LINE = /^(:[^:\s]+:.*|\[[^\]]*\]\s*|image::.*|\|===\s*)$/;
 const LIST_ITEM = /^(\s*(?:->|=>|\*+|-|\.+|\d+\.|[a-z]\.)\s+)(.*)$/;
 const ADMONITION = /^((?:TIP|NOTE|CAUTION|WARNING|IMPORTANT):\s+)(.*)$/;
@@ -452,6 +453,20 @@ function cleanAnswer(answer: string): string {
     return answer.trim().replace(/\s*\n\s*/g, " ");
 }
 
+/** Shortened single-line text for progress output. */
+function preview(text: string, maxLength = 70): string {
+    const plain = text.replace(/§\s*\d+\s*§/g, "").replace(/\s+/g, " ").trim();
+    return plain.length > maxLength ? `${plain.slice(0, maxLength - 1)}…` : plain;
+}
+
+function formatDuration(seconds: number): string {
+    const total = Math.max(0, Math.round(seconds));
+    if (total < 60) return `${total}s`;
+    const minutes = Math.floor(total / 60);
+    if (minutes < 60) return `${minutes}min ${total % 60}s`;
+    return `${Math.floor(minutes / 60)}h ${minutes % 60}min`;
+}
+
 // ---------------------------------------------------------------------------------------------------------------------
 // Files
 // ---------------------------------------------------------------------------------------------------------------------
@@ -459,7 +474,7 @@ function cleanAnswer(answer: string): string {
 function writeFileAtomic(file: string, content: string): void {
     fs.mkdirSync(path.dirname(path.resolve(file)), {recursive: true});
     const temporary = `${file}.tmp`;
-    fs.writeFileSync(temporary, content, "utf8");
+    fs.writeFileSync(temporary, toLf(content), "utf8");
     fs.renameSync(temporary, file);
 }
 
@@ -478,10 +493,13 @@ async function loadModel(modelUri: TranslationModel): Promise<LoadedModel> {
     const directory = path.resolve("tmp", "translate", modelDirectoryName(modelUri));
     fs.mkdirSync(directory, {recursive: true});
 
-    console.log(`Model: ${modelUri}`);
-    console.log(`Models: ${directory}`);
+    console.log(`Model:    ${modelUri}`);
+    console.log(`Models:   ${directory}`);
+    console.log("Next:     check for the model file (it is downloaded on first use, ~1-30 GB depending on the model) ...");
     const modelPath = await resolveModelFile(modelUri, directory);
 
+    console.log(`Loading:  ${path.basename(modelPath)} into memory, context ${sampling.maxContext} tokens (can take a while) ...`);
+    const loadStarted = Date.now();
     const llama = await getLlama();
     let model;
     try {
@@ -494,6 +512,7 @@ async function loadModel(modelUri: TranslationModel): Promise<LoadedModel> {
     }
     const context = await model.createContext({contextSize: sampling.maxContext});
     const session = new LlamaChatSession({contextSequence: context.getSequence()});
+    console.log(`Ready:    model loaded in ${((Date.now() - loadStarted) / 1000).toFixed(1)}s`);
 
     return {
         translate: async (prompt, temperature) => {
@@ -552,7 +571,7 @@ export class TranslateServer {
      * the source can be reproduced exactly. Returns true if everything is fine.
      */
     dryRun(source: string): boolean {
-        const text = fs.readFileSync(source, "utf8");
+        const text = readTextFile(source);
         const chunks = segment(text);
         const units = chunks.filter((c): c is Unit => c.type === "unit" && needsTranslation(c));
         console.log(`Input:    ${source}`);
@@ -579,13 +598,13 @@ export class TranslateServer {
     /** Translates one AsciiDoc file. The destination is written continuously while translating. */
     async translateFile(source: string, dest: string, options: TranslateFileOptions = {}): Promise<TranslateResult> {
         const limit = options.limit ?? Infinity;
-        const text = fs.readFileSync(source, "utf8");
+        const text = readTextFile(source);
         const chunks = segment(text);
         const units = chunks.filter((c): c is Unit => c.type === "unit" && needsTranslation(c));
 
         console.log(`Input:    ${source}`);
         console.log(`Output:   ${dest}`);
-        console.log(`Units:    ${units.length} to translate`);
+        console.log(`Units:    ${units.length} to translate${Number.isFinite(limit) ? ` (limited to ${limit})` : ""}`);
 
         const fileBackground = text.match(BACKGROUND_ATTRIBUTE)?.[1];
         const localGlossary = fileGlossary(text);
@@ -594,6 +613,7 @@ export class TranslateServer {
             background: fileBackground || DEFAULT_BACKGROUND,
             glossary: mergeGlossary(this.glossary, localGlossary),
         };
+        console.log(`Next:     load the model if needed, then translate paragraph by paragraph (output is saved every ${SAVE_INTERVAL_MS / 1000}s).`);
 
         const {translate} = await this.model();
         const translations = new Map<Unit, string>();
@@ -619,30 +639,36 @@ export class TranslateServer {
 
         try {
             let done = 0;
+            const total = Math.min(units.length, limit);
             for (const unit of units) {
                 if (this.interrupted || done >= limit) break;
                 done++;
+                console.log(`[${done}/${total}] line ${unit.line}: ${preview(unit.text)}`);
+                const unitStarted = Date.now();
                 const text = await this.translateUnit(unit, translate, context);
                 if (text === undefined) {
                     failed++;
-                    console.warn(`WARN: line ${unit.line}: markers lost or answer implausible after ${this.retries} attempts, kept German text.`);
+                    console.warn(`          WARN: no usable translation after ${this.retries} attempts, kept the German text.`);
                 } else {
                     translations.set(unit, text);
                     translatedNow++;
                     context.previous = contextText(text);
                     if (isHeading(unit)) context.section = context.previous;
                 }
-                console.log(`[${done}/${units.length}] line ${unit.line}`);
+                const unitSeconds = (Date.now() - unitStarted) / 1000;
+                const averageSeconds = (Date.now() - started) / 1000 / done;
+                console.log(`          ${text === undefined ? "failed" : "done"} in ${unitSeconds.toFixed(1)}s, about ${formatDuration(averageSeconds * (total - done))} left`);
                 save(false);
             }
         } finally {
+            if (this.interrupted) console.log("Saving the translated part before stopping ...");
             save(true);
         }
 
         const seconds = Math.round((Date.now() - started) / 1000);
         const remaining = units.length - translations.size - failed;
         console.log(
-            `${this.interrupted ? "Stopped" : "Done"} after ${seconds}s: ${translatedNow} translated, ${failed} kept in German` +
+            `${this.interrupted ? "Stopped" : "Done"} after ${formatDuration(seconds)}: ${translatedNow} translated, ${failed} kept in German` +
             `${remaining > 0 ? `, ${remaining} not yet translated` : ""}. Written to ${dest}`,
         );
         return {translated: translatedNow, failed, remaining, interrupted: this.interrupted};
@@ -663,6 +689,13 @@ export class TranslateServer {
             const answer = cleanAnswer(await translate(prompt, temperature));
             const plausibleLength = answer.length > 0 && answer.length < unit.text.length * 4 + 40;
             if (plausibleLength && markersMatch(unit, answer)) return enforceGlossary(answer, context.glossary);
+            const reason = plausibleLength ? "markers lost, duplicated or changed" : "answer empty or implausibly long";
+            if (attempt + 1 < this.retries) {
+                const nextTemperature = TEMPERATURES[Math.min(attempt + 1, TEMPERATURES.length - 1)];
+                console.log(`          attempt ${attempt + 1}/${this.retries}: ${reason}, trying again (temperature ${nextTemperature})`);
+            } else {
+                console.log(`          attempt ${attempt + 1}/${this.retries}: ${reason}`);
+            }
         }
         return undefined;
     }

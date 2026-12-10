@@ -1,4 +1,4 @@
-﻿= For Athletes: Level Up for the Plance [pre-alpha]
+= For Athletes: Level Up for the Plance [pre-alpha]
 :description: End the Drill Hell! Use playful constraints and variable training to take your fencing performance to the next level.
 :keywords: Fencing Training, Constraints-Led Approach, Differential Learning, Epee Fencing, Sports Methodics, Athlete Development, Fencing Performance Improvement, Movement Intelligence, Fencing Tactics, Flow State, Training Without Drills.
 

@@ -61,8 +61,9 @@ async function main() {
     });
 
     try {
+        console.log(`Task:     translate ${options.input} -> ${options.output} with model ${options.model}`);
         const result = await server.translateFile(options.input, options.output, {limit: options.limit});
-        if (result.interrupted) console.log("Run the same command again to continue where it stopped.");
+        if (result.interrupted) console.log("Run the same command again to start from the beginning (there is no cache).");
     } finally {
         await server.dispose();
     }

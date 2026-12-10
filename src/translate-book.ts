@@ -17,6 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {DEFAULT_GLOSSARY, DEFAULT_MODEL, parseTranslationModel, TEMPERATURES, TranslateServer, TranslationModel} from "./translate.server";
+import {copyFileKeepingKind, readTextFile} from "./text-files";
 
 const SOURCE_DIR = path.join("repository", "modules", "ROOT");
 const TARGET_DIR = path.join("repository", "modules", "parrykeet");
@@ -66,9 +67,9 @@ function isOutdated(source: string, target: string, force: boolean): boolean {
     return fs.statSync(target).mtimeMs < fs.statSync(source).mtimeMs;
 }
 
+/** Text files (.adoc, .bib, ...) are copied as UTF-8 with LF line endings, everything else unchanged. */
 function copyFile(source: string, target: string): void {
-    fs.mkdirSync(path.dirname(target), {recursive: true});
-    fs.copyFileSync(source, target);
+    copyFileKeepingKind(source, target);
 }
 
 /** Makes sure the next run treats the file as outdated. */
@@ -91,25 +92,45 @@ async function main() {
     });
 
     const counts = {copied: 0, translated: 0, incomplete: 0, skipped: 0};
+
+    // What is going to happen: decide for every file first.
+    type Action = "skip" | "copy" | "translate";
+    const plan = listFiles(SOURCE_DIR).map((file): {file: string; action: Action} => {
+        const source = path.join(SOURCE_DIR, file);
+        if (!isOutdated(source, path.join(TARGET_DIR, file), options.force)) return {file, action: "skip"};
+        const isAdoc = path.extname(file).toLowerCase() === ".adoc";
+        if (!isAdoc || NEVER_TRANSLATE.test(readTextFile(source))) return {file, action: "copy"};
+        return {file, action: "translate"};
+    });
+    const toTranslate = plan.filter((p) => p.action === "translate").length;
+    console.log(`Source:   ${SOURCE_DIR}`);
+    console.log(`Target:   ${TARGET_DIR}`);
+    console.log(
+        `Plan:     ${toTranslate} to translate, ${plan.filter((p) => p.action === "copy").length} to copy, ` +
+        `${plan.filter((p) => p.action === "skip").length} up to date${options.force ? " (--force)" : ""}`,
+    );
+    if (toTranslate === 0) console.log("          No file needs a translation, the model is not loaded.");
+
+    let translateIndex = 0;
     try {
-        for (const file of listFiles(SOURCE_DIR)) {
+        for (const {file, action} of plan) {
             if (interrupted) break;
             const source = path.join(SOURCE_DIR, file);
             const target = path.join(TARGET_DIR, file);
 
-            if (!isOutdated(source, target, options.force)) {
+            if (action === "skip") {
                 counts.skipped++;
                 continue;
             }
-            const isAdoc = path.extname(file).toLowerCase() === ".adoc";
-            if (!isAdoc || NEVER_TRANSLATE.test(fs.readFileSync(source, "utf8"))) {
+            if (action === "copy") {
                 console.log(`Copy:      ${file}`);
                 copyFile(source, target);
                 counts.copied++;
                 continue;
             }
 
-            console.log(`Translate: ${file}`);
+            translateIndex++;
+            console.log(`\n=== Translate file ${translateIndex}/${toTranslate}: ${file}`);
             const partial = target + PART_SUFFIX;
             fs.mkdirSync(path.dirname(target), {recursive: true});
             const result = await server.translateFile(source, partial);

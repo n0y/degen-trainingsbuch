@@ -9,6 +9,7 @@
   "devDependencies": {
     "@antora/cli": "3.2.3",
     "@antora/site-generator": "3.2.3",
+    "@asciidoctor/core": "2.2.9",
     "@citation-js/plugin-isbn": "0.5.0",
     "@citation-js/plugin-pubmed": "0.4.0",
     "@djencks/asciidoctor-mathjax": "0.0.9",
@@ -17,7 +18,8 @@
     "npm-run-all2": "9.1.0",
     "onchange": "7.1.0",
     "rimraf": "6.1.4",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   },
   "optionalDependencies": {
     "kirograph": "^1.6.4",
@@ -30,9 +32,9 @@
   },
   "scripts": {
     "build:clean": "rimraf build repository/modules/ROOT/pages/practices repository/modules/ROOT/partials/gen",
-    "build:generate:generate-bibliography": "node src/convert-bibliography.js",
-    "build:generate:copyProjectFiles": "node src/copy-project-files.js",
-    "build:generate:practice-pages": "node src/create-practice-pages.js",
+    "build:generate:generate-bibliography": "tsx src/convert-bibliography.ts",
+    "build:generate:copyProjectFiles": "tsx src/copy-project-files.ts",
+    "build:generate:practice-pages": "tsx src/create-practice-pages.ts",
     "build:antora": "antora antora-playbook.yml",
     "build": "run-s build:clean build:generate:* build:antora",
     "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
