@@ -1,5 +1,5 @@
-= Epee - Training Book
-:description: Methodology, Backgrounds, and Contents of Epee Training. For coaches and interested athletes. Also of interest for foil and epee fencing.
+= Parrykeet: The Epee Training Book
+:description: Methodology, Backgrounds, and Contents of Epee Training. For coaches and interested athletes. Also of interest to foil and sabre fencers.
 :keywords: Fencing, Epee Fencing, Training, Strategy, Tactics, Technique
 
 Last updated: {localdate}
