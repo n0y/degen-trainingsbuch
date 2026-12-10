@@ -212,7 +212,8 @@ function enforceGlossary(text: string, glossary: GlossaryEntry[]): string {
 const VERBATIM_DELIMITER = /^(-{4,}|\.{4,}|\+{4,}|\/{4,}|`{3,})\s*$/;
 const COMMENT = /^\/\//;
 const HEADING = /^(=+\s+)(.*)$/;
-const TRANSLATABLE_ATTRIBUTE = /^(:(?:description|keywords|uebung-group):\s*)(.*)$/;
+// Attributes whose value is translated: description, keywords, uebung-group and every attribute whose name starts with "translatable-".
+const TRANSLATABLE_ATTRIBUTE = /^(:(?:description|keywords|uebung-group|translatable-[\w-]+):\s*)(.*)$/;
 // Lines that are copied unchanged and always end a paragraph: attributes, block attributes, images, table and block
 // delimiters (|===, ____ quote, ==== example, **** sidebar, -- open block) and a lone "+" (list continuation).
 const ATTRIBUTE_OR_BLOCK_LINE = /^(:[^:\s]+:.*|\[[^\]]*\]\s*|image::.*|\|={3,}\s*|_{4,}\s*|={4,}\s*|\*{4,}\s*|--\s*|\+\s*)$/;

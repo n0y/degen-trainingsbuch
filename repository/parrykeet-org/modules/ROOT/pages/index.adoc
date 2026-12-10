@@ -4,6 +4,8 @@
 
 Last updated: {localdate}
 
+include::partial$index/logo.adoc[]
+
 Fencing is a sport with a long tradition. Accordingly, textbooks have been written for several hundred years as well, e.g.,
 include::partial$gen/bibliography.adoc[tags=agrippa_trattato_1553]
 .

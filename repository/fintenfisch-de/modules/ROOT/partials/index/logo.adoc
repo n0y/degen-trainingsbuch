@@ -1,0 +1,8 @@
+:translate-hint: never
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::logo-fintenfisch-de.svg[Logo Fintenfisch.de,width=200px,align=center]
+endif::[]
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::logo-parrykeet-org.svg[Logo Fintenfisch.de,width=200px,align=center]
+endif::[]
