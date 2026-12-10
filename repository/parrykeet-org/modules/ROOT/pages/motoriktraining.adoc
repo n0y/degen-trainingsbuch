@@ -1,33 +1,34 @@
-= Training motor skills (Varaltet)
+= Training Motor Skills (Obsolete)
+
 :description: Efficient training of the fundamental motor skills for epee fencing.
 :keywords: Fencing, Epee Fencing, Training, Combat Sport, Endurance, Speed, Maximum Strength, Coordination, Flexibility
 
-**This text is outdated. It's not wrong, but it's from 2018.**
+**This text is obsolete. It's not wrong, but it's as of 2018.**
 
-Motor skills are the foundation upon which specific fencing training builds:
+Motor skills are the foundation upon which specific fencing training is built:
 
 * Endurance
 * Speed
-* (Maximal-)Strength
+* *(Maximum)* strength
 * Coordination
-* Flexibility
-* Reaction ability
+* Mobility
+* Reaction Ability
 
-These motor skills are generally relevant to all sporting activities. Here, the primary goal is to train the skills in the way they are required for fencing.
+These motor skills are generally relevant to all sports activities. Here, the primary goal is to train the skills in the way they are required for fencing.
 
-These abilities can each be trained separately. However, most training plans don't have enough time for that, so the training either takes place separately by the athletes or has to be integrated into regular training. In such cases, it's advisable to offer combined exercises in which multiple motor abilities can be trained at the same time.
+These abilities can each be trained separately. However, most training plans don't allow enough time for that, so the training either has to be done separately by the athletes or has to be integrated into regular training. In such cases, it's advisable to offer combined exercises in which multiple motor abilities can be trained at the same time.
 
-== Motor Requirements of Sport Fencing
+== Motor Demands of Sport Fencing
 
-Sport fencing is comparable in its load structure to other Olympic combat sports: much like taekwondo, the emphasis is on short rounds of high-intensity exertion. In addition to technical demands, the focus lies in the anaerobic and neuromuscular domains.
+Sport fencing, in terms of its load structure, is comparable to other Olympic combat sports: much like taekwondo, the emphasis is on short bouts of high-intensity exertion. Besides technical demands, the focus lies in the anaerobic and neuromuscular domains.
 
-Similar to taekwondo, in sport fencing as well, maximal aerobic capacity can be estimated at 60-65 stem:[(ml * kg) / min].
+Similar to taekwondo, in sport fencing too, maximal aerobic capacity can be estimated at 60–65 stem:[(ml * kg) / min].
 
 Fundamental to high-intensity workloads is a large aerobic capacity
 include::partial$gen/bibliography.adoc[tags=haugen_new_2018]
-, and in particular cardiac output. This applies especially to athletes who already have a high VO~2~max
+, and in particular cardiac output. This applies especially to athletes
 include::partial$gen/bibliography.adoc[tags=lundby_biology_2016]
-.
+who already have a high VO~2~max.
 
 //
 // Einzelne Kapitel ab hier
@@ -47,6 +48,6 @@ _TODO_
 
 _TODO_
 
-== Mobility training
+== Mobility Training
 
 _TODO_

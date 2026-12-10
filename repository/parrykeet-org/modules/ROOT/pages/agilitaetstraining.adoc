@@ -1,52 +1,52 @@
-= Agility training (obsolete)
+= Agility training (outdated)
 :description: Training for sport-specific agility for fencing, with a focus on epee fencing.
-:keywords: Fencing,Epee Fencing,Training,Agility,Combat Sport
+:keywords: Fencing, Epee Fencing, Training, Agility, Combat Sport
 :translate-glossary: Rugby-Ligen -> Rugby Leagues
 :translate-glossary: Kastensprünge -> box jumps
 
-**This text is obsolete and needs to be revised. It's not wrong—it's current as of 2018.**
+**This text is outdated and needs to be revised. It's not incorrect, but it's from 2018.**
 
 Strength, strength-endurance, and cardiovascular fitness are relatively easy to train, and assessing training status is comparatively straightforward.
 
 Special agility training is considerably more complicated to design, largely because comparative tests are much harder to conduct.
 
-In combat sports, agility is mostly trained by actually practicing the sport itself. In doing so, we must improve both the speed and quality of decision-making processes as well as physical factors and the necessary techniques.
+In combat sports, agility is largely trained through actually practicing the sport itself. In doing so, we must improve both the speed and quality of decision-making processes as well as physical factors and the necessary techniques.
 
-No matter how large a proportion of ladder-agility training there is, it won't make athletes more agile in their sport—even though the coordination and flexibility practiced that way represent a desirable goal from a cross-sport perspective.
+No amount of agility ladder training—no matter how extensive—will make athletes more agile in their sport, even though the coordination and flexibility thus drilled in represent a desirable goal from a cross-sport perspective.
 
-To train agility in combat sports, one must first understand what agility exactly means in this context. Based on what is taught in many training books, courses, and YouTube videos, it seems that only a few instructors and athletes truly understand what agility means.
+To train agility in combat sports, one must first understand what agility exactly means in this context. Based on what is taught in many training manuals, courses, and YouTube videos, it seems that only a few instructors and athletes truly understand what agility means.
 
 == Definition "Agility"
 
-In an older video, a UFC Countdown episode, it was reported that one of the athletes had an agility trainer. The trainer had the athlete catch tennis balls that were thrown against a wall in front of him from behind his back. The athlete had to complete drills on the agility ladder and switch between an overhand and an underhand grip on the barbell.
+In an older video, a UFC Countdown, it was reported that one of the athletes hired an agility coach. The coach had the athlete catch tennis balls that were thrown from behind his back against a wall in front of him. The athlete had to complete units on the agility ladder and switch between an overhand and an underhand grip on the barbell.
 
-Why is this called agility?
+Why is this referred to as agility?
 
-And of course, we've all watched thousands of videos where ladder and cone courses are blazed through so quickly that it's like we're seeing them at double speed.
+And of course, we've all watched thousands of videos where ladder and cone courses are blazed through so quickly that it's like we're watching them at double speed.
 
-Why these obstacle courses? "Quick feet" doesn't seem like a sufficient explanation.
+Why these obstacle courses? "Fast feet" doesn't seem like a sufficient explanation.
 
-To train really effectively, we need to explain what agility truly means in the realm of combat sports.
+To train really effectively, we need to explain what agility really means in the realm of martial arts.
 
 Agility in combat sports is the ability to maintain control over body position and posture when the speed or direction of movements changes rapidly in response to a sport-specific stimulus.
 
-What's decisive here is the "sport-specific stimulus," and we need to keep that in mind for the following chapters.
+What's decisive here is the "sport-specific stimulus," and we need to keep that in mind for the upcoming chapters.
 
 The term "reactive agility" is often mentioned. However, based on the definition used here, all agility is always reactive; therefore, "reactive" is redundant in the context of agility and can be omitted.
 
-Agility in combat sports can be directed offensively or defensively. In fencing, offensive agility could make it possible to successfully execute counterattacks. Defensive agility makes it possible to bypass a parry and successfully conclude one's own attack.
+Agility in combat sports can be directed offensively or defensively. In fencing, offensive agility could make it possible to execute successful counterattacks. Defensive agility makes it possible to bypass a parry and successfully conclude one's own attack.
 
-It's important to keep in mind that fencers—like most combat athletes—must exhibit both attacking and defending behaviors at the same time for most of the time.
+It's important to keep in mind that fencers—like most combat sports athletes—must exhibit both attacking and defending behaviors at the same time for most of the time.
 
 Even at first glance at a bout, it's obvious that none of it looks like catching a tennis ball or running through an agility ladder.
 
-Agility can manifest in open or closed forms. Open means that a free response to an environmental stimulus occurred. Closed means that the corresponding maneuver was planned in advance.
+Agility can manifest as open or closed. Open means that a free response to an environmental stimulus occurred. Closed means that the corresponding maneuver was planned in advance.
 
-The examples at the beginning of the chapter fall within the domain of closed agility. Unfortunately, they can't be transferred to combat situations and therefore don't help much in a sport-specific context. But there are also closed agility exercises that do help.
+The examples at the beginning of the chapter fall within the domain of closed agility. Unfortunately, they can't be transferred to combat situations and therefore don't help much in terms of sport-specific application. But there are also closed agility exercises that help.
 
-== Experiences in Other Combat Sports
+== Experiences in other combat sports
 
-If we review the literature on agility and <any martial art>, only a few publications are to be found, mostly in the field of Taekwondo and Karate. If one examines these scholarly articles, it quickly becomes clear that they are almost exclusively closed agility tests in which responses are given to stimuli that are not sport-specific:
+If we survey the literature on agility and <any combat sport>, only a few publications are to be found, mostly in the field of Tae-Kwon-Do and Karate. If one reviews these scholarly articles, it quickly becomes clear that they are almost exclusively closed agility tests in which responses are made to stimuli that are not sport-specific:
 include::partial$gen/bibliography.adoc[tags=schermer_lernen_2013]
 ,
 include::partial$gen/bibliography.adoc[tags=sienkiewicz-dianzenza_impact_2019]
@@ -60,30 +60,30 @@ include::partial$gen/bibliography.adoc[tags=zemkova_agility_2014]
 include::partial$gen/bibliography.adoc[tags=zemkova_differential_2016]
 .
 
-In doing so, we do learn how quickly the athletes can move, but we learn little about how agile they are in their respective combat sport.
+In doing so, we do learn how fast the athletes can move, but we learn little about how agile they are in their respective combat sport.
 
-To find out why that's the case, it's worth taking a look at invasion sports (soccer, Rugby, American football, basketball, …): agility has been studied much more thoroughly in these sports, since hundreds of agility maneuvers occur in each game across the most varied scenarios.
+To find out why that's the case, it's worth taking a look at invasion sports (soccer, Rugby, American football, basketball, …): agility has been studied much more thoroughly in these sports, since hundreds of agility maneuvers occur in the most varied scenarios during each game.
 
 == Agility in Combat Sports, a Closer Look
 
-If you look at agility tests from other sports, speed of direction change (Change of Direction Speed, CODS) is actually measured there. In such cases, the athlete knows where, when, and how the corresponding change is to be performed.
+If you look at agility tests from other sports, those tests actually measure the speed of direction changes (change of direction speed, CODS). In such cases, the athlete knows where, when, and how the corresponding change is to be made.
 
-But now, CODS and agility are distinct skills. In
+But now, CODS and agility are different skills. In
 include::partial$gen/bibliography.adoc[tags=young_agility_2015]
-, the author—one of the leading agility experts—demonstrates in a meta-study that CODS and agility are correlated by only 21%.
+, the author—one of the leading agility experts—shows in a meta-study that CODS and agility are correlated by only 21%.
 
-Since the correlation is below 0.5, CODS and agility are independent of each other. Or, to put it another way: being fast and being able to change one's speed and direction quickly doesn't mean one can also respond successfully and quickly to sport-specific stimuli—for example, so as to be able to evade attacks.
+Since the correlation is below 0.5, CODS and agility are independent of each other. Or, put another way: Being fast and being able to change one's speed and direction quickly doesn't mean one can also respond successfully and quickly to sport-specific stimuli—for example, so as to be able to evade attacks.
 
-Therefore, we know that agility is more than just a physical skill—it consists of two components:
+Therefore, we know that agility is more than just a physical ability—it consists of two components:
 
 * Cognitive Factors
 ** Anticipation
-** Visual Assessment
-** Knowledge about the situation
-** Pattern recognition
-* Physical factors
+** Visual Evaluation
+** Knowledge of the situation
+** Pattern Recognition
+* Physical Factors
 ** Techniques
-** Reactive Power
+** Reactive Strength
 ** Concentric Force
 ** Anthropometry
 
@@ -91,70 +91,70 @@ Or more simply: Cognitive skills refer to the ability to make the right decision
 
 To possess well-developed agile skills, both decision speed and physical skills must be mastered at a high level.
 
-Just agility isn't trained when we lecture or perform defined exercises; it's trained only when we have to respond quickly to unknown opponent actions.
+Just first things aren't trained when we lecture or perform defined exercises; they're trained only when we have to respond quickly to unknown opponent actions.
 
-In most team sports, it's almost always clear who's the attacker and who's the defender right now. In combat sports, though, almost every athlete is both at the same time. That's why the thought processes between these two sport categories are only very limitedly transferable.
+In most team sports, it's almost always clear who's the attacker right now and who's the defender. In combat sports, though, nearly every athlete is both at the same time. That's why the thought processes between these two sport categories can only be transferred to a very limited extent.
 
-Finding the right response to an opponent's action will only succeed if the athlete is sufficiently experienced, has repeatedly encountered enough similar scenarios, and has been able to solve them successfully at some point.
+Finding the right response to an opponent's action will only be possible if the athlete is experienced enough, has repeatedly encountered plenty of similar scenarios, and has been able to solve them successfully at some point.
 
-That means if athletes, through their experience with similar situations, are able to anticipate what will happen by perceiving appropriate patterns that lead them to correct solutions.
+That means, if athletes—through their experience of similar situations—are able to anticipate what will happen by perceiving appropriate patterns that lead them to correct solutions.
 
-== How do elite athletes differ from average athletes?
+== How do top athletes differ from average athletes?
 
-To determine how important a skill is for a sport, you can compare average athletes with top athletes in that sport. If the top athletes demonstrate significantly better mastery of the skill in tests, then there's a high probability that this ability is important.
+To determine how important a skill is for a sport, you can compare average athletes with top athletes in the relevant sport. If the top athletes demonstrate significantly greater mastery of the skill in tests, then there's a high probability that this ability is important.
 
-Unfortunately, in the realm of combat sports, I couldn't find any such comparisons regarding agility, so I'll need to fall back on research from the field of team sports.
+Unfortunately, in the field of combat sports, I couldn't find any such comparisons regarding agility, so it's necessary to fall back on research in the area of team sports.
 
-In Netball and Rugby Leagues, higher-level athletes had significantly higher decision-making speeds in response to sport-specific stimuli than average athletes (see
+In Netball and Rugby Leagues, higher-level athletes had significantly higher decision speeds in response to sport-specific stimuli than average athletes (see
 include::partial$gen/bibliography.adoc[tags=farrow_development_2005]
 and
 include::partial$gen/bibliography.adoc[tags=gabbett_reactive_2009]
-). In Australian Football, professional players are significantly faster and more precise in decision-making when they react to changes in direction by attackers:
+). In Australian Football, professional players are considerably faster and more precise in decision-making when they react to changes in direction by attackers:
 include::partial$gen/bibliography.adoc[tags=carlon_association_2013]
 .
 
-Similar results were found among soccer players: they react faster and more accurately when they anticipate pass directions in one-on-one situations:
+Similar results were found among soccer players: they react faster and more accurately when they anticipate passing directions in one-on-one situations:
 include::partial$gen/bibliography.adoc[tags=williams_visual_1998]
 .
 
-Higher-level athletes are also less susceptible to feints:
+Higher-level athletes are also less susceptible to Parrykeet feints:
 include::partial$gen/bibliography.adoc[tags=henry_effects_2012]
 ,
 include::partial$gen/bibliography.adoc[tags=jackson_anticipation_2006]
 .
 
-And overall, it also emerges that elite athletes are only significantly better when it comes to responding to sport-specific stimuli.
+And overall, it also becomes clear: Top athletes are significantly better only when it comes to responding to sport-specific stimuli.
 
-What does this mean for training? Reactive exercises—e.g., with tennis balls, coordination ladders, lights, or similar—are too general to be transferred to agility in the combat sport itself. Barth also points to this in
+What does this mean for training? Reactive drills—e.g., those involving tennis balls, coordination ladders, lights, or the like—are too general to be transferred to agility within the combat sport itself. Barth also points to this in
 include::partial$gen/bibliography.adoc[tags=barth_fechttraining_2005]
-, recommending that in exercises, one should avoid non-sport-specific signals such as commands, whistles, and the like.
+, recommending that in drills, one should avoid non-sport-specific signals such as commands, whistles, and the like.
 
-Agility must be trained as an open skill with sport-specific stimuli, supported by the specific physical skills.
+Agility must be trained as an open skill using sport-specific stimuli, with support from the specific physical skills.
 
 == Train agility in combat sports
 
-We divide according to the subcomponents listed above into cognitive and physical skills.
+We divide according to the subcomponents listed above, into cognitive and physical skills.
 
 == Physical Skills
 
 === Anthropometry
 
-In general, the larger an athlete is, the slower they move—especially when their muscle mass proportion is too low. The goal is to shed excess weight and increase muscle mass.
+In general, the larger an athlete is, the slower they move—especially when their muscle mass proportion is too low. The goal is to shed excess weight and increase muscle proportion.
 
-Body height and limb length are additional factors. But the rule also holds: the larger the athlete is, the more area there is to defend, especially during evasive maneuvers. Here, however, there are few opportunities to exert influence, but it does affect action selection.
+Body height and limb length are additional factors. But this also holds true: the larger the athlete is, the more surface area there is to defend, especially during evasive maneuvers. However, there are few opportunities to exert influence here; still, it affects action selection.
 
 === Reactive Strength
 
 Reactive Strength is the ability to generate force within a very short time interval (<250ms). Exercises for this include, among others:
 
-* Rope Jumping
+* *Rope jumping*
 * Ankle work: see
 include::partial$gen/bibliography.adoc[tags=schollhorn_schneller_2011]
 * Hurdling
 * Line jumps
-* *Fast hip throws* with the medicine ball
+* Fast hip throws with the medicine ball
 
-=== *Concentric Strength*
+=== Concentric Strength
 
 Denotes the ability to apply force at high speed.
 
@@ -162,7 +162,7 @@ Exercises for this include, among others:
 
 * Box jumps (also from a seated position)
 * Stand High Jumps
-* Jumps from a squat (also: with added weight, from a staggered stance)
+* Jumping from a squat (also: with added weight, from a staggered stance)
 * Medicine Ball Throws
 * Lateral Jumps
 * quick squats
@@ -170,34 +170,34 @@ Exercises for this include, among others:
 
 === Technique
 
-Technical skills are probably the most important part of the physical component of agility. The goal is to give the athlete as rich a repertoire of options as possible so that they can choose among them during agility maneuvers.
+Technical skills are likely the most important part of the physical component of agility. The goal is to give the athlete as rich a repertoire of options as possible so that they can make choices during agility maneuvers.
 
-It's important to know and master many different offensive and defensive actions. If the athlete only masters *Parrykeet* but doesn't know how to perform evasions, then they won't have an adequate response to many attacks.
+It's important to know and master many different attack and defense actions. If the athlete only masters parries but doesn't know how to perform evasions, then they won't have an adequate response to many attacks.
 
-If, by contrast, he knows *counterattacks*, then he will recognize opportunities that would otherwise remain hidden.
+If, on the other hand, he knows *counterattacks*, then he will recognize opportunities that would otherwise remain hidden.
 
-Practicing these techniques can take place in closed drills where everything is planned in advance. Later, as experience increases, these drills can be transitioned into constrained or free bouts—though those bouts shouldn't be conducted at 100%. Cognitive abilities are developed there.
+Practicing these techniques can take place in closed drills where everything is planned in advance. Later, as experience increases, these drills can be transitioned into restricted or free fights—though those fights shouldn't be conducted at 100%. That's where cognitive abilities are developed.
 
-=== Cognitive abilities
+=== Cognitive Abilities
 
-Agility isn't just the speed at which decisions are made and implemented. What's crucial is that decisions are mostly correct. You can react as fast as you want—if you pick the wrong action, you'll get hit.
+Agility isn't just the speed at which decisions are made and implemented. What matters is that decisions are mostly correct. You can react as fast as you like—if you choose the wrong action, you'll get hit.
 
-The individual factors involved in decision-making aren't broken down individually here, since they can't be trained in isolation. They interact by exposing athletes to as many different scenarios and combat situations as possible.
+The individual factors involved in decision-making aren't broken down here one by one because they can't be trained in isolation. They work together by exposing the athletes to as many different scenarios and combat situations as possible.
 
-By repeatedly exposing athletes to combat situations and allowing them to learn from mistaken decisions, patterns are recognized, incorrect reactions are inhibited, and correct reactions are reinforced. Only in this way can open, agile reactions be trained.
+By repeatedly exposing the athletes to combat situations and enabling them to learn from decisions that were made incorrectly, patterns are recognized, incorrect reactions are inhibited, and correct reactions are reinforced. Only in this way can open, agile reactions be trained.
 
-This skill cannot be taught in rigid lessons; it can only be developed through sparring sessions: light sparring sessions, task-related bouts, or real fights.
+This skill cannot be taught in rigid lessons; it can only be taught through sparring sessions: light sparring sessions, task-based bouts, or real bouts.
 
-Real fights are easier for fencers to engage in than in most other combat sports, because effective protective gear keeps the risk of injury to a minimum. If the variability of combat situations remains low here or the intensity achieved is too low, then one should resort to task-related bouts.
+Real bouts are easier to conduct among fencers than in most other combat sports, since effective protective gear makes the risk of injury minimal. If the variability of the combat situations remains low here or the intensity achieved is too low, then one should turn to task-based bouts.
 
-Task-related bouts can also be employed by giving only one of the fencers a preset, so that the other fencer has the opportunity to try out different responses to very similar actions.
+Task-based bouts can also be used by giving only one fencer a preset, so that the other fencer has the opportunity to try out different responses to very similar actions.
 
-== Plan for Agility Training in a Combat Sport
+== Plan for Agility Training in Combat Sports
 
-As should be clear by now, agility can't be acquired through generic exercises with an "agility trainer." Instead, agility is acquired mostly through practicing the combat sport itself.
+As should be clear by now, agility can't be achieved through generic exercises with an "agility trainer." Instead, agility is acquired mostly by practicing the combat sport itself.
 
 Nevertheless, there are a number of guidelines that promote and accelerate acquisition:
 
 * Train reactive and concentric strength, 1-2 times per week
-* Expand the offensive and defensive technical arsenal in pre-planned exercises (with a partner or coach)
-* Experience as many real combat situations as possible, with the broadest possible range of actions being experienced and performed. While doing so, try to solve the problem with your own technique, and correct it if you don't succeed.
+* Expand the offensive and defensive technical arsenal in pre-planned exercises (partner or coach)
+* Experience as many real combat situations as possible, with the widest possible range of actions experienced and executed. While doing so, try to solve the problem and correct it using your own technique if it doesn't work.
