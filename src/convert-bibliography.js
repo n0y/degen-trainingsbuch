@@ -33,8 +33,7 @@ if (!fs.existsSync(targetDirectory)) {
     fs.mkdirSync(targetDirectory, {recursive: true});
 }
 
-
-fs.writeFileSync(path.join(targetDirectory, 'bibliography.adoc'), cites);
+targetDirectories.forEach(dir => fs.writeFileSync(path.join(dir, 'bibliography.adoc'), cites));
 
 console.log('OK');
 
