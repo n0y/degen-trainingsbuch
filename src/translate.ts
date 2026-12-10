@@ -25,6 +25,7 @@ function parseArgs(argv: string[]): Options {
     const opts = {model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length, limit: Infinity, dryRun: false};
     for (let i = 0; i < argv.length; i++) {
         const arg = argv[i];
+        if (arg === "--") continue; // pnpm hands the separator of "pnpm run script -- args" to the script
         const next = () => {
             const value = argv[++i];
             if (value === undefined) throw new Error(`Missing value for ${arg}`);

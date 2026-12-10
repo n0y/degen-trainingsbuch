@@ -18,7 +18,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {DEFAULT_GLOSSARY, DEFAULT_MODEL, parseTranslationModel, TEMPERATURES, TranslateServer, TranslationModel} from "./translate.server";
 import {ENGLISH, GERMAN, rootModule} from "./book-layout";
-import {copyFileKeepingKind, readTextFile} from "./text-files";
+import {copyFileKeepingKind, listFiles, readTextFile} from "./text-files";
 
 const SOURCE_DIR = rootModule(GERMAN);
 const TARGET_DIR = rootModule(ENGLISH);
@@ -36,6 +36,7 @@ function parseArgs(argv: string[]): Options {
     const opts: Options = {force: false, model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length};
     for (let i = 0; i < argv.length; i++) {
         const arg = argv[i];
+        if (arg === "--") continue; // pnpm hands the separator of "pnpm run script -- args" to the script
         const next = () => {
             const value = argv[++i];
             if (value === undefined) throw new Error(`Missing value for ${arg}`);
@@ -48,18 +49,6 @@ function parseArgs(argv: string[]): Options {
         else throw new Error(`Unknown argument ${arg}\nUsage: npm run translate:book -- [--force] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>]`);
     }
     return opts;
-}
-
-/** All files below a directory (relative paths), sorted. */
-function listFiles(root: string, relative = ""): string[] {
-    const entries = fs.readdirSync(path.join(root, relative), {withFileTypes: true});
-    const files: string[] = [];
-    for (const entry of entries.toSorted((a, b) => a.name.localeCompare(b.name))) {
-        const entryPath = path.join(relative, entry.name);
-        if (entry.isDirectory()) files.push(...listFiles(root, entryPath));
-        else if (entry.isFile()) files.push(entryPath);
-    }
-    return files;
 }
 
 /** True if the target has to be (re)written. */

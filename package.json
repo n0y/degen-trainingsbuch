@@ -43,6 +43,7 @@
     "build": "run-s build:clean build:generate:* build:antora:* build:site",
     "lint": "oxlint src",
     "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
+    "translate:prune": "tsx src/prune-translations.ts",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook-fintenfisch.yml' --exclude-path .gitignore -i -- npm run build"
   },
   "repository": {
