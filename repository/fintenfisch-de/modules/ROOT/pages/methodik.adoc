@@ -287,6 +287,8 @@ include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
 
 * *Representative Learning Design (RLD)*: Training erhält die Verbindung von Wahrnehmung und Handlung – ohne aktiven Gegner lernst Du Gymnastik, nicht Fechten.
 
+* *Direct Learning*: Wahrnehmung lässt sich nicht vom Rand abgucken. Dein System lernt verlässliche Auslöser durch eigene Exploration unter realem Widerstand – statt durch Zuschauen oder starre Wenn-Dann-Rezepte.
+
 * *Small-Sided Games (SSG) & Game-Based Approach*: Taktische Probleme verpackt in intensive Spiele auf engem Raum.
 
 * *Interpersonal Synergies*: Taktik entsteht in der dynamischen Wechselwirkung *zwischen* zwei Fechtern, nicht isoliert in Deinem Kopf.
@@ -430,7 +432,7 @@ include::partial$gen/bibliography.adoc[tags=davids_dynamics_2007]
 geben wir keine Bewegungsbefehle, sondern neue *taktische Aufgaben*:
 
 * Statt _„Mach den Ausfall länger!“_: *„Zwing ihn bis zur Grundlinie!“* (Neuer Task-Constraint – längere Schritte entstehen von selbst).
-* Statt _„Deine Parade ist zu weit!“_: *„Achte auf seine Hand, nicht auf die Spitze!“* (Aufmerksamkeit auf relevante Cues lenken).
+* Statt _„Deine Parade ist zu weit!“_: *„Teste mal drei Minuten lang, ob Dir seine Hand früher verrät, was kommt, als die Spitze!“* (Aufmerksamkeit als zeitlich begrenzte Such-Hypothese lenken).
 * Statt Befehlen (_„Mach Kreis-Six!“_): taktische Experimente als *Wette* formulieren – _„Probier mal, ob er auf Druck reagiert!“_ oder _„Teste mal, ob unten offen ist!“_.
 
 === Der Kern-Prozess: Constraints-Led Approach (CLA)
@@ -557,6 +559,32 @@ include::partial$gen/bibliography.adoc[tags=stergiou_optimal_2006]
 include::partial$methodik/image-classic-vs-differential.adoc[]
 
 *Wichtig*: Das Ziel ist *Stabilität im Ganzen durch Anpassungsfähigkeit im Kleinen*. Der Treffer bleibt stabil, aber der Weg dorthin (die Gelenkstellungen) variiert ständig.
+
+=== Das „Wann“ im eigenen Gefecht entdecken: Direct Learning & das 3-Minuten-Labor
+
+Differenzielles Lernen beantwortet das _„Wie bewege ich mich?“_. Auf der Planche entscheidet aber mindestens genauso sehr das _„Wann passt welche meiner Techniken – und in welcher Variante?“_. Genau hier tappen zwei beliebte Trainings-Abkürzungen in die Falle:
+
+* *Vom Rand aus zuschauen funktioniert nicht*: Wer andere beobachtet, nutzt das bewusste Erkennen und Einordnen (_Vision for Perception_ über den ventralen Verarbeitungsweg). Im eigenen Gefecht steuert jedoch die direkte visuelle Handlungsführung (_Vision for Action_ über den dorsalen Pfad) aus der Ich-Perspektive Timing und Bewegung – zwei getrennte Systeme im Gehirn
+include::partial$gen/bibliography.adoc[tags=goodale_separate_1992]
+. Vom Zuschauen spürt niemand das eigene _„Jetzt!“_.
+* *„Einfach frei fechten lassen“ reicht oft auch nicht*: Selbst Weltklasse-Fechterinnen und -Fechter erkennen gegnerische Aktionen an völlig unterschiedlichen Signalen – die eine an der Schulterachse, der andere an der rotierenden Hüfte oder (im Rollstuhlfechten) an der Rumpfspannung. Ein Coach kann diesen einen Punkt also nicht für alle festlegen. Lässt man Athleten aber völlig ungestört laufen, bleiben sie aus Sicherheitsgefühl oft in einem *lokalen Optimum* kleben: Sie starren weiter auf die gegnerische Hand, weil das „irgendwie halbwegs funktioniert“, und entdecken nie verlässlichere Auslöser.
+
+==== Die Lösung: Perzeptuelles Rauschen auf Probe (3 Minuten)
+
+Im *Direct Learning*
+include::partial$gen/bibliography.adoc[tags=jacobs_direct_2007]
+, wie es auch Rob Gray
+include::partial$gen/bibliography.adoc[tags=gray_how_2021]
+für das moderne Coaching beschreibt, erkundet das System den Raum zwischen Information und Bewegung selbst – über gezielte *Schulung der Aufmerksamkeit* (*Education of Attention*) und laufende *Kalibrierung* (*Calibration*). Damit Athleten ihre gewohnten Notbehelfe verlassen und neue Reiz-Handlungs-Kopplungen am eigenen Körper testen können, bauen wir ein schnelles *3-Minuten-Testlabor*:
+
+1. *Der Gegner bekommt provozierende Constraints*: Statt kooperativ hinzuhalten, erhält das Gegenüber eigene Aufgabenstellungen – etwa Angriffe mit starker Körperrotation zu suchen und gleichzeitig mit kleinen, harmlosen Handzuckungen das alte Behelfssignal („Hand-Starren“) unbrauchbar zu machen. So bleibt das Gefecht taktisch ehrlich, und niemand riecht den Braten.
+2. *Stochastische 3-Minuten-Hypothese statt Endlos-Drill*: Für exakt drei Minuten gibt der Coach per Zufall oder gezielter Wette eine konkrete Such-Hypothese vor – bei völliger Freiheit im _Wie_: +
+_„Versuche, die gegnerische Klinge nach außen zu beseitigen und schnell zur Schulter zu treffen, sobald Du siehst, dass die Hüfte reinrotiert (oder im Rollstuhlfechten der Rumpf nachzieht). Finde selbst heraus, wie Du dich bewegen musst, damit das funktioniert. Dabei darfst Du gerne 100-mal wundervoll scheitern!“_
+3. *Harter Schnitt nach 180 Sekunden („Kalibrieren oder Verwerfen“)*: Danach zählt kein Bauchgefühl des Trainers, sondern nur die erlebte Realität auf der Planche:
+** *Das Fenster geht verlässlich auf* (etwa in einen ungeschützten Sektor außerhalb der gegnerischen *Area of Excellence*), aber der Treffer sitzt noch zwei Zentimeter daneben? -> *Spur behalten* und weitere drei Minuten mit veränderten Varianten (Distanz, Winkel, Rhythmus) kalibrieren.
+** *Die Kopplung bremst Dich aus*, führt ins *In-Strength Engagement* oder der Reiz kommt für Deinen Körper zu spät? -> *Sofort verwerfen!* Abhaken, nächste Kombination testen.
+
+So trainierst Du keine starren Wenn-Dann-Schablonen, sondern zwingst das System kurzzeitig aus der Komfortzone, damit jede Fechterin und jeder Fechter durch direktes Erleben herausfindet, welche Reize für den eigenen Körper tatsächlich tragen – und wann eine Technik besser in der Tasche bleibt.
 
 === Das Spiel als Lehrer: Small-Sided Games (SSG) & Game-Based Approach
 
