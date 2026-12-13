@@ -15,10 +15,10 @@ console.log(`Found ${cite.data.length} citations, generating AsciiDoc anchors an
 
 let cites = ":translate-hint: never\n";
 
-for (const singleCitation of cite) {
-    const singleCite = new Cite(singleCitation);
-
-    cites = cites +
+cites = cites + [...cite]
+    .map(singleCitation => {
+        const singleCite = new Cite(singleCitation);
+        return '' +
 `
 [[cite-${singleCitation.id}]]
 //tag::${singleCitation.id}[]
@@ -29,7 +29,9 @@ endif::[]
 ifdef::render-content[]
 ${singleCite.get({format: "string", type: "string", style: "citation-apa", lang: "de-DE"})}endif::[]
 `;
-}
+    })
+    .sort()
+    .join('\n');
 
 for (const dir of targetDirectories) {
     writeTextFile(path.join(dir, "bibliography.adoc"), cites);
