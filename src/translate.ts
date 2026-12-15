@@ -1,28 +1,34 @@
 /**
- * CLI: translates an AsciiDoc file from German to US English with a local Hy-MT model.
+ * CLI: translates one AsciiDoc file from German to another language with a local Hy-MT model.
  * The actual work is done by TranslateServer (translate.server.ts).
  *
  * Usage:
- *   npm run translate -- <input.adoc> <output.adoc> [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>]
+ *   npm run translate -- <input.adoc> <output.adoc> [--lang en|ua] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>]
  *                         [--retries <n>] [--limit <n>] [--dry-run]
  *
+ * --lang selects the target language (default en). --glossary overrides the glossary file of the language.
  * An aborted run (Ctrl+C) keeps the paragraphs translated so far in the output file; running the command again starts from the beginning.
  */
-import {DEFAULT_GLOSSARY, DEFAULT_MODEL, parseTranslationModel, TEMPERATURES, TranslateServer, TranslationModel} from "./translate.server";
+import {selectTranslations, type TranslationComponent} from "./book-layout";
+import {DEFAULT_MODEL, parseTranslationModel, TEMPERATURES, TranslateServer, TranslationModel} from "./translate.server";
 
 interface Options {
     input: string;
     output: string;
+    target: TranslationComponent;
     model: TranslationModel;
-    glossary: string;
+    glossary: string | undefined;
     retries: number;
     limit: number;
     dryRun: boolean;
 }
 
+const USAGE = "Usage: npm run translate -- <input.adoc> <output.adoc> [--lang en|ua] [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--limit <n>] [--dry-run]";
+
 function parseArgs(argv: string[]): Options {
     const positional: string[] = [];
-    const opts = {model: DEFAULT_MODEL, glossary: DEFAULT_GLOSSARY, retries: TEMPERATURES.length, limit: Infinity, dryRun: false};
+    let lang = "en";
+    const opts = {model: DEFAULT_MODEL, glossary: undefined as string | undefined, retries: TEMPERATURES.length, limit: Infinity, dryRun: false};
     for (let i = 0; i < argv.length; i++) {
         const arg = argv[i];
         if (arg === "--") continue; // pnpm hands the separator of "pnpm run script -- args" to the script
@@ -31,7 +37,8 @@ function parseArgs(argv: string[]): Options {
             if (value === undefined) throw new Error(`Missing value for ${arg}`);
             return value;
         };
-        if (arg === "--model") opts.model = parseTranslationModel(next());
+        if (arg === "--lang") lang = next();
+        else if (arg === "--model") opts.model = parseTranslationModel(next());
         else if (arg === "--glossary") opts.glossary = next();
         else if (arg === "--retries") opts.retries = Math.max(1, Number(next()));
         else if (arg === "--limit") opts.limit = Number(next());
@@ -39,15 +46,14 @@ function parseArgs(argv: string[]): Options {
         else if (arg.startsWith("--")) throw new Error(`Unknown option ${arg}`);
         else positional.push(arg);
     }
-    if (positional.length !== 2) {
-        throw new Error("Usage: npm run translate -- <input.adoc> <output.adoc> [--model FAST|MEDIUM|LARGE|FULL] [--glossary <file>] [--retries <n>] [--limit <n>] [--dry-run]");
-    }
-    return {input: positional[0], output: positional[1], ...opts};
+    if (positional.length !== 2) throw new Error(USAGE);
+    if (lang === "all") throw new Error(`--lang all is only possible for translate-components.ts\n${USAGE}`);
+    return {input: positional[0], output: positional[1], target: selectTranslations(lang)[0], ...opts};
 }
 
 async function main() {
     const options = parseArgs(process.argv.slice(2));
-    const server = new TranslateServer({model: options.model, glossary: options.glossary, retries: options.retries});
+    const server = new TranslateServer({model: options.model, retries: options.retries});
 
     if (options.dryRun) {
         if (!server.dryRun(options.input)) process.exitCode = 1;
@@ -62,8 +68,8 @@ async function main() {
     });
 
     try {
-        console.log(`Task:     translate ${options.input} -> ${options.output} with model ${options.model}`);
-        const result = await server.translateFile(options.input, options.output, {limit: options.limit});
+        console.log(`Task:     translate ${options.input} -> ${options.output} (${options.target.languageName}) with model ${options.model}`);
+        const result = await server.translateFile(options.input, options.output, {target: options.target, glossary: options.glossary, limit: options.limit});
         if (result.interrupted) console.log("Run the same command again to start from the beginning (there is no cache).");
     } finally {
         await server.dispose();

@@ -1,13 +1,14 @@
 /**
- * Creates one page per exercise (a partial with the keyword "uebung" / "exercise") and an index page, for every
+ * Creates one page per exercise (a partial with the keyword "uebung"; translated partials are exercises if their
+ * German original is, see isExercisePartial) and an index page, for every
  * component on its own: the partials of a component become pages of the same component. The German component
- * (fintenfisch-de) and the English component (parrykeet-org, created by translate-book.ts) must never write into each
+ * (fintenfisch-de) and the translated components (parrykeet-org, pariruha-ua, created by translate-components.ts) must never write into each
  * other's pages.
  */
 import fs from "node:fs";
 import path from "node:path";
 import Asciidoctor from "@asciidoctor/core";
-import {type BookComponent, COMPONENTS, rootModule} from "./book-layout";
+import {type BookComponent, COMPONENTS, GERMAN, rootModule} from "./book-layout";
 import {writeTextFile} from "./text-files";
 
 const {resolve, relative} = path;
@@ -57,6 +58,19 @@ function isExercise(doc: AsciidoctorDocument, keywordsOfExercises: string[]): bo
     return false;
 }
 
+/**
+ * Decides whether a partial is an exercise. The keywords of a translated partial are translated as well ("uebung" would
+ * become "exercise" or something Ukrainian), so for translated components the German original at the same path decides.
+ * Only a partial without German original is checked by its own keywords.
+ */
+function isExercisePartial(doc: AsciidoctorDocument, component: BookComponent, relativePath: string): boolean {
+    if (component !== GERMAN) {
+        const original = path.join(rootModule(GERMAN), "partials", relativePath);
+        if (fs.existsSync(original)) return isExercise(asciidoctor.loadFile(original), GERMAN.exerciseKeywords);
+    }
+    return isExercise(doc, component.exerciseKeywords);
+}
+
 function ensureDirExists(dirName: string): void {
     if (!fs.existsSync(dirName)) {
         fs.mkdirSync(dirName, {recursive: true});
@@ -92,10 +106,10 @@ async function processComponent(component: BookComponent): Promise<number> {
     for await (const f of getFiles(startDirectory, filters)) {
         checked++;
         const doc = asciidoctor.loadFile(f);
-        if (!isExercise(doc, component.exerciseKeywords)) continue;
+        const src = relative(startDirectory, f);
+        if (!isExercisePartial(doc, component, src)) continue;
 
         const group = String(doc.getAttribute("uebung-group") || "");
-        const src = relative(startDirectory, f);
         const title = documentTitle(doc);
         console.log(`  Exercise: ${title}  (${src.split(path.sep).join("/")}, group "${group}")`);
         const dst = resolve(destDirectory, src);

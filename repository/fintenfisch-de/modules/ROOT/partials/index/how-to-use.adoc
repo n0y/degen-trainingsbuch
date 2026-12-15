@@ -3,7 +3,8 @@
 :translatable-license: Lizenz
 :translatable-authors: Die Autoren
 :translatable-create-issue: Issues erstellen
-:translate-glossary: Verwendung -> Usage
+:translate-glossary-en: Verwendung -> Usage
+:translate-glossary-ua: Verwendung -> Використання
 
 == Verwendung
 

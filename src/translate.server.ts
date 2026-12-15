@@ -1,28 +1,33 @@
 /**
- * Translates AsciiDoc files from German to US English with a local Hy-MT model (llama.cpp via node-llama-cpp).
+ * Translates AsciiDoc files from German to another language (see TRANSLATIONS in book-layout.ts) with a local Hy-MT
+ * model (llama.cpp via node-llama-cpp).
  *
  * Usage:
- *   const server = new TranslateServer({model, glossary});
- *   await server.translateFile("in.adoc", "out.adoc");
- *   await server.translateFile("in2.adoc", "out2.adoc");
+ *   const server = new TranslateServer({model});
+ *   await server.translateFile("in.adoc", "out.adoc", {target: ENGLISH});
+ *   await server.translateFile("in2.adoc", "out2.adoc", {target: UKRAINIAN});
  *   await server.dispose();
  *
- * - The model is loaded lazily on the first translation and reused for all following files.
+ * - The model is loaded lazily on the first translation and reused for all following files and languages.
  * - The model is downloaded once and cached in ./tmp/translate/<modelname>.
  * - The output file is written continuously while translating. There is no paragraph cache: translating a file
  *   again starts from the beginning.
- * - Glossary lines look like `* Fintenfisch -> Parrykeet`. All entries are always given to the model. Additional
- *   entries for one file can be set with the AsciiDoc attribute `:translate-glossary: German -> English` (may occur
+ * - Glossary lines look like `* Fintenfisch -> Parrykeet`. The glossary file belongs to the target language. All entries
+ *   are always given to the model. Additional entries for one file can be set with the AsciiDoc attribute
+ *   `:translate-glossary-<code>: German -> Target` (<code> is the code of the target language, e.g. en or ua; may occur
  *   several times; overrides a global entry for the same German term). These lines are copied unchanged.
- * - Every paragraph is translated with context: a background text (default DEFAULT_BACKGROUND, can be set per file with
- *   the AsciiDoc attribute `:translate-background: <text>`), the translated heading of the current section and the
- *   translation of the previous paragraph. The `:translate-background:` line itself is copied unchanged.
+ * - Every paragraph is translated with context: a background text (default DEFAULT_BACKGROUND, can be set per file and
+ *   language with the AsciiDoc attribute `:translate-background-<code>: <text>`), the translated heading of the current
+ *   section and the translation of the previous paragraph. The `:translate-background-<code>:` line itself is copied unchanged.
+ * - The former attributes without language suffix (`:translate-glossary:`, `:translate-background:`) are not used any
+ *   more. They cause a warning.
  * - Markup that must not be touched (include:: lines inside paragraphs, xref targets, URLs, hard line breaks ` +`)
  *   is replaced by numbered markers (§1§) before translation and restored afterwards. If the model loses or
  *   duplicates a marker, the paragraph is retried and finally kept in German (with a warning).
  */
 import fs from "node:fs";
 import path from "node:path";
+import type {TranslationComponent} from "./book-layout";
 import {readTextFile, toLf} from "./text-files";
 
 const SAVE_INTERVAL_MS = 3000;
@@ -39,15 +44,20 @@ export enum TranslationModel {
 }
 
 export const DEFAULT_MODEL = TranslationModel.FAST;
-export const DEFAULT_GLOSSARY = "src/de-en.glossarry.adoc";
-const TARGET_LANGUAGE = "American English";
-/** Used when a file has no ":translate-background:" attribute. */
+/** The part of a translated component that the server needs: code, language name for the prompt and glossary file. */
+export type TranslationTarget = Pick<TranslationComponent, "code" | "languageName" | "glossary">;
+/** Used when a file has no ":translate-background-<code>:" attribute. */
 export const DEFAULT_BACKGROUND =
     "Optimistic, Athlete Centric, Coach-Sceptic, exact on science, Hands-On, General Sports terms, " +
     "Epee Fencing terms, sports training terms, Ecological Dynamics, DST, CLA, Differential Learning, RLD, Nonlinear Pedagogy, " +
     "Simplification by Constraints, Embodied Cognition, Direct Learning";
-const BACKGROUND_ATTRIBUTE = /^:translate-background:[ \t]*(.*?)[ \t]*$/m;
-const GLOSSARY_ATTRIBUTE = /^:translate-glossary:[ \t]*(.*?)[ \t]*$/gm;
+/** Attributes of the old form without language suffix, they are ignored (with a warning). */
+const LEGACY_ATTRIBUTE = /^:translate-(?:glossary|background):/m;
+
+/** Regex for the per-language attribute `:translate-<name>-<code>: value` (group 1 = value). */
+function languageAttribute(name: "glossary" | "background", code: string, flags: string): RegExp {
+    return new RegExp(`^:translate-${name}-${code}:[ \\t]*(.*?)[ \\t]*$`, flags);
+}
 const MAX_CONTEXT_CHARS = 600; // limit for the previous paragraph that is given as context
 
 interface Sampling {
@@ -126,13 +136,15 @@ interface GlossaryEntry {
 export interface TranslateServerOptions {
     /** Model to use (default FAST). */
     model?: TranslationModel;
-    /** Glossary file (`* German -> English` lines). */
-    glossary?: string;
     /** Number of attempts per paragraph. */
     retries?: number;
 }
 
 export interface TranslateFileOptions {
+    /** Target language with its glossary. */
+    target: TranslationTarget;
+    /** Overrides the glossary file of the target. */
+    glossary?: string;
     /** Translate at most this many paragraphs. */
     limit?: number;
 }
@@ -178,13 +190,13 @@ function loadGlossary(file: string): GlossaryEntry[] {
     return entries;
 }
 
-/** Glossary entries of a single file: all `:translate-glossary: German -> English` attributes. */
-function fileGlossary(text: string): GlossaryEntry[] {
+/** Glossary entries of a single file: all `:translate-glossary-<code>: German -> Target` attributes. */
+function fileGlossary(text: string, code: string): GlossaryEntry[] {
     const entries: GlossaryEntry[] = [];
-    for (const m of text.matchAll(GLOSSARY_ATTRIBUTE)) {
+    for (const m of text.matchAll(languageAttribute("glossary", code, "gm"))) {
         const entry = parseGlossaryLine(m[1]);
         if (entry) entries.push(entry);
-        else console.warn(`WARN: ignoring malformed :translate-glossary: "${m[1]}" (expected "German -> English").`);
+        else console.warn(`WARN: ignoring malformed :translate-glossary-${code}: "${m[1]}" (expected "German -> Target").`);
     }
     return entries;
 }
@@ -443,13 +455,15 @@ function renderOriginal(unit: Unit): string {
 
 /** Context that is given to the model together with a paragraph. */
 interface TranslationContext {
-    /** What the book is about; can be set per file with ":translate-background:". */
+    /** Name of the target language. */
+    languageName: string;
+    /** What the book is about; can be set per file with ":translate-background-<code>:". */
     background: string;
     /** Translated heading of the current section. */
     section?: string;
     /** Translation of the previous paragraph. */
     previous?: string;
-    /** Glossary: global entries plus the `:translate-glossary:` entries of the file. All of them are always given to the model. */
+    /** Glossary: global entries plus the `:translate-glossary-<code>:` entries of the file. All of them are always given to the model. */
     glossary: GlossaryEntry[];
 }
 
@@ -475,7 +489,7 @@ function buildPrompt(unit: Unit, context: TranslationContext): string {
     if (context.section) parts.push(`Current section: ${context.section}`);
     if (context.previous) parts.push(`The previous paragraph has already been translated as follows (context only, do not output it): ${context.previous}`);
     parts.push("");
-    let instruction = `Please translate the following text into ${TARGET_LANGUAGE}, taking the provided background information into consideration. Note that you must ONLY output the translated result of the text below without any additional explanation.`;
+    let instruction = `Please translate the following text into ${context.languageName}, taking the provided background information into consideration. Note that you must ONLY output the translated result of the text below without any additional explanation.`;
     instruction += " The text is AsciiDoc: keep the markup characters (*bold*, _italic_, `monospace`) around the same words.";
     if (unit.tokens.length > 0) {
         instruction += " Keep every marker of the form §<number>§ exactly as it is, exactly once each, at the matching place in the sentence. Do not translate, remove, merge or renumber the markers.";
@@ -580,7 +594,7 @@ export class TranslateServer {
     readonly modelName: string;
     readonly retries: number;
 
-    private readonly glossary: GlossaryEntry[];
+    private readonly glossaries = new Map<string, GlossaryEntry[]>();
     private loaded: Promise<LoadedModel> | undefined;
     private interrupted = false;
 
@@ -588,8 +602,16 @@ export class TranslateServer {
         this.modelUri = options.model ?? DEFAULT_MODEL;
         this.modelName = modelDirectoryName(this.modelUri);
         this.retries = options.retries ?? TEMPERATURES.length;
-        this.glossary = loadGlossary(options.glossary ?? DEFAULT_GLOSSARY);
-        console.log(`Glossary: ${this.glossary.length} entries`);
+    }
+
+    /** Global glossary of a file, loaded once per file. */
+    private globalGlossary(file: string): GlossaryEntry[] {
+        let entries = this.glossaries.get(file);
+        if (!entries) {
+            entries = loadGlossary(file);
+            this.glossaries.set(file, entries);
+        }
+        return entries;
     }
 
     /** Asks the running translation to stop after the current paragraph. The output is saved. */
@@ -633,22 +655,28 @@ export class TranslateServer {
     }
 
     /** Translates one AsciiDoc file. The destination is written continuously while translating. */
-    async translateFile(source: string, dest: string, options: TranslateFileOptions = {}): Promise<TranslateResult> {
+    async translateFile(source: string, dest: string, options: TranslateFileOptions): Promise<TranslateResult> {
         const limit = options.limit ?? Infinity;
+        const {target} = options;
         const text = readTextFile(source);
         const chunks = segment(text);
         const units = chunks.filter((c): c is Unit => c.type === "unit" && needsTranslation(c));
 
         console.log(`Input:    ${source}`);
-        console.log(`Output:   ${dest}`);
+        console.log(`Output:   ${dest} (${target.languageName})`);
         console.log(`Units:    ${units.length} to translate${Number.isFinite(limit) ? ` (limited to ${limit})` : ""}`);
+        if (LEGACY_ATTRIBUTE.test(text)) {
+            console.warn(`WARN: ${source} uses :translate-glossary: or :translate-background: without language. They are ignored, use :translate-glossary-${target.code}: / :translate-background-${target.code}:.`);
+        }
 
-        const fileBackground = text.match(BACKGROUND_ATTRIBUTE)?.[1];
-        const localGlossary = fileGlossary(text);
-        console.log(`Context:  ${fileBackground ? "background from :translate-background:" : "default background"}, ${this.glossary.length} global + ${localGlossary.length} file glossary entries`);
+        const fileBackground = text.match(languageAttribute("background", target.code, "m"))?.[1];
+        const localGlossary = fileGlossary(text, target.code);
+        const globalGlossary = this.globalGlossary(options.glossary ?? target.glossary);
+        console.log(`Context:  ${fileBackground ? `background from :translate-background-${target.code}:` : "default background"}, ${globalGlossary.length} global + ${localGlossary.length} file glossary entries`);
         const context: TranslationContext = {
+            languageName: target.languageName,
             background: fileBackground || DEFAULT_BACKGROUND,
-            glossary: mergeGlossary(this.glossary, localGlossary),
+            glossary: mergeGlossary(globalGlossary, localGlossary),
         };
         console.log(`Next:     load the model if needed, then translate paragraph by paragraph (output is saved every ${SAVE_INTERVAL_MS / 1000}s).`);
 

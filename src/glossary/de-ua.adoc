@@ -1,0 +1,10 @@
+// Glossary German -> Ukrainian. Only list items ("* German -> Ukrainian") are used.
+// DRAFT: please review with a native speaker, in particular the fencing terms.
+// Still missing (add when the Ukrainian term is decided): Schritt vorwärts (Advance), Jägerball (Hunter's Ball),
+// Arm vor Bein (hand before foot), Mensur-Disruption (Braking Distance).
+
+* Fintenfisch -> Парируга
+* Parade -> парирування
+* Halle -> зал
+* tief sitzen -> сидіти низько
+* Beinarbeit -> робота ніг

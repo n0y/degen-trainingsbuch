@@ -33,7 +33,7 @@
     }
   },
   "scripts": {
-    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/parrykeet-org/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen",
+    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/parrykeet-org/modules/ROOT/pages/practices repository/pariruha-ua/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen repository/pariruha-ua/modules/ROOT/partials/gen",
     "build:generate:generate-bibliography": "tsx src/convert-bibliography.ts",
     "build:generate:copyProjectFiles": "tsx src/copy-project-files.ts",
     "build:generate:practice-pages": "tsx src/create-practice-pages.ts",
@@ -43,7 +43,10 @@
     "build:site": "tsx src/copy-site.ts",
     "build": "run-s build:clean build:generate:* build:antora:* build:site",
     "lint": "oxlint src",
-    "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
+    "translate": "tsx src/translate-components.ts --model full",
+    "translate:en": "tsx src/translate-components.ts --model full --lang en",
+    "translate:ua": "tsx src/translate-components.ts --model full --lang ua",
+    "translate:file": "tsx src/translate.ts",
     "translate:prune": "tsx src/prune-translations.ts",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook-fintenfisch.yml' --exclude-path .gitignore -i -- npm run build"
   },

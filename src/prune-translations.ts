@@ -2,23 +2,24 @@
  * Finds translated files whose German source file does not exist any more (deleted or renamed) and deletes them.
  *
  * Usage:
- *   npm run translate:prune            lists the orphans only
- *   npm run translate:prune -- --delete  deletes them (and directories that become empty)
+ *   npm run translate:prune                         lists the orphans of all languages only
+ *   npm run translate:prune -- --delete             deletes them (and directories that become empty)
+ *   npm run translate:prune -- --lang ua --delete   only one language (en, ua or all, default all)
  *
- * Source: repository/fintenfisch-de/modules/ROOT, translation: repository/parrykeet-org/modules/ROOT.
+ * Source: repository/fintenfisch-de/modules/ROOT, translations: the modules ROOT of TRANSLATIONS (book-layout.ts).
  * Generated files are never touched, they have no source file: partials/gen (bibliography, licenses) and
  * pages/practices (exercise pages and index), see create-practice-pages.ts.
  */
 import fs from "node:fs";
 import path from "node:path";
-import {ENGLISH, GERMAN, rootModule} from "./book-layout";
+import {GERMAN, rootModule, selectTranslations, type TranslationComponent} from "./book-layout";
 import {listFiles} from "./text-files";
 
 const SOURCE_DIR = rootModule(GERMAN);
-const TARGET_DIR = rootModule(ENGLISH);
 const GENERATED_DIRECTORIES = ["partials/gen/", "pages/practices/"];
-/** Unfinished translations of translate-book.ts. */
+/** Unfinished translations of translate-components.ts. */
 const PART_SUFFIX = ".part";
+const USAGE = "Usage: npm run translate:prune [-- [--lang en|ua|all] [--delete]]";
 
 function isGenerated(relativeFile: string): boolean {
     const normalized = relativeFile.split(path.sep).join("/");
@@ -38,23 +39,20 @@ function removeEmptyDirectories(directory: string, root: string): number {
     return removed;
 }
 
-function main(): void {
-    // "npm run translate:prune -- --delete" may hand the separator "--" to the script, ignore it
-    const args = process.argv.slice(2).filter((arg) => arg !== "--");
-    const doDelete = args.includes("--delete");
-    const unknown = args.filter((arg) => arg !== "--delete");
-    if (unknown.length > 0) throw new Error(`Unknown argument ${unknown.join(" ")}\nUsage: npm run translate:prune [-- --delete]`);
-    if (!fs.existsSync(SOURCE_DIR)) throw new Error(`Source directory ${SOURCE_DIR} not found. Run this script from the repository root.`);
-    if (!fs.existsSync(TARGET_DIR)) {
-        console.log(`Nothing to do: ${TARGET_DIR} does not exist.`);
-        return;
+/** Prunes one language. Returns the number of orphan files and empty directories that were deleted (0 without --delete). */
+function pruneLanguage(language: TranslationComponent, doDelete: boolean): {orphans: number; deleted: number; emptyDirectories: number} {
+    const targetDir = rootModule(language);
+    console.log(`\n##### ${language.languageName} (${language.code})`);
+    if (!fs.existsSync(targetDir)) {
+        console.log(`Nothing to do: ${targetDir} does not exist.`);
+        return {orphans: 0, deleted: 0, emptyDirectories: 0};
     }
 
     console.log(`Source:      ${SOURCE_DIR}`);
-    console.log(`Translation: ${TARGET_DIR}`);
+    console.log(`Translation: ${targetDir}`);
     console.log(`Looking for translated files without a source file (generated files in ${GENERATED_DIRECTORIES.join(", ")} are ignored) ...`);
 
-    const orphans = listFiles(TARGET_DIR).filter((file) => {
+    const orphans = listFiles(targetDir).filter((file) => {
         if (isGenerated(file)) return false;
         const sourceFile = file.endsWith(PART_SUFFIX) ? file.slice(0, -PART_SUFFIX.length) : file;
         return !fs.existsSync(path.join(SOURCE_DIR, sourceFile));
@@ -62,25 +60,53 @@ function main(): void {
 
     if (orphans.length === 0) {
         console.log("No orphans, every translated file has a source file.");
-        return;
+        return {orphans: 0, deleted: 0, emptyDirectories: 0};
     }
     console.log(`${orphans.length} orphan(s):`);
-    for (const file of orphans) console.log(`  ${path.join(TARGET_DIR, file)}`);
+    for (const file of orphans) console.log(`  ${path.join(targetDir, file)}`);
+    if (!doDelete) return {orphans: orphans.length, deleted: 0, emptyDirectories: 0};
 
-    if (!doDelete) {
-        console.log("\nNothing was deleted. Run 'npm run translate:prune -- --delete' to delete these files.");
-        return;
-    }
-
-    console.log("\nDeleting ...");
+    console.log("Deleting ...");
     let emptyDirectories = 0;
     for (const file of orphans) {
-        const target = path.join(TARGET_DIR, file);
+        const target = path.join(targetDir, file);
         fs.rmSync(target);
         console.log(`  deleted ${target}`);
-        emptyDirectories += removeEmptyDirectories(path.dirname(target), TARGET_DIR);
+        emptyDirectories += removeEmptyDirectories(path.dirname(target), targetDir);
     }
-    console.log(`Done: ${orphans.length} file(s) and ${emptyDirectories} empty director${emptyDirectories === 1 ? "y" : "ies"} deleted.`);
+    return {orphans: orphans.length, deleted: orphans.length, emptyDirectories};
+}
+
+function main(): void {
+    // "npm run translate:prune -- --delete" may hand the separator "--" to the script, ignore it
+    const args = process.argv.slice(2).filter((arg) => arg !== "--");
+    let doDelete = false;
+    let lang = "all";
+    for (let i = 0; i < args.length; i++) {
+        const arg = args[i];
+        if (arg === "--delete") doDelete = true;
+        else if (arg === "--lang") {
+            const value = args[++i];
+            if (value === undefined) throw new Error(`Missing value for --lang\n${USAGE}`);
+            lang = value;
+        } else throw new Error(`Unknown argument ${arg}\n${USAGE}`);
+    }
+    if (!fs.existsSync(SOURCE_DIR)) throw new Error(`Source directory ${SOURCE_DIR} not found. Run this script from the repository root.`);
+
+    const totals = {orphans: 0, deleted: 0, emptyDirectories: 0};
+    for (const language of selectTranslations(lang)) {
+        const result = pruneLanguage(language, doDelete);
+        totals.orphans += result.orphans;
+        totals.deleted += result.deleted;
+        totals.emptyDirectories += result.emptyDirectories;
+    }
+
+    if (totals.orphans === 0) return;
+    if (!doDelete) {
+        console.log(`\nNothing was deleted. Run 'npm run translate:prune -- --delete' to delete these ${totals.orphans} file(s).`);
+        return;
+    }
+    console.log(`\nDone: ${totals.deleted} file(s) and ${totals.emptyDirectories} empty director${totals.emptyDirectories === 1 ? "y" : "ies"} deleted.`);
 }
 
 try {
