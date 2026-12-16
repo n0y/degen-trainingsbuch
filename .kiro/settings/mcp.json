@@ -1,5 +1,9 @@
 {
   "mcpServers": {
+    "openrouter": {
+      "url": "https://mcp.openrouter.ai/mcp",
+      "disabled": false
+    },
     "kirograph": {
       "command": "npx",
       "args": [

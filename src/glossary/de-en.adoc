@@ -7,3 +7,4 @@
 * tief sitzen -> stay low
 * Beinarbeit -> footwork
 * Mensur-Disruption -> Braking Distance
+* Stoß -> thrust
