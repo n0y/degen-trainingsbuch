@@ -1,0 +1,7 @@
+:translatable-image-desc: Швидкість навчання зростає: закріплення, серії вправ, теорія схем, контекстна інтерференція, диференційне навчання - потім вона знову знижується до вільного відпрацювання
+
+.Представлення інтеграції всіх теорій навчання за допомогою параметра «шум» \
+image::int-lernm.png[{translatable-image-desc}]
+
+з
+include::partial$gen/bibliography.adoc[tags=schollhorn_stochastic_2010]

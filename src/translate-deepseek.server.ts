@@ -64,7 +64,7 @@ const API_URL = "https://openrouter.ai/api/v1/chat/completions";
 /** Upper limit for prompt-independent output (answer + reasoning). Only generated tokens are billed. */
 const MAX_TOKENS = 20000;
 /** A chunk is closed as soon as its German paragraphs have at least this many characters. */
-const CHUNK_CHARS = 4000;
+export const CHUNK_CHARS = 4000;
 const REQUEST_TIMEOUT_MS = 5 * 60 * 1000;
 const HTTP_ATTEMPTS = 5;
 const MAX_PAUSE_MS = 60_000;

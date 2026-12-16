@@ -1,2 +1,5 @@
 
-image::methodik-newels-triangle.jpg["Ein klares, modernes Diagramm von "Newells Dreieck" (Constraints-Led Approach), das die Entstehung von Bewegung zeigt. Es hat drei Ecken, die mit dynamischen Pfeilen aufeinander einwirken: 1. "Organismus" (dargestellt z.B. durch eine Fechter-Silhouette oder Physis/Psyche-Symbole), 2. "Umwelt" (dargestellt durch die Fechtbahn, Gegner, Raum), 3. "Aufgabe" (dargestellt durch Zielscheibe oder Regeln). In der Mitte des Dreiecks entsteht aus diesem Zusammenspiel als leuchtender Knotenpunkt die "Emergenz / Bewegungslösung". Stil: Aufgeräumt, dynamisch, modern.", width=90%]
+:translatable-image-desc: Чітка, сучасна діаграма трикутника Ньюелла (підхід, керований обмеженнями), що показує виникнення руху. Вона має три кути, які взаємодіють один на одного за допомогою динамічних стрілок: 1. Організм (зображений, наприклад, силуетом фехтувальника або символами фізичного/психічного), 2. Середовище (зображене фехтувальною доріжкою, суперником, простором), 3. Завдання (зображене мішенню або правилами). У центрі трикутника з цієї взаємодії як світний вузол виникає емерджентність / рухове рішення. Стиль: охайний, динамічний, сучасний
+
+.Трикутник Ньюелла: взаємозв'язок обмежень під час виникнення руху
+image::methodik-newels-triangle.jpg[{translatable-image-desc}, width=90%]

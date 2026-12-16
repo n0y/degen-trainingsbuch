@@ -1,2 +1,5 @@
 
-image::methodik-classic-vs-differential.jpg["Ein wissenschaftliches Streudiagramm (Scatterplot) zur Veranschaulichung des Differenziellen Lernens und der Interpolation. Zwei Zielscheiben oder Koordinatensysteme im Vergleich. Links (Klassisch): Dicht gedrängte, aber leicht streuende Punkte in der Mitte (Drill), die bei Stress abweichen. Rechts (Differenziell): Punkte, die bewusst am äußeren Rand des Lösungsraums ("Solution Space") verteilt sind. Pfeile deuten an, wie das Gehirn aus diesen Extremwerten den perfekten Mittelwert (das Bulls-Eye) interpoliert. Sachlich, analytisch, modern.", width=90%]
+:translatable-image-desc: A scientific scatterplot to illustrate Differential Learning and interpolation. Two target boards or coordinate systems for comparison. Left (Classical): Densely packed but slightly scattered points in the center (drill), which deviate under stress. Right (Differential): Points deliberately distributed along the outer edge of the solution space. Arrows indicate how the brain interpolates the perfect mean value (the bullseye) from these extreme values. Matter-of-fact, analytical, modern
+
+.Comparison of Learning Approaches and Interpolation: Classical vs. Differential
+image::methodik-classic-vs-differential.jpg[{translatable-image-desc}, width=90%]

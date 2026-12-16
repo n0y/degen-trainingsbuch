@@ -1,3 +1,15 @@
 
-.Знайти ідеальну кількість зворотного зв’язку. Анітрохи не спрощено — ну звісно ж!
-image::coaches-corner-dopamin-ruler.jpg["Fehlender Reiz: keine Dopamin-Reaktion. Perfekter Reiz: Dopamin spornt an zum Weitermachen. Dopamin-Überdosos: Zocker-Hirn und Chaos",width=90%]
+:translatable-image-desc: Відсутній стимул: немає дофамінової реакції. Ідеальний стимул: дофамін спонукає продовжувати. Передозування дофаміну: мозок азартного гравця і хаос
+
+.Знайти ідеальну міру зворотного зв’язку. Анітрохи не спрощено — ну звісно ж!
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::coaches-corner-dopamin-ruler.de.jpg[{translatable-image-desc},width=90%,align=center]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::coaches-corner-dopamin-ruler.en.jpg[{translatable-image-desc},width=90%,align=center]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::coaches-corner-dopamin-ruler.ua.jpg[{translatable-image-desc},width=90%,align=center]
+endif::[]

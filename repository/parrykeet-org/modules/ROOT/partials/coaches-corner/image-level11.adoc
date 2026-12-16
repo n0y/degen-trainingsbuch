@@ -1,2 +1,4 @@
+:translatable-image-desc: Gumba, with an epee in hand, leaps at our poor athlete.
 
-image::coaches-corner-level11.jpg["Am Ende ist Level 1-1 doch etwas in die Jahre gekommen",width=80%]
+.In the end, Level 1-1 has kind of seen better days.
+image::coaches-corner-level11.svg[{translatable-image-desc},width=80%,align=center]

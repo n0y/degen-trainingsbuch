@@ -1,2 +1,5 @@
 
-image::methodik-poolnoodle-fencing.jpg["Eine Gegenüberstellung von klassischem Drill und Small-Sided Games (SSG). Obere Hälfte (grau-in-grau): Eine endlose, langweilige Reihe von Fechtern, die alle monoton denselben Ausfall in die leere Luft machen, einige schauen auf die Uhr. Untere Hälfte (bunt und dynamisch): Zwei Fechter spielen "Pool Noodle Fencing" (Poolnudel-Fechten). Sie haben keine Degen, sondern jagen sich lachend mit Poolnudeln. Pure Action, extremes Ausweichen, duckende und springende Bewegungen. Man sieht förmlich, wie sie implizit Distanz und Taktik lernen. Stil: Kontrastreich (langweilig vs. purer Spaß und Intensität).",width=80%]
+:translatable-image-desc: A comparison of classic drill and Small-Sided Games (SSG). Upper half (gray-on-gray): An endless, boring line of fencers, all monotonously making the same lunge into empty air; some are glancing at their watches. Lower half (colorful and dynamic): Two fencers are playing Pool Noodle Fencing. They don't have épées—instead, they chase each other around laughing with pool noodles. Pure action, extreme dodging, crouching and jumping movements. You can practically see them implicitly learning distance and tactics. Style: High-contrast (boring vs. pure fun and intensity)
+
+.Drill-Training and Small-Sided Games
+image::methodik-poolnoodle-fencing.jpg[{translatable-image-desc},width=80%]

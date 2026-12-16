@@ -1,2 +1,4 @@
-.Reaction Time as a Function of the Number of Choice Options
+:translatable-image-desc: Diagram of reaction time in choice reactions (time as a function of the number of options): For the untrained, reaction time increases from about 200 ms (2 options) to 2 s (40 options). Through training, the curve approaches a saturation point at around one second.
+
+.Reaction time as a function of the number of options
 image::diag-auswahlreaktion.svg[]

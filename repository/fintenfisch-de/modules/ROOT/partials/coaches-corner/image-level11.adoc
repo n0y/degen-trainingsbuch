@@ -1,2 +1,4 @@
+:translatable-image-desc: Gumba mit Degen in der Hand springt unsere arme Athletin an
 
-image::coaches-corner-level11.jpg["Am Ende ist Level 1-1 doch etwas in die Jahre gekommen",width=80%]
+.Am Ende ist Level 1-1 doch etwas in die Jahre gekommen
+image::coaches-corner-level11.svg[{translatable-image-desc},width=80%,align=center]

@@ -1,2 +1,5 @@
 
-image::methodik-attractor-landscape.jpg["Ein wissenschaftliches 3D-Diagramm einer Attraktor-Landschaft (Attractor Landscape) aus der Systemdynamik im xkcd-Stil. Zu sehen ist eine wellenförmige Oberfläche (Potenziallandschaft) mit Tälern (stabile Attraktoren, z.B. En-Garde-Position). Eine xkcd-Figur mit Degen in einem tiefen Tal symbolisiert einen hochstabilen, aber unflexiblen Zustand. Eine xkcd-Person mit Degen in einem flacheren Tal symbolisiert einen flexiblen Zustand mit gesundem Rauschen (Fluktuationen), aus dem heraus schnelle Phasenübergänge (Phase Transitions) in andere Täler möglich sind.", width=90%]
+:translatable-image-desc: Наукова 3D-діаграма ландшафту атракторів (Attractor Landscape) із системної динаміки у стилі xkcd. Видно хвилясту поверхню (потенціальний ландшафт) з долинами (стабільні атрактори, наприклад позиція ан-гард). Фігурка xkcd зі шпагою в глибокій долині символізує високостабільний, але негнучкий стан. Персонаж xkcd зі шпагою в мілкішій долині символізує гнучкий стан із здоровим шумом (флуктуаціями), з якого можливі швидкі фазові переходи (Phase Transitions) в інші долини
+
+.Динаміка ландшафту атракторів
+image::methodik-attractor-landscape.jpg[{translatable-image-desc}, width=90%]

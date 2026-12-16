@@ -87,10 +87,7 @@ In allen untersuchten Fällen wurde die Vorhersage größerer Effektivität des 
 
 Schon am Ende der untersuchten Interventionen wird der Vorteil gegenüber anderen Ansätzen messbar. Bei Retentionstests ist nicht nur ein geringerer Leistungsrückgang zu messen, sondern im Gegensatz dazu sogar Leistungssteigerungen nachgewiesen.
 
-.Darstellung  der  Integration  aller  Lerntheorien  mithilfe  des  Parameters  „Rauschen“
-image::int-lernm.png[]
-aus
-include::partial$gen/bibliography.adoc[tags=schollhorn_stochastic_2010]
+include::partial$grundlagen/image-lernraten.adoc[]
 
 Wichtiges Kriterium bei der Auswahl geeigneter Lernverfahren für Training im Verein ist die Anwendbarkeit in größeren Gruppen. Dabei ist davon auszugehen, dass jeder Lernende ganz eigene, unterschiedliche Voraussetzungen mitbringt, die jeweils zu unterschiedlichen Leistungsoptima führen muss.
 
