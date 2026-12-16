@@ -8,4 +8,4 @@ include::partial$techniktraining/techniktraining-treffbewegung.adoc[leveloffset=
 
 include::partial$techniktraining/lektionstraining/lektionstraining.adoc[leveloffset+=2]
 
-== Вправи з технічним партнером
+== Технічні вправи з партнером

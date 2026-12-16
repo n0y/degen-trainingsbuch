@@ -1,4 +1,4 @@
-= Робота ногами
+= Робота ніг
 
 == Основні рухи
 
@@ -8,4 +8,4 @@ include::partial$techniktraining/koerperbewegungen/beinarbeit/ausfall.adoc[level
 
 include::partial$techniktraining/koerperbewegungen/beinarbeit/fleche.adoc[leveloffset=+1]
 
-== Плаваюча флеш
+== Плавучий флеш

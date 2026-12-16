@@ -1,11 +1,11 @@
-== Тренування тактики
+== Тактичне тренування
 
-NOTE: Тут ще бракує тексту. Не забудь його написати. :-)
+NOTE: Тут ще бракує тексту. Будь ласка, напиши його. :-)
 
-=== Вправи з партнером
+=== Партнерські вправи
 
 include::partial$taktiktraining/partneruebung/taktische-preparation-1.adoc[leveloffset=+3]
 
-=== Форми змагань
+=== Змагальні форми
 
 include::partial$taktiktraining/wettkampfformen/runde-mit-aufgaben.adoc[leveloffset=+3]
