@@ -1,2 +1,16 @@
 
-image::methodik-perception-action-coupling.jpg["Ein wissenschaftlich-sachliches, aber modernes Diagramm, das zwei Modelle der Handlungssteuerung vergleicht. Links: Das klassische "Informationsverarbeitungs-Modell" (Reiz -> kognitiver Prozessor/CPU im Gehirn -> Motorisches Programm abrufen -> Muskelaktion). Rechts: Das Modell der "Ökologischen Dynamik" (Perzeptions-Aktions-Kopplung) als direkter, kontinuierlicher Kreislauf zwischen Athlet (Organismus) und Umwelt, ohne zentrale Rechnereinheit.", width=90%]
+:translatable-image-desc: Ein wissenschaftlich-sachliches, aber modernes Diagramm, das zwei Modelle der Handlungssteuerung vergleicht. Links: Das klassische Informationsverarbeitungs-Modell (Reiz -> kognitiver Prozessor/CPU im Gehirn -> Motorisches Programm abrufen -> Muskelaktion). Rechts: Das Modell der Ökologischen Dynamik (Perzeptions-Aktions-Kopplung) als direkter, kontinuierlicher Kreislauf zwischen Athlet (Organismus) und Umwelt, ohne zentrale Rechnereinheit
+
+.Modelle der Bewegungssteuerung: Informationsverarbeitungsmodell und ökologische Dynamik
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::methodik-perception-action-coupling.de.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::methodik-perception-action-coupling.en.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::methodik-perception-action-coupling.ua.jpg[{translatable-image-desc}, width=90%]
+endif::[]

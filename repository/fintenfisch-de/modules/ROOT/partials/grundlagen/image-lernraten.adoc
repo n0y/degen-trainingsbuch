@@ -1,0 +1,7 @@
+:translatable-image-desc: Lernrate steigt: Einschleifen, Übungsreihen, Schema-Theorie, Kontext-Interferenz, Differenzielles Lernen - dann sinkt sie wieder ab zu freiem Üben
+
+.Darstellung  der  Integration  aller  Lerntheorien  mithilfe  des  Parameters  „Rauschen“ \
+image::int-lernm.png[{translatable-image-desc}]
+
+aus
+include::partial$gen/bibliography.adoc[tags=schollhorn_stochastic_2010]

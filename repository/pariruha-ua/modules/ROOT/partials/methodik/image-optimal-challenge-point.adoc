@@ -1,2 +1,5 @@
 
-image::methodik-optimal-challenge-point.jpg["Ein wissenschaftliches Liniendiagramm nach dem "Challenge Point Framework" (Guadagnoli & Lee). X-Achse: "Aufgabenschwierigkeit" (Task Difficulty). Y-Achse: "Lernpotenzial / Leistung". Zwei Kurven: Die "Leistung im Training" (sinkt bei höherer Schwierigkeit) und das "Potenzial für Lernen" (steigt bis zu einem gewissen Punkt an und fällt dann bei Überforderung ab). Der Schnittpunkt oder Höhepunkt der Lernkurve ist visuell hervorgehoben als "Optimal Challenge Point" (ca. 50% Fehlerquote). Klares, modernes, wissenschaftliches Design.", width=90%]
+:translatable-image-desc: Науковий лінійний графік за Challenge Point Framework (Guadagnoli & Lee). Вісь X: складність завдання (Task Difficulty). Вісь Y: потенціал навчання / результативність. Дві криві: результативність на тренуванні (знижується зі зростанням складності) і потенціал для навчання (зростає до певної точки, а потім падає за надмірного навантаження). Точка перетину або пік кривої навчання візуально виділена як Optimal Challenge Point (приблизно 50% помилок). Чіткий, сучасний, науковий дизайн.
+
+.Складність завдання згідно з Challenge Point Framework
+image::methodik-optimal-challenge-point.jpg[{translatable-image-desc}, width=90%]

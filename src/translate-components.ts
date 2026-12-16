@@ -4,7 +4,7 @@
  *                                           repository/pariruha-ua/modules/ROOT (ua).
  *
  * Usage:
- *   npm run translate -- [--lang en|ua|all] [--force] [--model HY-MT3|HY-MT3-FAST|HY-MT3-MEDIUM|HY-MT3-LARGE|HY-MT3-FULL|DEEPSEEK] [--reasoning none|low|high|max]
+ *   npm run translate -- [--lang en|ua|all] [--force] [--dry-run] [--model HY-MT3|HY-MT3-FAST|HY-MT3-MEDIUM|HY-MT3-LARGE|HY-MT3-FULL|DEEPSEEK] [--reasoning none|low|high|max]
  *                        [--glossary <file>] [--retries <n>]
  *
  * - --lang selects the language (default all). The model is loaded once and used for all selected languages.
@@ -17,7 +17,11 @@
  * - Files that are not .adoc are copied.
  * - .adoc files containing the line ":translate-hint: never" (e.g. the bibliography) are copied.
  * - All other .adoc files are translated with the translation server of the selected model.
- * - A target file is only written if it does not exist yet or is older than its source file. --force always writes.
+ * - A target file is only written if it does not exist yet or is older than its source file (equal age: not written).
+ *   --force always writes. The age of a file is the time of its newest Git commit; files with uncommitted changes,
+ *   untracked or ignored files are as old as their modification time (git-times.ts).
+ * - --dry-run only prints what would be done (which files would be translated or copied and why, size of the
+ *   translations, about how many chunks DEEPSEEK would need). Nothing is written, no model is loaded, no API is called.
  * - Translations are written to "<target>.part" first and renamed when done. A file that is incomplete (interrupted,
  *   or paragraphs that could not be translated) is given an old timestamp, so the next run picks it up again
  *   (the whole file is translated again).
@@ -25,21 +29,23 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import {createTranslateServer, DEFAULT_MODEL_CHOICE, MODEL_OPTIONS, type ModelChoice, parseModelChoice, REASONING_OPTIONS} from "./translate-backend";
-import {TEMPERATURES, type TranslationServer} from "./translate-common";
-import {parseReasoningEffort, type ReasoningEffort} from "./translate-deepseek.server";
+import {createTranslateServer, DEFAULT_MODEL_CHOICE, describeModel, MODEL_OPTIONS, type ModelChoice, parseModelChoice, REASONING_OPTIONS} from "./translate-backend";
+import {TEMPERATURES, needsTranslation, segment, type TranslationServer, type Unit} from "./translate-common";
+import {CHUNK_CHARS, parseReasoningEffort, type ReasoningEffort} from "./translate-deepseek.server";
 import {GERMAN, rootModule, selectTranslations, type TranslationComponent} from "./book-layout";
 import {copyFileKeepingKind, listFiles, readTextFile} from "./text-files";
+import {createFileTimes, formatFileTime, type FileTimes} from "./git-times";
 
 const SOURCE_DIR = rootModule(GERMAN);
 const NEVER_TRANSLATE = /^:translate-hint:[ \t]*never[ \t]*$/m;
 const PART_SUFFIX = ".part";
 /** Directories (relative to the module ROOT) with generated files: they are neither translated nor copied. */
 const EXCLUDED_DIRECTORIES = [path.join("partials", "gen"), path.join("pages", "practices")];
-const USAGE = `Usage: npm run translate -- [--lang en|ua|all] [--force] [--model ${MODEL_OPTIONS}] [--reasoning ${REASONING_OPTIONS}] [--glossary <file>] [--retries <n>]`;
+const USAGE = `Usage: npm run translate -- [--lang en|ua|all] [--force] [--dry-run] [--model ${MODEL_OPTIONS}] [--reasoning ${REASONING_OPTIONS}] [--glossary <file>] [--retries <n>]`;
 
 interface Options {
     force: boolean;
+    dryRun: boolean;
     languages: TranslationComponent[];
     model: ModelChoice;
     reasoning: ReasoningEffort | undefined;
@@ -48,7 +54,7 @@ interface Options {
 }
 
 function parseArgs(argv: string[]): Options {
-    const opts = {force: false, model: DEFAULT_MODEL_CHOICE, reasoning: undefined as ReasoningEffort | undefined, glossary: undefined as string | undefined, retries: TEMPERATURES.length};
+    const opts = {force: false, dryRun: false, model: DEFAULT_MODEL_CHOICE, reasoning: undefined as ReasoningEffort | undefined, glossary: undefined as string | undefined, retries: TEMPERATURES.length};
     let lang = "all";
     for (let i = 0; i < argv.length; i++) {
         const arg = argv[i];
@@ -59,6 +65,7 @@ function parseArgs(argv: string[]): Options {
             return value;
         };
         if (arg === "--force") opts.force = true;
+        else if (arg === "--dry-run") opts.dryRun = true;
         else if (arg === "--lang") lang = next();
         else if (arg === "--model") opts.model = parseModelChoice(next());
         else if (arg === "--reasoning") opts.reasoning = parseReasoningEffort(next());
@@ -76,15 +83,32 @@ function isExcluded(file: string): boolean {
     return EXCLUDED_DIRECTORIES.some((directory) => file.startsWith(directory + path.sep));
 }
 
-/** True if the target has to be (re)written. */
-function isOutdated(source: string, target: string, force: boolean): boolean {
+/**
+ * True if the target has to be (re)written: it does not exist or is older than the source. Equal age: not written.
+ * The age of a file is the time of its newest commit, or the mtime if it has uncommitted changes or is not in Git
+ * (see git-times.ts).
+ */
+function isOutdated(source: string, target: string, force: boolean, times: FileTimes): boolean {
     if (force || !fs.existsSync(target)) return true;
-    return fs.statSync(target).mtimeMs < fs.statSync(source).mtimeMs;
+    return times.of(target).time < times.of(source).time;
 }
 
 /** Text files (.adoc, .bib, ...) are copied as UTF-8 with LF line endings, everything else unchanged. */
 function copyFile(source: string, target: string): void {
     copyFileKeepingKind(source, target);
+}
+
+/** Why a file has to be (re)written, for the dry run. */
+function outdatedReason(source: string, target: string, force: boolean, times: FileTimes): string {
+    if (force) return "--force";
+    if (!fs.existsSync(target)) return "target does not exist";
+    return `source is newer than target: source ${formatFileTime(times.of(source))}, target ${formatFileTime(times.of(target))}`;
+}
+
+/** Number of paragraphs and German characters that a translation of the file has to process. */
+function translationSize(source: string): {paragraphs: number; characters: number} {
+    const units = segment(readTextFile(source)).filter((c): c is Unit => c.type === "unit" && needsTranslation(c));
+    return {paragraphs: units.length, characters: units.reduce((sum, unit) => sum + unit.text.length, 0)};
 }
 
 /** Makes sure the next run treats the file as outdated. */
@@ -100,15 +124,15 @@ interface Counts {
     skipped: number;
 }
 
-/** Creates one translated component. */
-async function translateComponent(server: TranslationServer, language: TranslationComponent, options: Options, counts: Counts, isInterrupted: () => boolean): Promise<void> {
+/** Creates one translated component. Without a server (dry run) only the plan is printed, nothing is written. */
+async function translateComponent(server: TranslationServer | undefined, language: TranslationComponent, options: Options, times: FileTimes, counts: Counts, isInterrupted: () => boolean): Promise<void> {
     const targetDir = rootModule(language);
 
     // What is going to happen: decide for every file first.
     type Action = "skip" | "copy" | "translate";
     const plan = listFiles(SOURCE_DIR).filter((file) => !isExcluded(file)).map((file): {file: string; action: Action} => {
         const source = path.join(SOURCE_DIR, file);
-        if (!isOutdated(source, path.join(targetDir, file), options.force)) return {file, action: "skip"};
+        if (!isOutdated(source, path.join(targetDir, file), options.force, times)) return {file, action: "skip"};
         const isAdoc = path.extname(file).toLowerCase() === ".adoc";
         if (!isAdoc || NEVER_TRANSLATE.test(readTextFile(source))) return {file, action: "copy"};
         return {file, action: "translate"};
@@ -131,6 +155,20 @@ async function translateComponent(server: TranslationServer, language: Translati
 
         if (action === "skip") {
             counts.skipped++;
+            continue;
+        }
+        if (!server) {
+            // dry run: say what would happen
+            const reason = outdatedReason(source, target, options.force, times);
+            if (action === "copy") {
+                console.log(`Would copy:       ${file} (${reason})`);
+                counts.copied++;
+            } else {
+                const {paragraphs, characters} = translationSize(source);
+                const chunks = options.model.kind === "deepseek" ? `, about ${Math.max(1, Math.ceil(characters / CHUNK_CHARS))} chunks` : "";
+                console.log(`Would translate:  ${file} (${reason}; ${paragraphs} paragraphs, ${characters} characters${chunks})`);
+                counts.translated++;
+            }
             continue;
         }
         if (action === "copy") {
@@ -159,25 +197,33 @@ async function main() {
     const options = parseArgs(process.argv.slice(2));
     if (!fs.existsSync(SOURCE_DIR)) throw new Error(`Source directory ${SOURCE_DIR} not found. Run this script from the repository root.`);
 
-    const server = createTranslateServer({model: options.model, retries: options.retries, reasoning: options.reasoning});
+    const times = createFileTimes([SOURCE_DIR, ...options.languages.map((language) => rootModule(language))]);
+    const server = options.dryRun ? undefined : createTranslateServer({model: options.model, retries: options.retries, reasoning: options.reasoning});
     let interrupted = false;
     process.on("SIGINT", () => {
         if (interrupted) process.exit(130);
         interrupted = true;
         console.log("\nInterrupted: finishing the current paragraph, then saving. Press Ctrl+C again to quit immediately.");
-        server.interrupt();
+        server?.interrupt();
     });
 
     const counts: Counts = {copied: 0, translated: 0, incomplete: 0, skipped: 0};
     try {
         for (const language of options.languages) {
             if (interrupted) break;
-            await translateComponent(server, language, options, counts, () => interrupted);
+            await translateComponent(server, language, options, times, counts, () => interrupted);
         }
     } finally {
-        await server.dispose();
+        await server?.dispose();
     }
 
+    if (options.dryRun) {
+        console.log(
+            `\nDry run (${options.languages.map((l) => l.code).join(", ")}, model ${describeModel(options.model)}): ` +
+            `would translate ${counts.translated} files, copy ${counts.copied}, ${counts.skipped} up to date. Nothing was written, no model or API was used.`,
+        );
+        return;
+    }
     console.log(
         `\n${interrupted ? "Stopped" : "Done"} (${options.languages.map((l) => l.code).join(", ")}): ${counts.translated} translated, ${counts.copied} copied, ${counts.skipped} up to date` +
         `${counts.incomplete > 0 ? `, ${counts.incomplete} incomplete (will be retried on the next run)` : ""}.`,

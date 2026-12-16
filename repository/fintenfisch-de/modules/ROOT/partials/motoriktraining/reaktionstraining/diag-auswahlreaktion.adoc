@@ -1,2 +1,4 @@
+:translatable-image-desc: Diagram zur Reaktionszeit bei Auswahlreaktionen (Zeit in Abhängigkeit von der Zahl der Wahlmöglichkeiten): ungeübt steigt die Reaktionszeit von etwa 200ms (2 Möglichkeiten) bis zu 2s (40 Möglichkeiten). Durch Training geht die Kurve gegen eine Sättigung bei etwa einer Sekunde. 
+
 .Reaktionszeit in Abhängigkeit zur Anzahl der Wahlmöglichkeiten
 image::diag-auswahlreaktion.svg[]

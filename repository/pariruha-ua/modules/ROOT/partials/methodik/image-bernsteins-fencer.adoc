@@ -1,3 +1,16 @@
 
-.Повторення без повторення - кожен шлях завжди різний, але досягнута мета однакова.
-image::methodik-bernsteins-fencer.jpg["Eine humorvolle, leicht skizzenhafte Illustration zu Bernsteins "Wiederholung ohne Wiederholung". Sie zeigt einen Fechter (oder Schmied), der in drei überlagerten, durchscheinenden Silhouetten ("Geisterbildern") zu sehen ist. Seine Gelenke (Schulter, Ellbogen, Knie) befinden sich in völlig unterschiedlichen Winkeln. Aber alle drei Klingen (oder Hämmer) treffen am Ende exakt und stabil auf denselben präzisen Punkt im Ziel auf. Die Botschaft: Variable, unvorhersehbare Gelenkwege führen zu einem stabilen, perfekten Ergebnis. Stil: Optimistisch, Athleten-zentriert", width=90%]
+:translatable-image-desc: Гумористична, трохи ескізна ілюстрація до «Повторення без повторення» Бернштейна. На ній показано фехтувальника (або коваля), якого видно у трьох накладених, напівпрозорих силуетах («фантомних зображеннях»). Його суглоби (плече, лікоть, коліно) розташовані під цілком різними кутами. Але всі три клинки (або молоти) врешті точно й стабільно влучають у ту саму точну точку в цілі. Послання: змінні, непередбачувані траєкторії суглобів ведуть до стабільного, ідеального результату. Стиль: оптимістичний, орієнтований на спортсмена
+
+.Повторення без повторення – кожен шлях завжди різний, але досягнута мета однакова.
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::methodik-bernsteins-fencer.de.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::methodik-bernsteins-fencer.en.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::methodik-bernsteins-fencer.ua.jpg[{translatable-image-desc}, width=90%]
+endif::[]

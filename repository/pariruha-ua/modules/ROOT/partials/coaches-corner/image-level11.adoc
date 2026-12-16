@@ -1,2 +1,4 @@
+:translatable-image-desc: Гумба зі шпагою в руці стрибає на нашу бідну спортсменку
 
-image::coaches-corner-level11.jpg["Am Ende ist Level 1-1 doch etwas in die Jahre gekommen",width=80%]
+.Зрештою, Level 1-1 усе ж трохи застарів
+image::coaches-corner-level11.svg[{translatable-image-desc},width=80%,align=center]
