@@ -1,8 +1,12 @@
 = Agilitätstraining (veraltet)
 :description: Training für sportspezifische Agilität für das Fechten mit Schwerpunkt auf dem Degen-Fechten.
 :keywords: Fechten,Degen-Fechten,Training,Agilität,Kampfsport
-:translate-glossary: Rugby-Ligen -> Rugby Leagues
-:translate-glossary: Kastensprünge -> box jumps
+:translate-glossary-en: Rugby-Ligen -> Rugby Leagues
+:translate-glossary-en: Kastensprünge -> box jumps
+:translate-glossary-ua: Agilität -> спритність
+:translate-glossary-ua: Koordinationsleiter → координаційна драбина
+:translate-glossary-ua: Entscheidungsprozesse → процеси прийняття рішень
+:translate-glossary-ua: sportartspezifisch → специфічний для виду спорту
 
 **Dieser Text ist veraltet und muss überarbeitet werden. Er ist nicht falsch, aber Stand 2018.**
 

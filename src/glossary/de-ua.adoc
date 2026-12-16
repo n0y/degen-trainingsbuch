@@ -1,0 +1,17 @@
+// Glossary German -> Ukrainian. Only list items ("* German -> Ukrainian") are used.
+// DRAFT: please review with a native speaker, in particular the fencing terms.
+
+* Fintenfisch -> Парируга
+* Parade -> парирування
+* Halle -> зал
+* offensiv -> атакувальний
+* defensiv -> захисний
+* Kampfsport → бойові види спорту
+* Ausfall -> випад
+* Mensur -> дистанція
+* Degen -> шпага
+* Stoß -> укол
+* Fußtreffer -> укол у стопу
+* Beinarbeit -> робота ніг
+* Affordance -> можливості для дії
+* Gefecht -> поєдинок

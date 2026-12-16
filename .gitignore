@@ -3,6 +3,7 @@ public
 gen
 build
 node_modules
-repository/fintenfisch-de/modules/ROOT/pages/practices
+repository/*/modules/ROOT/pages/practices
 tmp
 /.kirograph/
+/.env

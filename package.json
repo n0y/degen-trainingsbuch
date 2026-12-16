@@ -33,17 +33,21 @@
     }
   },
   "scripts": {
-    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/parrykeet-org/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen",
+    "build:clean": "rimraf build repository/fintenfisch-de/modules/ROOT/pages/practices repository/parrykeet-org/modules/ROOT/pages/practices repository/pariruha-ua/modules/ROOT/pages/practices repository/fintenfisch-de/modules/ROOT/partials/gen repository/parrykeet-org/modules/ROOT/partials/gen repository/pariruha-ua/modules/ROOT/partials/gen",
     "build:generate:generate-bibliography": "tsx src/convert-bibliography.ts",
     "build:generate:copyProjectFiles": "tsx src/copy-project-files.ts",
     "build:generate:practice-pages": "tsx src/create-practice-pages.ts",
     "build:generate": "run-s build:generate:*",
     "build:antora:fintenfisch": "antora antora-playbook-fintenfisch.yml",
     "build:antora:parrykeet": "antora antora-playbook-parrykeet.yml",
+    "build:antora:pariruha": "antora antora-playbook-pariruha.yml",
     "build:site": "tsx src/copy-site.ts",
     "build": "run-s build:clean build:generate:* build:antora:* build:site",
     "lint": "oxlint src",
-    "translate:book": "tsx src/translate-book.ts --model full --glossary src/de-en.glossarry.adoc",
+    "translate": "run-s --continue-on-error translate:en translate:ua",
+    "translate:en": "tsx src/translate-components.ts --model hy-mt3-full --lang en --glossary src/glossary/de-en.adoc",
+    "translate:ua": "tsx src/translate-components.ts --model deepseek --lang ua --glossary src/glossary/de-ua.adoc --force",
+    "translate:file": "tsx src/translate.ts",
     "translate:prune": "tsx src/prune-translations.ts",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook-fintenfisch.yml' --exclude-path .gitignore -i -- npm run build"
   },

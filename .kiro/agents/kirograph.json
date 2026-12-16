@@ -13,7 +13,8 @@
   ],
   "tools": [
     "@builtin",
-    "@kirograph"
+    "@kirograph",
+    "@openrouter"
   ],
   "allowedTools": [
     "@kirograph/kirograph_search",

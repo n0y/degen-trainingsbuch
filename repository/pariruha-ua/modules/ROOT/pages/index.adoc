@@ -1,0 +1,15 @@
+= Парируга: Книга тренувань зі шпаги
+:description: Методика, передумови та зміст тренування на шпагах. Для тренерів і тренерок та зацікавлених спортсменів і спортсменок. Також цікаво для фехтування на рапірі та шаблі.
+:keywords: Фехтування,фехтування на шпагах,тренування,стратегія,тактика,техніка
+
+Останнє оновлення: {localdate}
+
+include::partial$index/logo.adoc[]
+
+include::partial$index/intro-text.adoc[]
+
+include::partial$index/how-to-use.adoc[]
+
+== Автори
+
+include::partial$gen/AUTOREN.adoc[tags=autoren]

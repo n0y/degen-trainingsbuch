@@ -1,0 +1,27 @@
+:stem:
+= Тренування витривалості
+
+Щоб ефективно розвивати витривалість, інтервальне тренування має перевагу над безперервним методом. Ті самі підвищення продуктивності досягаються за менших витрат часу (напр.
+include::partial$gen/bibliography.adoc[tags=eddy_effects_1977]
+).
+
+Це стосується не лише максимального споживання кисню (VO~2~ max), а й анаеробної ємності. Згідно з
+include::partial$gen/bibliography.adoc[tags=tabata_effects_1996]
+, за допомогою чотирьох хвилин високоінтенсивного інтервального тренування VO~2~ max можна покращити так само добре, як і за допомогою 60 хвилин безперервного тренування.
+
+Для фізичного тренування ми беремо визначення з
+include::partial$gen/bibliography.adoc[tags=ruddock_high-intensity_2021]
+, сторінка 8.
+
+* Спринт-інтервальне тренування (*SIT*): <30 сек максимального навантаження (RPE 10/10), напр. 30-секундний максимальний спринт
+* Тренування швидкісної витривалості (*SET*): 30–60 сек за https://www.crossfitwiesbaden.com/blog/rpe-training-was-bedeutet-das[RPE] 9/10, напр.: 8x 30 сек з 3 хв паузи
+* Тренування м'язового буфера (*BUF*): навантаження з результатом від 8 до 10stem:[ (mmol) / l], за RPE 8/10, напр. 6x 2 хв з 3 хв паузи
+* Високоінтенсивне інтервальне тренування (*HIIT*): інтервали від 2–20 хв за RPE 9/10, 90% максимальної частоти серцевих скорочень або 90–95% VO~2~max, напр. 4x 8 хв з 2 хв паузи
+
+Однак переходи між видами тренування при цьому є плавними.
+
+include::partial$motoriktraining/ausdauertraining/motorisch-ausdauer-hiit.adoc[leveloffset=+1]
+
+include::partial$motoriktraining/ausdauertraining/motorisch-ausdauer-hiit-sit.adoc[leveloffset=+1]
+
+include::partial$motoriktraining/ausdauertraining/motorisch-ausdauer-vo2max.adoc[leveloffset=+1]

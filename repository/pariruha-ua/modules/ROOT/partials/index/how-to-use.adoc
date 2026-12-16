@@ -1,0 +1,14 @@
+:translatable-discussion-title: розпочати обговорення
+:translatable-book-title: Тренувальна книга Парируга на Github
+:translatable-license: Ліцензія
+:translatable-authors: Автори
+:translatable-create-issue: Створити Issues
+:translate-glossary-en: Verwendung -> Usage
+:translate-glossary-ua: Verwendung -> Використання
+
+== Використання
+
+* Книгу ти можеш використовувати за нашою xref:lizenz.adoc[{translatable-license}], ліцензією Creative Commons Share-Alike.
+* Якщо ти хочеш використовувати матеріали у своєму тренуванні, то ми очікуємо, що ти посилатимешся на джерело.
+* Ми раді допомозі, внескам і співпраці. Для цього ти можеш https://github.com/n0y/degen-trainingsbuch/[{translatable-book-title}] форкнути та створити Pull Requests. https://github.com/n0y/degen-trainingsbuch/blob/main/AUTOREN.adoc[{translatable-authors}] проте залишають за собою право вирішувати про прийняття та зміну вмісту. Тому може бути доцільно https://github.com/n0y/degen-trainingsbuch/discussions[{translatable-discussion-title}], перш ніж ти візьмешся за роботу.
+* Із задоволенням ти можеш звернутися до нас щодо своїх запитів, пропозицій та зауважень щодо виправлень https://github.com/n0y/degen-trainingsbuch/issues[{translatable-create-issue}].

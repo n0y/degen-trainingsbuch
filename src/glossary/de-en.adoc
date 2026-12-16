@@ -6,4 +6,5 @@
 * Arm vor Bein -> hand before foot
 * tief sitzen -> stay low
 * Beinarbeit -> footwork
-* Mensur-Disruption -> Breaking Distance
+* Mensur-Disruption -> Braking Distance
+* Stoß -> thrust

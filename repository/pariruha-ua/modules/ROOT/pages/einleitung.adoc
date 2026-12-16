@@ -1,0 +1,9 @@
+= Вступ
+:description: Вступне слово, вступ, мотивація та побудова спільноти для нового методу тренування з фехтування на шпагах
+:keywords: Фехтування,фехтування на шпагах,тренування,основи,диференційоване тренування
+
+include::partial$einleitung/einleitung-motivation.adoc[]
+
+include::partial$einleitung/einleitung-bruecke.adoc[]
+
+include::partial$einleitung/einleitung-nutzung.adoc[]
