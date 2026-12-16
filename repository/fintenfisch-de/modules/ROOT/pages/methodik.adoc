@@ -5,6 +5,7 @@
 :translate-glossary-en: Mensurdisruption -> Braking Distance
 :translate-glossary-en: Lernens am Modell -> observational learning
 :translate-glossary-en: einschleifen -> grind in
+:translate-glossary-en: Bernstein -> Bernstein
 :translate-glossary-ua: Lernens am Modell -> навчання через спостереження
 :translate-glossary-ua: Finte -> фінт
 

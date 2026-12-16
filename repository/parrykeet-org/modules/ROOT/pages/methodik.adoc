@@ -88,7 +88,7 @@ Therefore, we must distinguish:
 
 Anyone who remains in *Linear Pedagogy* forces you (dear fencer) into solutions for a 1970s environment while you're standing on today's piste.
 
-=== 3. The Amber Problem: Why Repetition Is a Lie
+=== 3. The Bernstein Problem: Why Repetition Is a Lie
 
 include::partial$methodik/image-bernsteins-fencer.adoc[]
 
