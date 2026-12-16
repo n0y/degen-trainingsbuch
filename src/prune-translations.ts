@@ -21,7 +21,7 @@ const SOURCE_DIR = rootModule(GERMAN);
 const GENERATED_DIRECTORIES = ["partials/gen/", "pages/practices/"];
 /** Unfinished translations of translate-components.ts. */
 const PART_SUFFIX = ".part";
-const USAGE = "Usage: npm run translate:prune [-- [--lang en|ua|all] [--delete] [--dry-run]]";
+const USAGE = "Usage: npm run translate:prune [-- [--lang en|ua|all] [--dry-run]]";
 
 function isGenerated(relativeFile: string): boolean {
     const normalized = relativeFile.split(path.sep).join("/");
@@ -61,10 +61,14 @@ function directoriesEmptiedBy(targetDir: string, orphans: string[]): string[] {
 }
 
 /**
- * Prunes one language. Returns the number of orphan files and empty directories that were deleted (0 without --delete).
+ * Prunes one language. Returns the number of orphan files and empty directories that were deleted
  * With dryRun nothing is deleted; the files and directories that would be deleted are listed.
  */
-function pruneLanguage(language: TranslationComponent, doDelete: boolean, dryRun: boolean): {orphans: number; deleted: number; emptyDirectories: number} {
+function pruneLanguage(language: TranslationComponent, dryRun: boolean): {
+    orphans: number;
+    deleted: number;
+    emptyDirectories: number
+} {
     const targetDir = rootModule(language);
     console.log(`\n##### ${language.languageName} (${language.code})`);
     if (!fs.existsSync(targetDir)) {
@@ -93,7 +97,6 @@ function pruneLanguage(language: TranslationComponent, doDelete: boolean, dryRun
         for (const directory of emptied) console.log(`  would remove empty directory ${directory}`);
         return {orphans: orphans.length, deleted: 0, emptyDirectories: 0};
     }
-    if (!doDelete) return {orphans: orphans.length, deleted: 0, emptyDirectories: 0};
 
     console.log("Deleting ...");
     let emptyDirectories = 0;
@@ -109,13 +112,11 @@ function pruneLanguage(language: TranslationComponent, doDelete: boolean, dryRun
 function main(): void {
     // "npm run translate:prune -- --delete" may hand the separator "--" to the script, ignore it
     const args = process.argv.slice(2).filter((arg) => arg !== "--");
-    let doDelete = false;
     let dryRun = false;
     let lang = "all";
     for (let i = 0; i < args.length; i++) {
         const arg = args[i];
-        if (arg === "--delete") doDelete = true;
-        else if (arg === "--dry-run") dryRun = true;
+        if (arg === "--dry-run") dryRun = true;
         else if (arg === "--lang") {
             const value = args[++i];
             if (value === undefined) throw new Error(`Missing value for --lang\n${USAGE}`);
@@ -126,7 +127,7 @@ function main(): void {
 
     const totals = {orphans: 0, deleted: 0, emptyDirectories: 0};
     for (const language of selectTranslations(lang)) {
-        const result = pruneLanguage(language, doDelete, dryRun);
+        const result = pruneLanguage(language, dryRun);
         totals.orphans += result.orphans;
         totals.deleted += result.deleted;
         totals.emptyDirectories += result.emptyDirectories;
@@ -135,10 +136,6 @@ function main(): void {
     if (totals.orphans === 0) return;
     if (dryRun) {
         console.log(`\nDry run: nothing was deleted. 'npm run translate:prune -- --delete' would delete these ${totals.orphans} file(s).`);
-        return;
-    }
-    if (!doDelete) {
-        console.log(`\nNothing was deleted. Run 'npm run translate:prune -- --delete' to delete these ${totals.orphans} file(s).`);
         return;
     }
     console.log(`\nDone: ${totals.deleted} file(s) and ${totals.emptyDirectories} empty director${totals.emptyDirectories === 1 ? "y" : "ies"} deleted.`);

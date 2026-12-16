@@ -44,11 +44,13 @@
     "build:site": "tsx src/copy-site.ts",
     "build": "run-s build:clean build:generate:* build:antora:* build:site",
     "lint": "oxlint src",
-    "translate": "run-s --continue-on-error translate:en translate:ua",
     "translate:en": "tsx src/translate-components.ts --model hy-mt3-full --lang en --glossary src/glossary/de-en.adoc",
     "translate:ua": "tsx src/translate-components.ts --model deepseek --lang ua --glossary src/glossary/de-ua.adoc",
+    "translate:en:dryrun": "tsx src/translate-components.ts --model hy-mt3-full --lang en --glossary src/glossary/de-en.adoc --dry-run",
+    "translate:ua:dryrun": "tsx src/translate-components.ts --model deepseek --lang ua --glossary src/glossary/de-ua.adoc --dry-run",
     "translate:file": "tsx src/translate.ts",
-    "translate:prune": "tsx src/prune-translations.ts --dry-run",
+    "translate:prune": "tsx src/prune-translations.ts",
+    "translate:prune:dryrun": "tsx src/prune-translations.ts --dry-run",
     "watch": "onchange 'repository/**/*' 'src/**/*' 'antora-playbook-fintenfisch.yml' --exclude-path .gitignore -i -- npm run build"
   },
   "repository": {

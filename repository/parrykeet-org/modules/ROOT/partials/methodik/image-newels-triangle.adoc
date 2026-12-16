@@ -1,2 +1,5 @@
 
-image::methodik-newels-triangle.jpg["Ein klares, modernes Diagramm von "Newells Dreieck" (Constraints-Led Approach), das die Entstehung von Bewegung zeigt. Es hat drei Ecken, die mit dynamischen Pfeilen aufeinander einwirken: 1. "Organismus" (dargestellt z.B. durch eine Fechter-Silhouette oder Physis/Psyche-Symbole), 2. "Umwelt" (dargestellt durch die Fechtbahn, Gegner, Raum), 3. "Aufgabe" (dargestellt durch Zielscheibe oder Regeln). In der Mitte des Dreiecks entsteht aus diesem Zusammenspiel als leuchtender Knotenpunkt die "Emergenz / Bewegungslösung". Stil: Aufgeräumt, dynamisch, modern.", width=90%]
+:translatable-image-desc: A clear, modern diagram of Newell's Triangle (Constraints-Led Approach) showing the emergence of movement. It has three corners that interact with one another via dynamic arrows: 1. Organism (represented, for example, by a fencer silhouette or mind/body symbols), 2. Environment (represented by the piste, opponent, and space), 3. Task (represented by a target or rules). In the center of the triangle, from this interaction, emergence / movement solution emerges as a glowing node. Style: Neat, dynamic, modern
+
+.Newell's Triangle: The Relationship of Constraints in the Emergence of Movement
+image::methodik-newels-triangle.jpg[{translatable-image-desc}, width=90%]

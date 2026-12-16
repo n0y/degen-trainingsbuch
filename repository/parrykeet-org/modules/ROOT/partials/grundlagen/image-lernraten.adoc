@@ -1,0 +1,7 @@
+:translatable-image-desc: Learning rate increases: Drilling, exercise sequences, Schema Theory, context interference, Differential Learning—then it decreases again toward free practice.
+
+.Representation of the integration of all learning theories using the "Noise" parameter \
+image::int-lernm.png[{translatable-image-desc}]
+
+from
+include::partial$gen/bibliography.adoc[tags=schollhorn_stochastic_2010]
