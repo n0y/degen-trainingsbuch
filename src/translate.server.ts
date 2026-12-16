@@ -50,7 +50,7 @@ export type TranslationTarget = Pick<TranslationComponent, "code" | "languageNam
 export const DEFAULT_BACKGROUND =
     "Optimistic, Athlete Centric, Coach-Sceptic, exact on science, Hands-On, General Sports terms, " +
     "Epee Fencing terms, sports training terms, Ecological Dynamics, DST, CLA, Differential Learning, RLD, Nonlinear Pedagogy, " +
-    "Simplification by Constraints, Embodied Cognition, Direct Learning";
+    "Embodied Cognition, Direct Learning";
 /** Attributes of the old form without language suffix, they are ignored (with a warning). */
 const LEGACY_ATTRIBUTE = /^:translate-(?:glossary|background):/m;
 

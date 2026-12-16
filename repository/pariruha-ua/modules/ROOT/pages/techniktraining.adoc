@@ -1,0 +1,11 @@
+= Технічна довідка
+:description: Ефективне тренування технічних навичок у фехтуванні на рапірах. Основи, уроки, вправи з партнером.
+:keywords: Фехтування, фехтування на рапірах, тренування, бойові види спорту, техніка, уроки, вправи з партнером
+
+include::partial$techniktraining/techniktraining-grundlagen.adoc[leveloffset=+1]
+
+include::partial$techniktraining/techniktraining-koerperbewegungen.adoc[leveloffset=+1]
+
+include::partial$techniktraining/techniktraining-treffbewegung.adoc[leveloffset=+1]
+
+include::partial$techniktraining/lektionstraining/lektionstraining.adoc[leveloffset=+1]

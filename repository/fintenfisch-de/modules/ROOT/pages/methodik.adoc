@@ -6,6 +6,7 @@
 :translate-glossary-en: Lernens am Modell -> observational learning
 :translate-glossary-en: einschleifen -> grind in
 :translate-glossary-ua: Lernens am Modell -> навчання через спостереження
+:translate-glossary-ua: Finte -> фінт
 
 Seit Camillo Agrippa im Jahr 1553 versuchte, das Fechten mit Zirkel und Lineal zu erklären, träumen wir den Traum der perfekten, berechenbaren Technik. Doch erst mit der Industriellen Revolution vor gut 100 Jahren wurde aus diesem Traum ein Korsett:
 

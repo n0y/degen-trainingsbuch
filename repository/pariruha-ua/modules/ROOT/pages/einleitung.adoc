@@ -1,0 +1,9 @@
+= Вступ
+:description: Вступник, вступ, мотивація та побудова спільноти для нового методу тренування фехтування на рапірах
+:keywords: Фехтування, фехтування на рапірах, тренування, основи, диференціальне тренування
+
+include::partial$einleitung/einleitung-motivation.adoc[]
+
+include::partial$einleitung/einleitung-bruecke.adoc[]
+
+include::partial$einleitung/einleitung-nutzung.adoc[]
