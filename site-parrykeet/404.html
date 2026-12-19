@@ -7,6 +7,19 @@
     <meta name="generator" content="Antora 3.2.3">
     <link rel="stylesheet" href="/_/css/site.css">
     <script>var uiRootPath = '/_'</script>
+    <script>
+      var oldPrefix = '/degen-trainingsbuch-main/'
+      if (location.pathname.indexOf(oldPrefix) === 0) {
+        var rest = location.pathname.substring(oldPrefix.length)
+        if (rest === '' || rest.slice(-1) === '/') rest += 'index.html'
+        var target = '/fintenfisch-de/HEAD/' + rest + location.search + location.hash
+        var meta = document.createElement('meta')
+        meta.httpEquiv = 'refresh'
+        meta.content = '0; url=' + target
+        document.head.appendChild(meta)
+        location.replace(target)
+      }
+    </script>
   </head>
   <body class="status-404">
 <header class="header">
@@ -51,6 +64,53 @@
 <div class="nav-container">
   <aside class="nav">
     <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <h3 class="title"><a href="/parrykeet-org/HEAD/index.html">Epee Training Book</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/einleitung.html">Introduction</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/methodik.html">Behind the scenes of the Parrykeet</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/coaches-corner.html">For Coaches: From Drill Sergeant to World Builder [alpha]</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/athletes-corner.html">For Athletes: Level Up for the Plance [pre-alpha]</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/techniktraining.html">Technical Reference</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/mentale-aspekte.html">Mental Aspects</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/agilitaetstraining.html">Agility training (obsolete)</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/motoriktraining.html">Training Motor Skills (Obsolete)</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/trainingsplanung.html">Training Planning</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/uebungen.html">Lessons, Exercises, Training Plans</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/bibliography.html">Bibliography</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/parrykeet-org/HEAD/lizenz.html">License</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
 <!--<div class="nav-panel-explore is-active" data-panel="explore">-->
 <!--  -->
 <!--  <ul class="components">-->

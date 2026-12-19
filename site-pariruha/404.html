@@ -7,6 +7,19 @@
     <meta name="generator" content="Antora 3.2.3">
     <link rel="stylesheet" href="/_/css/site.css">
     <script>var uiRootPath = '/_'</script>
+    <script>
+      var oldPrefix = '/degen-trainingsbuch-main/'
+      if (location.pathname.indexOf(oldPrefix) === 0) {
+        var rest = location.pathname.substring(oldPrefix.length)
+        if (rest === '' || rest.slice(-1) === '/') rest += 'index.html'
+        var target = '/fintenfisch-de/HEAD/' + rest + location.search + location.hash
+        var meta = document.createElement('meta')
+        meta.httpEquiv = 'refresh'
+        meta.content = '0; url=' + target
+        document.head.appendChild(meta)
+        location.replace(target)
+      }
+    </script>
   </head>
   <body class="status-404">
 <header class="header">
@@ -51,6 +64,53 @@
 <div class="nav-container">
   <aside class="nav">
     <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <h3 class="title"><a href="/pariruha-ua/HEAD/index.html">Тренувальна книга з шпаги</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/einleitung.html">Вступ</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/methodik.html">За лаштунками Парируга</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/coaches-corner.html">Для тренерів: Від сержанта-муштрувальника до творця світів [alpha]</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/athletes-corner.html">Для спортсменів: Level Up для Планс [pre-alpha]</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/techniktraining.html">Довідник з техніки</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/mentale-aspekte.html">Ментальні аспекти</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/agilitaetstraining.html">Тренування спритності (застаріле)</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/motoriktraining.html">Тренування рухових здібностей (застаріло)</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/trainingsplanung.html">Планування тренувань</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/uebungen.html">Уроки, вправи, плани тренувань</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/bibliography.html">Бібліографія</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/pariruha-ua/HEAD/lizenz.html">License</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
 <!--<div class="nav-panel-explore is-active" data-panel="explore">-->
 <!--  -->
 <!--  <ul class="components">-->

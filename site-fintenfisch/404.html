@@ -7,6 +7,19 @@
     <meta name="generator" content="Antora 3.2.3">
     <link rel="stylesheet" href="/_/css/site.css">
     <script>var uiRootPath = '/_'</script>
+    <script>
+      var oldPrefix = '/degen-trainingsbuch-main/'
+      if (location.pathname.indexOf(oldPrefix) === 0) {
+        var rest = location.pathname.substring(oldPrefix.length)
+        if (rest === '' || rest.slice(-1) === '/') rest += 'index.html'
+        var target = '/fintenfisch-de/HEAD/' + rest + location.search + location.hash
+        var meta = document.createElement('meta')
+        meta.httpEquiv = 'refresh'
+        meta.content = '0; url=' + target
+        document.head.appendChild(meta)
+        location.replace(target)
+      }
+    </script>
   </head>
   <body class="status-404">
 <header class="header">
@@ -51,6 +64,53 @@
 <div class="nav-container">
   <aside class="nav">
     <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <h3 class="title"><a href="/fintenfisch-de/HEAD/index.html">Degen Trainingsbuch</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/einleitung.html">Einleitung</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/methodik.html">Hinter der Kulisse des Fintenfischs</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/coaches-corner.html">Für Coaches: Vom Drill-Sergeant zum Weltenbauer [alpha]</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/athletes-corner.html">Für AthletInnen: Level Up für die Plance [pre-alpha]</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/techniktraining.html">Technik-Referenz</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/mentale-aspekte.html">Mentale Aspekte</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/agilitaetstraining.html">Agilitätstraining (veraltet)</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/motoriktraining.html">Training motorischer Fähigkeiten (Veraltet)</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/trainingsplanung.html">Trainingsplanung</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/uebungen.html">Lektionen, Übungen, Trainingspläne</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/bibliography.html">Bibliographie</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="/fintenfisch-de/HEAD/lizenz.html">Lizenz</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
 <!--<div class="nav-panel-explore is-active" data-panel="explore">-->
 <!--  -->
 <!--  <ul class="components">-->
