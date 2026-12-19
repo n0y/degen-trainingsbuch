@@ -1,5 +1,16 @@
 
-:translatable-image-desc: A clear, modern diagram of Newell's Triangle (Constraints-Led Approach) showing the emergence of movement. It has three corners that interact with one another via dynamic arrows: 1. Organism (represented, for example, by a fencer silhouette or mind/body symbols), 2. Environment (represented by the piste, opponent, and space), 3. Task (represented by a target or rules). In the center of the triangle, from this interaction, emergence / movement solution emerges as a glowing node. Style: Neat, dynamic, modern
+:translatable-image-desc: A clear, modern diagram of Newell's Triangle (Constraints-Led Approach) that illustrates the emergence of movement. It has three corners that interact with one another via dynamic arrows: 1. Organism (depicted, for example, by a fencer silhouette or bio-psyche symbols), 2. Environment (depicted by the piste, the opponent, and space), 3. Task (depicted by a target or rules). In the center of the triangle, from this interplay, emergence / the movement solution emerges as a glowing nexus point. Style: Neat, dynamic, modern
 
-.Newell's Triangle: The Relationship of Constraints in the Emergence of Movement
-image::methodik-newels-triangle.jpg[{translatable-image-desc}, width=90%]
+.Newell's Triangle: The Relationship Among Constraints in the Emergence of Movement
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::methodik-newels-triangle.de.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::methodik-newels-triangle.en.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::methodik-newels-triangle.ua.jpg[{translatable-image-desc}, width=90%]
+endif::[]

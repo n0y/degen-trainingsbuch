@@ -2,6 +2,7 @@
 // DRAFT: please review with a native speaker, in particular the fencing terms.
 
 * Fintenfisch -> Парируга
+* Finte -> фінт
 * Parade -> парирування
 * Halle -> зал
 * offensiv -> атакувальний

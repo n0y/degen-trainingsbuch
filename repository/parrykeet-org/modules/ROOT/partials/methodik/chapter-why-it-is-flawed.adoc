@@ -1,0 +1,130 @@
+:translate-glossary-ua: Lernens am Modell -> навчання через спостереження
+
+== The Legacy of Industrial Culture: Why 100 Years of Drill Training Leads to a Dead End Today
+
+If you, dear colleagues of the "old school," are standing in the gym today and, following the principle of *learning by model*
+include::partial$gen/bibliography.adoc[tags=bandura_social_1986]
+, are prescribing target techniques, then you are doing so out of an honorable tradition. It was the best idea of its time: the notion that one could "drill in" a movement through iterative approximation
+include::partial$gen/bibliography.adoc[tags=djackov_steuerung_1977]
+and high repetition counts
+include::partial$gen/bibliography.adoc[tags=martin_handbuch_2001]
+.
+
+But today we must ask ourselves: Are our athletes really machines that we can program?
+
+=== 1. The brain is not a computer
+
+Classical fencing theory often rests, unconsciously, on information processing theory. The idea: the coach inputs information, the brain stores a "motor program"
+include::partial$gen/bibliography.adoc[tags=schmidt_schema_1975]
+, and retrieves it as needed like a file
+include::partial$gen/bibliography.adoc[tags=adams_closed-loop_1971]
+.
+. In this world, the brain is understood as a central processing unit (CPU) that sends commands to the muscles.
+
+_Imagine this: A student learns the perfect parry-riposte thrust in the lesson. On the piste, though, the opponent varies the resistance and the blade position by a few centimeters. The "programmed" fencer fails because their "file" doesn't match reality. They have to consciously readjust—and already, they're running out of time._
+
+Modern approaches show that perception and action are directly coupled
+include::partial$gen/bibliography.adoc[tags=davids_dynamics_2007]
+. There's no "detour" through a central computing instance. Those who train movements like computer commands produce athletes who "freeze"
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+under stress, because their cognitive processor is overloaded.
+
+include::partial$methodik/image-perception-action-coupling.adoc[]
+
+The fuel for neuroplastic learning is precisely the *error*: A learning process presupposes that the system fails and is readjusted via feedback
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+. If the student's thrust misses the shoulder by a hair, the brain itself calibrates the muscle tension for the next attempt. If you now shout, "Extend the arm!", you interrupt this biological self-correction.
+
+=== 2. The Dead End of the Technical Model
+
+In many overarching training frameworks, e.g.,
+include::partial$gen/bibliography.adoc[tags=koch_rahmentrainingskonzeption_2017]
+, or in classic textbooks, e.g.,
+include::partial$gen/bibliography.adoc[tags=barth_fechttraining_2005]
+, it is suggested that there is an ideal form of technique. Deviations are labeled as "errors" and corrected.
+
+But this viewpoint ignores human individuality: body and mind are subject to constant change, and each individual brings their own preconditions
+include::partial$gen/bibliography.adoc[tags=kimmerle_jacques_2000]
+. In classical methodology, each individual's uniqueness slips through the sieve
+include::partial$gen/bibliography.adoc[tags=schollhorn_individualitat_1999]
+.
+. A "perfect" technical ideal is a statistical average. It doesn't take into account whether you're 1.60 m or 1.95 m tall.
+
+_A small fencer must choose a different lunge angle than a tall fencer in order to achieve the same touch effect. Anyone who forces both into the same template robs them of their effectiveness._
+
+*Technique* is not a static goal but a dynamic solution arising from the interaction of the athlete, the environment, and the task
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+.
+
+We often hear: "Fencing is a centuries-old tradition; the technique has been exhausted." That's a misconception. Innovative *movement solutions* arise whenever these framing conditions change:
+
+_The "Fosbury Flop" in the high jump wasn't invented because Dick Fosbury decided one morning to be a rebel; it came about because soft foam mats replaced the hard sand pits. Suddenly, landing on one's back was the most efficient solution to a physical problem._
+
+*The Problem: While the environment is changing, instructional methodology clings to outdated dogmas.* In fencing, this is illustrated by a painfully concrete example: *the foot touch*.
+
+Old textbooks demand a highly complex choreography for this: bind or eliminate the opponent's tip, prepare with surgical precision, and secure immediately. Why? Because an unprotected foot touch used to be *life-threatening* with poor protective gear—the "classical" technique was a survival strategy.
+
+*And today?* We fence in 800-newton suits and with maraging blades. The "environment" has changed radically.
+
+Today we can land the foot touch directly. We can set it as a disruption action; we can immediately continue toward the body. What's the risk? In the worst case, a bruise and a double touch. Today's physical and rule-based environment allows solutions that would have been madness back then.
+
+Therefore, we must distinguish:
+
+* Instruction/learning methods are the framework we, as coaches, set.
+* Movement solutions are the athlete's responses to the reality of today's piste (equipment, scoring system, modern blades).
+
+Whoever remains stuck in *Linear Pedagogy* forces you (dear fencer) into solutions for a 1970 environment while you're standing on today's piste.
+
+=== 3. The Amber Problem: Why Repetition Is a Lie
+
+include::partial$methodik/image-bernsteins-fencer.adoc[]
+
+Perhaps the greatest misconception of classical methodology is the belief in exact repeatability. People think, "If I execute the thrust exactly the same 10,000 times, I can master it perfectly."
+
+As early as the 1920s, the Russian physiologist *Nikolai Bernstein* studied blacksmiths at work. He wanted to find out how they managed to strike the same point on the anvil hundreds of times with absolute precision. His discovery was a scientific sensation: the blacksmiths never used exactly the same movement pathway twice. The curves of their joints varied constantly, yet the outcome remained stable.
+
+Bernstein called the principle *"Repetition without Repetition"*, published posthumously in his standard work
+include::partial$gen/bibliography.adoc[tags=bernstein_coordination_1967]
+. The nervous system uses its degrees of freedom to produce a stable outcome despite fluctuating internal conditions (fatigue, concentration, muscle tension).
+
+If you try to "drill in" a movement, you're fighting your own nervous system. Your body uses *variability* to stay stable
+include::partial$gen/bibliography.adoc[tags=hatze_motion_1986]
+.
+
+Training that suppresses *variability* doesn't make you more precise—it makes you fragile. Only by allowing *fluctuations* and apparent "errors" does your system truly learn to adapt to the chaotic reality of a bout
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+.
+
+_Example: When taking an Advance, we don't prescribe whether the heel or the toes leave the ground first. Instead, we vary the surface, the body lean, or we introduce disturbances with ropes and balls. The athlete will adapt depending on the situation._
+
+=== 4. Talent as a Process, Not as Fate
+
+In the traditional fencing world, "talent" is often treated like a mystical gift—something you either have in your genes or don't. The classic path to talent development follows an almost ritualistic pyramid model: thousands of children start in grassroots sports. There, you (dear coaches) select the "gifted" ones. Anyone who fits this mold moves up into the ranks of the "talented," who then receive exclusive squad support, while the rest are left behind as "material for the masses."
+
+But if we're honest: this model isn't a development system. It's a *cleansing process based on prejudice*
+include::partial$gen/bibliography.adoc[tags=baker_talent_2021]
+.
+
+The first problem with this system is its terrifying short-sightedness. Most of the time, during scouting, we look for kids who simply have a *biological head start*
+include::partial$gen/bibliography.adoc[tags=cobley_annual_2009]
+.
+
+Whoever is a head taller than their peers at age ten makes longer lunges and physically dominates the piste. "A colossal talent!" shout the national coaches.
+
+Often, though, this isn't talent—it's just a temporary maturational edge. Once the other kids catch up during puberty, this "lead" often vanishes without a trace. The former champion falters at the senior level because they never had to learn to solve complex tactical problems through self-organization—for years, they could rely on their sheer size.
+
+At the same time, we've already weeded out the potential future world champions at age twelve—solely because they were "late developers." The fact that hardly any junior world champions ever become senior world champions isn't a coincidence—it's the result of this flawed selection model
+include::partial$gen/bibliography.adoc[tags=seifert_talentforderung_2014]
+.
+
+Even more insidious than physical size is *aesthetic censorship*: Those who glide fluidly like an illustration from a 1950s textbook are deemed "talented." By contrast, anyone who fences in angular movements or uses unconventional rhythms gets branded as "messy."
+
+But *why should a movement be "beautiful" when an "ugly" one scores the point?* Those who select based on aesthetics breed clones that shatter in the unpredictability of a real bout.
+
+Behind "talent" often lies merely the nervous system's ability to form stable patterns from chaotic stimuli
+include::partial$gen/bibliography.adoc[tags=haken_theoretical_1985]
+—and this ability can be developed in every person. In the Constraints-Led Approach (CLA), we don't look for "ready-made" talents; instead, we create environments in which every athlete can find their individual, highly functional solution
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+.
+
+include::partial$methodik/chapter-insert-system-busters.adoc[]

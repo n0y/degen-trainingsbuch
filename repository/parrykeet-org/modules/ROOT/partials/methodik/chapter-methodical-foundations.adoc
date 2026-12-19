@@ -1,0 +1,78 @@
+== Methodological Foundations of the Parrykeet System
+
+Here is an overview of the map of our modular system (the details will follow in the next chapter):
+
+*Here's our YES-PLEASE list:*
+
+* *Ecological Dynamics & DST (Dynamic Systems Theory)*: Fencing as self-organization in the interplay of athlete, opponent, and environment
+include::partial$gen/bibliography.adoc[tags=kelso_dynamic_1995]
+—none of that "boss" in the head at all.
+
+* *Constraints-Led Approach (CLA)*: Instead of dictating movements, we set guardrails (track, equipment, rules) that force your nervous system to find an efficient solution on its own
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+.
+
+* *Differential Learning (DL)*: We celebrate the noise—constant variations instead of monotonous repetition stabilize the system faster than any drill
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+.
+
+* *Embodied Cognition*: Your entire body thinks along; the epee is a sense organ, and the movement itself is the tactical decision.
+
+* *Representative Learning Design (RLD)*: Training preserves the connection between perception and action—without an active opponent, you're doing gymnastics, not fencing.
+
+* *Direct Learning*: You can't just pick up perception by watching from the sidelines. Your system learns reliable triggers through its own exploration under real resistance—instead of through watching or rigid if-then recipes.
+
+* *Small-Sided Games (SSG) & Game-Based Approach*: Tactical problems wrapped in intense games in a tight space.
+
+* *Interpersonal Synergies*: Tactics emerge in the dynamic interaction *between* two fencers, not in isolation in Your head.
+
+*The NO-THANKS list we're leaving behind:*
+
+* *Linear Pedagogy & Cognitivism*: No rote memorization of "if-then rules"—anyone who hesitates and thinks first in a bout loses
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+.
+
+* *Breakdown of Movements*: No isolated individual parts without thrust intent and opponent reaction—we always train the whole
+include::partial$gen/bibliography.adoc[tags=pinder_representative_2011]
+.
+
+* *Drilling and Blocked Drills*: Monotonous repetitions on the target pad or with a cooperative partner create learning plateaus instead of competitive strength
+include::partial$gen/bibliography.adoc[tags=simon_metacognition_2001]
+.
+
+* *Exercises Without Context*: Wall drills or dry footwork without an opponent are like swimming on dry land on the gym floor.
+
+* *Learning by Listening*: Action instead of lectures—long explanations slow down implicit learning
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+.
+
+=== Aside: Why We Don't Do Half-Baked Stuff – The End of "A Little Drill Can't Hurt"
+
+In many federations today, you'll hear the conciliatory compromise: _"First we drill the clean fundamentals, and afterward we do CLA for application."_ In sports science, this is jokingly called *"Ecological Lite"*—neuroscientifically, it's a fundamental fallacy.
+
+As Rob Gray
+include::partial$gen/bibliography.adoc[tags=gray_how_2021]
+emphasizes: *You can't "do a little" ecological training and at the same time cling to an ideal technique.* The two learning models are mutually exclusive—and every bit of drill causes concrete harm:
+
+1. *Decoupling (Decoupled Practice)*: Perception and movement interlock like two gears. In drills (thrusts at the pad or in the air), the action gear turns while the perception gear stands still. The athlete trains themselves into "functional blindness" toward a problem that doesn't exist on the piste.
+2. *Reinvestment (Self-Destruction Under Pressure)*: Explicit drill instructions ("Hips forward!", "Stretch the arm!") tempt the brain into consciously monitoring the movement under stress
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+. The athlete "chokes" on their rule-based knowledge—a trap that a fencer trained in a purely ecological way never even falls into.
+
+==== The Dirty Secret of the Old Masters
+
+The classic maître objects: _"But my drill sessions have produced world champions!"_ True—yet the reason is *Biological Noise*: the coach isn't a machine. His hand trembles, his distance fluctuates by centimeters, and his timing varies. So the athlete learns *despite* the drill because they have to adjust to their coach's unintended "mistakes." If a signal were 100% predictable, it would contain zero information from an information-theoretic standpoint—the nervous system would go into standby mode.
+
+==== The Expert-Teacher Paradox (David vs. Goliath)
+
+*An engaged 20-year-old assistant coach with a deep understanding of the CLA develops more stable fencers over the long term than a former Olympic champion who lectures in a classical manner.*
+
+The former champion often suffers from the "curse of knowledge": they dictate the outcome of their career ("Do it like I did") instead of facilitating the search process. The assistant coach, by contrast, designs constraints and allows athletes' own, if necessary "ugly," solutions. A solution found by the athlete themselves belongs to the athlete and holds up under pressure; a copied technique is only on loan.
+
+==== Insert: The "Vaccination Strategy" — How Athletes Hack Drill Training
+
+So can your athletes never go back to traditional team training? Oh, but they can—just for the sake of having good sparring partners. From the perspective of Differential Learning, a rigid prescription is simply *another, very extreme constraint*. The prerequisite is a *"mental shield"* with which your fencers can hack the classic lesson for themselves:
+
+* *1. Subversive Variability*: During the drill, secretly vary the touch point, the grip pressure, or the timing by millimeters. Outwardly, docile obedience; inwardly, an active neuroplastic search mode.
+* *2. The Focus Translator (Winkelman Hack)*: Translate internal coach commands (_"Extend the elbow earlier!"_) into external images in real time (_"Throw the point like a dart, right at the seam intersection on his shoulder!"_). The visual expectation is met, and the brain stays free.
+* *3. The Emotional Filter*: Harsh criticism of the ideal image (see the chapter "Mental Aspects / Dealing with Destructive Criticism") bounces off when the athlete knows that only the deviation from a paper template is being evaluated—not their actual combat strength.

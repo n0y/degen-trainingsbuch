@@ -2,4 +2,15 @@
 :translatable-image-desc: Ein wissenschaftliches Streudiagramm (Scatterplot) zur Veranschaulichung des Differenziellen Lernens und der Interpolation. Zwei Zielscheiben oder Koordinatensysteme im Vergleich. Links (Klassisch): Dicht gedrängte, aber leicht streuende Punkte in der Mitte (Drill), die bei Stress abweichen. Rechts (Differenziell): Punkte, die bewusst am äußeren Rand des Lösungsraums ("Solution Space") verteilt sind. Pfeile deuten an, wie das Gehirn aus diesen Extremwerten den perfekten Mittelwert (das Bulls-Eye) interpoliert. Sachlich, analytisch, modern
 
 .Vergleich von Lernansätzen und Interpolation: Klassisch gegenüber Differenziell
-image::methodik-classic-vs-differential.jpg[{translatable-image-desc}, width=90%]
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::methodik-classic-vs-differential.de.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::methodik-classic-vs-differential.en.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::methodik-classic-vs-differential.ua.jpg[{translatable-image-desc}, width=90%]
+endif::[]

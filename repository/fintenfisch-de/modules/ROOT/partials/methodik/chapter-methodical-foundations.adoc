@@ -1,0 +1,78 @@
+== Methodische Grundlagen des Fintenfisch-Systems
+
+Hier ist die Landkarte unseres Baukastens im Überblick (die Details folgen im nächsten Kapitel):
+
+*Hier unsere JA-BITTE-Liste:*
+
+* *Ecological Dynamics & DST (Dynamic Systems Theory)*: Fechten als Selbstorganisation im Zusammenspiel von Athlet, Gegner und Umgebung
+include::partial$gen/bibliography.adoc[tags=kelso_dynamic_1995]
+– ganz ohne „Chef“ im Kopf.
+
+* *Constraints-Led Approach (CLA)*: Statt Bewegungen zu diktieren, setzen wir Leitplanken (Bahn, Material, Regeln), die dein Nervensystem zwingen, selbst eine effiziente Lösung zu finden
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+.
+
+* *Differential Learning (DL)*: Wir feiern das Rauschen – ständige Variationen statt monotoner Wiederholung stabilisieren das System schneller als jeder Drill
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+.
+
+* *Embodied Cognition*: Dein ganzer Körper denkt mit; der Degen ist ein Sinnesorgan, die Bewegung selbst die taktische Entscheidung.
+
+* *Representative Learning Design (RLD)*: Training erhält die Verbindung von Wahrnehmung und Handlung – ohne aktiven Gegner lernst Du Gymnastik, nicht Fechten.
+
+* *Direct Learning*: Wahrnehmung lässt sich nicht vom Rand abgucken. Dein System lernt verlässliche Auslöser durch eigene Exploration unter realem Widerstand – statt durch Zuschauen oder starre Wenn-Dann-Rezepte.
+
+* *Small-Sided Games (SSG) & Game-Based Approach*: Taktische Probleme verpackt in intensive Spiele auf engem Raum.
+
+* *Interpersonal Synergies*: Taktik entsteht in der dynamischen Wechselwirkung *zwischen* zwei Fechtern, nicht isoliert in Deinem Kopf.
+
+*Die NEIN-DANKE-Liste, die wir hinter uns lassen:*
+
+* *Lineare Pädagogik & Kognitivismus*: Kein Auswendiglernen von „Wenn-Dann-Regeln“ – wer im Gefecht erst grübelt, verliert
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+.
+
+* *Zerlegung der Bewegungen*: Keine isolierten Einzelteile ohne Stoßabsicht und gegnerische Reaktion – wir trainieren immer das Ganze
+include::partial$gen/bibliography.adoc[tags=pinder_representative_2011]
+.
+
+* *Einschleifen und geblockte Übungen*: Monotone Wiederholungen am Kissen oder kooperativen Partner erzeugen Lern-Plateaus statt Wettkampfstärke
+include::partial$gen/bibliography.adoc[tags=simon_metacognition_2001]
+.
+
+* *Übungen ohne Kontext*: Wand-Drills oder Trocken-Beinarbeit ohne Gegner sind wie Trockenschwimmen auf dem Hallenboden.
+
+* *Lernen durch Zuhören*: Action statt Vorlesungen – lange Erklärungen bremsen das implizite Lernen
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+.
+
+=== Einschub: Warum wir keine halben Sachen machen – Das Ende des „Ein bisschen Drill schadet doch nicht“
+
+In vielen Verbänden hört man heute den versöhnlichen Kompromiss: _„Wir drillen erst die sauberen Grundlagen, und danach spielen wir CLA zur Anwendung.“_ In der Sportwissenschaft nennt man das scherzhaft *„Ecological Lite“* – neurowissenschaftlich ist es ein fundamentaler Irrtum.
+
+Wie Rob Gray
+include::partial$gen/bibliography.adoc[tags=gray_how_2021]
+betont: *Sie können nicht „ein bisschen“ ökologisch trainieren und gleichzeitig an einer idealen Technik festhalten.* Beide Lernmodelle schließen sich aus – und jedes Stück Drill richtet konkreten Schaden an:
+
+1. *Entkopplung (Decoupled Practice)*: Wahrnehmung und Bewegung greifen wie zwei Zahnräder ineinander. Im Drill (Stoß aufs Kissen oder in die Luft) dreht das Handlungs-Zahnrad, während das Wahrnehmungs-Zahnrad stillsteht. Der Athlet trainiert sich eine „funktionale Blindheit“ für ein Problem an, das auf der Planche nicht existiert.
+2. *Reinvestment (Selbstzerstörung unter Druck)*: Explizite Drill-Anweisungen („Hüfte vor!“, „Arm strecken!“) verleiten das Gehirn dazu, die Bewegung unter Stress bewusst zu überwachen
+include::partial$gen/bibliography.adoc[tags=masters_theory_2008]
+. Der Athlet „erstickt“ an seinem Regelwissen (Choking) – eine Falle, in die ein rein ökologisch trainierter Fechter gar nicht erst tappt.
+
+==== Das schmutzige Geheimnis der alten Meister
+
+Der klassische Maître wendet ein: _„Aber meine Drill-Lektionen haben Weltmeister hervorgebracht!“_ Stimmt – doch der Grund ist *Biological Noise* (Biologisches Rauschen): Der Coach ist keine Maschine. Seine Hand zittert, seine Distanz schwankt um Zentimeter, sein Timing variiert. Der Athlet lernt also *trotz* des Drills, weil er sich auf die ungewollten „Fehler“ seines Trainers einstellen muss. Wäre ein Signal zu 100 % vorhersehbar, enthielte es informationstheoretisch null Information – das Nervensystem würde in den Standby-Modus fallen.
+
+==== Das Experten-Lehrer-Paradoxon (David gegen Goliath)
+
+*Eine engagierte 20-jährige Trainerassistentin mit tiefem Verständnis für den CLA bildet langfristig stabilere Fechter aus als ein ehemaliger Olympiasieger, der klassisch lektioniert.*
+
+Der Ex-Champion leidet oft unter dem „Fluch des Wissens“: Er diktiert das Ergebnis seiner Karriere („Mach es wie ich“), statt den Suchprozess zu moderieren. Die Assistentin hingegen gestaltet Constraints und lässt eigene, notfalls „hässliche“ Lösungen zu. Eine selbst gefundene Lösung gehört dem Athleten und hält unter Druck; eine kopierte Technik ist nur geliehen.
+
+==== Einschub: Die „Impf-Strategie“ - Wie Athleten das Drill-Training hacken
+
+Dürfen Ihre Athleten dann nie wieder zum traditionellen Kader-Training? Doch – schon wegen der guten Sparringspartner. Aus Sicht des Differenziellen Lernens ist eine starre Vorgabe schlicht ein *weiterer, sehr extremer Constraint*. Voraussetzung ist ein *„mentaler Schutzschild“*, mit dem Deine Fechter die klassische Lektion für sich hacken:
+
+* *1. Subversive Variabilität*: Während des Drills heimlich millimeterweise den Treffpunkt, den Griffdruck oder das Timing variieren. Nach außen braver Gehorsam, im Inneren aktiver neuroplastischer Such-Modus.
+* *2. Der Fokus-Übersetzer (Winkelman-Hack)*: Interne Trainer-Befehle (_„Ellenbogen früher strecken!“_) in Echtzeit in externe Bilder übersetzen (_„Wirf die Spitze wie einen Dartpfeil genau auf das Nahtkreuz an seiner Schulter!“_). Die optische Erwartung wird erfüllt, das Gehirn bleibt frei.
+* *3. Der emotionale Filter*: Harte Kritik am Idealbild (siehe Kapitel „Mentale Aspekte / Umgang mit destruktiver Kritik“) prallt ab, wenn der Athlet weiß: Bewertet wird nur die Abweichung von einer Papierschablone – nicht seine tatsächliche Kampfkraft.

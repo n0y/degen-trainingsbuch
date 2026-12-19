@@ -1,5 +1,16 @@
 
-:translatable-image-desc: A scientific scatterplot to illustrate Differential Learning and interpolation. Two target boards or coordinate systems for comparison. Left (Classical): Densely packed but slightly scattered points in the center (drill), which deviate under stress. Right (Differential): Points deliberately distributed along the outer edge of the solution space. Arrows indicate how the brain interpolates the perfect mean value (the bullseye) from these extreme values. Matter-of-fact, analytical, modern
+:translatable-image-desc: A scientific scatterplot to illustrate Differential Learning and interpolation. Two target patterns or coordinate systems compared. Left (Classical): Closely packed but slightly scattered points in the center (drill), which deviate under stress. Right (Differential): Points deliberately distributed along the outer edge of the solution space. Arrows indicate how the brain interpolates the perfect mean value (the bull's-eye) from these extreme values. Matter-of-fact, analytical, modern
 
-.Comparison of Learning Approaches and Interpolation: Classical vs. Differential
-image::methodik-classic-vs-differential.jpg[{translatable-image-desc}, width=90%]
+.Comparison of Learning Approaches and Interpolation: Classical versus Differential
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::methodik-classic-vs-differential.de.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::methodik-classic-vs-differential.en.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::methodik-classic-vs-differential.ua.jpg[{translatable-image-desc}, width=90%]
+endif::[]
