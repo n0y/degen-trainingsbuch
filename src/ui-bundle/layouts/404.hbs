@@ -2,6 +2,20 @@
 <html lang="en">
   <head>
 {{> head defaultPageTitle='Page Not Found'}}
+{{!-- Alte URLs unter /degen-trainingsbuch-main/ auf die gleiche Seite unter /fintenfisch-de/HEAD/ umleiten. --}}
+    <script>
+      var oldPrefix = '/degen-trainingsbuch-main/'
+      if (location.pathname.indexOf(oldPrefix) === 0) {
+        var rest = location.pathname.substring(oldPrefix.length)
+        if (rest === '' || rest.slice(-1) === '/') rest += 'index.html'
+        var target = '/fintenfisch-de/HEAD/' + rest + location.search + location.hash
+        var meta = document.createElement('meta')
+        meta.httpEquiv = 'refresh'
+        meta.content = '0; url=' + target
+        document.head.appendChild(meta)
+        location.replace(target)
+      }
+    </script>
   </head>
   <body class="status-404">
 {{> header}}
