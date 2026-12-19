@@ -5,6 +5,9 @@ site:
   robots: allow
   keys:
     repositoryUrl: https://github.com/n0y/degen-trainingsbuch
+antora:
+  extensions:
+    - ./src/antora-extensions/404-navigation.js
 output:
   dir: ./build/site-fintenfisch
 content:
