@@ -25,7 +25,7 @@ Let's bring the abstract model onto the piste. Let's take the *flèche (sprintin
 *Scenario 1: The "Classic" (Ideal Conditions)*
 
 * *Human*: You're fresh and explosive.
-* *Environment*: The opponent is at a medium Braking Distance; their tip isn't threatening you directly.
+* *Environment*: The opponent is at a medium distance; their tip isn't threatening you directly.
 * *Task*: Land a direct touch on the torso.
 * *The solution*: Here, the textbook approach works. You extend your arm ("hand before foot"), explode forward, and land a clean touch. The system organizes itself linearly because there's no disturbance.
 
@@ -39,7 +39,7 @@ Let's bring the abstract model onto the piste. Let's take the *flèche (sprintin
 *Scenario 3: The "Scrappy Touch"*
 
 * *Human*: You're tired; your legs are heavy.
-* *Environment*: Your opponent is coming toward you and, from medium Braking Distance, executes a feint with a secondary intent—they want to provoke your counterattack and thrust in through it.
+* *Environment*: Your opponent is coming toward you and, from medium distance, executes a feint with a secondary intent—they want to provoke your counterattack and thrust in through it.
 * *Task*: Execute the counterattack without giving your opponent their counterattack.
 * *The solution*: You launch yourself forward almost with no footwork; your arm is bent, your wrist is twisted. Your arm doesn't move forward at all—you just deflect his blade away and ram the Flèche up from his legs into his flank. It looks awful. But the light's on.
 
@@ -261,7 +261,7 @@ Not every game is good fencing training. "Blind Man's Bluff" may be fun, but it 
 
 * *1. Inclusion Rather Than Elimination (Respawn Principle)*: In elimination games, it's precisely the weaker players who get knocked out first. With us, no one is eliminated: If you get a touch, you complete a brief task (e.g., run to the baseline and do 3 squats) and then play _immediately_ afterward.
 * *2. High Level of Engagement (No Waiting in Line)*: No relay races where one person runs and ten watch. All athletes are active at the same time; breaks happen due to exhaustion, not due to organization.
-* *3. Fencing-Specific Problems (Representativeness)*: A game only counts if it solves real bout problems—distance, timing, feint, or stress. _Tag_ trains throwing (useless); _Glove Fencing_ trains distance, Braking Distance, and Second Intention (worth its weight in gold).
+* *3. Fencing-Specific Problems (Representativeness)*: A game only counts if it solves real bout problems—distance, timing, feint, or stress. _Tag_ trains throwing (useless); _Glove Fencing_ trains distance, distance, and Second Intention (worth its weight in gold).
 
 ==== Developing Technical & Tactical Intelligence (Implicit Learning)
 

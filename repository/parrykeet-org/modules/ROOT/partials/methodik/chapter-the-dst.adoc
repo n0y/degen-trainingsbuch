@@ -75,4 +75,4 @@ include::partial$gen/bibliography.adoc[tags=seifert_key_2013]
 include::partial$gen/bibliography.adoc[tags=araujo_what_2011]
 .
 
-Traditional drill puts a *glass ceiling* over your athletes: with diligence and obedience, you can go far, but to reach the world's elite, they've got to read the game, *Braking Distance*, and harness *interpersonal synergies*. The Parrykeet approach isn't feel-good goofing around—it's hard training in functional chaos—for athletes who don't want to imitate robots but want to stay capable of acting at the decisive moment.
+Traditional drill puts a *glass ceiling* over your athletes: with diligence and obedience, you can go far, but to reach the world's elite, they've got to read the game, *Braking the Distance*, and harness *interpersonal synergies*. The Parrykeet approach isn't feel-good goofing around—it's hard training in functional chaos—for athletes who don't want to imitate robots but want to stay capable of acting at the decisive moment.
