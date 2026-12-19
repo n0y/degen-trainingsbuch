@@ -12,7 +12,9 @@
       if (location.pathname.indexOf(oldPrefix) === 0) {
         var rest = location.pathname.substring(oldPrefix.length)
         if (rest === '' || rest.slice(-1) === '/') rest += 'index.html'
-        var target = '/fintenfisch-de/HEAD/' + rest + location.search + location.hash
+        // Alte URLs enthalten das Versionsverzeichnis teils schon (HEAD/...).
+        if (rest.indexOf('HEAD/') !== 0) rest = 'HEAD/' + rest
+        var target = '/fintenfisch-de/' + rest + location.search + location.hash
         var meta = document.createElement('meta')
         meta.httpEquiv = 'refresh'
         meta.content = '0; url=' + target
