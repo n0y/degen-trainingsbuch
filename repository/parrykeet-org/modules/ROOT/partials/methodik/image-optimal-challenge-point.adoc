@@ -1,5 +1,16 @@
 
-:translatable-image-desc: A scientific line graph based on the Challenge Point Framework (Guadagnoli & Lee). X-axis: Task Difficulty. Y-axis: Learning Potential / Performance. Two curves: Performance in training (decreases with higher difficulty) and the potential for learning (rises up to a certain point and then declines under overchallenge). The intersection point or peak of the learning curve is visually highlighted as the Optimal Challenge Point (approx. 50% error rate). Clear, modern, scientific design.
+:translatable-image-desc: A scientific line graph based on the Challenge Point Framework (Guadagnoli & Lee). X-axis: Task Difficulty. Y-axis: Learning Potential / Performance. Two curves: Performance in training (decreases with higher difficulty) and the potential for learning (increases up to a certain point and then declines under overload). The intersection point or peak of the learning curve is visually highlighted as the Optimal Challenge Point (approx. 50% error rate). Clear, modern, scientific design.
 
 .Task Difficulty According to the Challenge Point Framework
-image::methodik-optimal-challenge-point.jpg[{translatable-image-desc}, width=90%]
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::methodik-optimal-challenge-point.de.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::methodik-optimal-challenge-point.en.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::methodik-optimal-challenge-point.ua.jpg[{translatable-image-desc}, width=90%]
+endif::[]

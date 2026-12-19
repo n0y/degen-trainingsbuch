@@ -1,0 +1,128 @@
+:translate-glossary-ua: Lernens am Modell -> навчання через спостереження
+
+== Das Erbe der Industriekultur: Warum 100 Jahre Drill-Training heute in die Sackgasse führen
+
+Wenn Sie, liebe Kolleginnen und Kollegen der „alten Schule“, heute in der Halle stehen und nach dem Prinzip des *Lernens am Modell*
+include::partial$gen/bibliography.adoc[tags=bandura_social_1986]
+Ziel-Techniken vorgeben, dann tun Sie das aus einer ehrenwerten Tradition heraus. Es war die beste Idee ihrer Zeit: die Vorstellung, dass man durch iterative Annäherung
+include::partial$gen/bibliography.adoc[tags=djackov_steuerung_1977]
+und hohe Wiederholungszahlen
+include::partial$gen/bibliography.adoc[tags=martin_handbuch_2001]
+eine Bewegung „einschleifen“ könne.
+
+Doch wir müssen uns heute fragen: Sind unsere Athleten wirklich Maschinen, die wir programmieren können?
+
+=== 1. Das Gehirn ist kein Computer
+
+Die klassische Fechtlehre basiert oft unbewusst auf der Informationsverarbeitungstheorie. Die Idee: Der Trainer gibt eine Information ein, das Gehirn speichert ein „Motorisches Programm“
+include::partial$gen/bibliography.adoc[tags=schmidt_schema_1975]
+und ruft dieses bei Bedarf wie eine Datei ab
+include::partial$gen/bibliography.adoc[tags=adams_closed-loop_1971]
+. In dieser Welt wird das Gehirn als zentrale Recheneinheit (CPU) verstanden, die Befehle an die Muskeln sendet.
+
+_Stellen Sie sich vor: Ein Schüler lernt den perfekten Parade-Riposte-Stoß in der Lektion. Auf der Planche variiert der Gegner jedoch Widerstand und Klingenlage um wenige Zentimeter. Der „programmierte“ Fechter scheitert, weil seine „Datei“ nicht zur Realität passt. Er muss bewusst nachjustieren – und schon geht ihm die Zeit aus._
+
+Moderne Ansätze zeigen, dass Wahrnehmung und Handlung unmittelbar gekoppelt sind
+include::partial$gen/bibliography.adoc[tags=davids_dynamics_2007]
+. Es gibt keinen „Umweg“ über eine zentrale Recheninstanz. Wer Bewegungen wie Computerbefehle trainiert, erzeugt Athleten, die unter Stress „einfrieren“
+include::partial$gen/bibliography.adoc[tags=beilock_choke_2010]
+, weil ihr kognitiver Prozessor überlastet ist.
+
+include::partial$methodik/image-perception-action-coupling.adoc[]
+
+Der Treibstoff für neuroplastisches Lernen ist ausgerechnet der *Fehler*: Ein Lernprozess setzt voraus, dass das System scheitert und über Feedback nachjustiert
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+. Stößt der Schüler knapp an der Schulter vorbei, kalibriert sein Gehirn die Muskelspannung für den nächsten Versuch selbst. Rufen Sie jetzt „Arm strecken!“, unterbrechen Sie diese biologische Selbstkorrektur.
+
+=== 2. Die Sackgasse des Technikleitbildes
+
+In vielen Rahmentrainingskonzeptionen, z. B.
+include::partial$gen/bibliography.adoc[tags=koch_rahmentrainingskonzeption_2017]
+, oder klassischen Lehrbüchern, z. B.
+include::partial$gen/bibliography.adoc[tags=barth_fechttraining_2005]
+, wird suggeriert, es gäbe eine ideale Form der Technik. Abweichungen werden als „Fehler“ markiert und korrigiert.
+
+Doch diese Sichtweise ignoriert die Individualität des Menschen: Körper und Geist sind steter Veränderung unterworfen, und jedes Individuum bringt eigene Voraussetzungen mit
+include::partial$gen/bibliography.adoc[tags=kimmerle_jacques_2000]
+. In der klassischen Methodik fällt das Besondere jedes Einzelnen durch das Raster
+include::partial$gen/bibliography.adoc[tags=schollhorn_individualitat_1999]
+. Ein „perfektes“ Technikleitbild ist ein statistischer Durchschnittswert. Er berücksichtigt nicht, ob Du 1,60 m oder 1,95 m groß bist.
+
+_Ein kleiner Fechter muss einen anderen Ausfall-Winkel wählen als ein großer, um denselben Treffereffekt zu erzielen. Wer beide in dieselbe Schablone presst, beraubt sie ihrer Effektivität._
+
+Technik ist kein statisches Ziel, sondern eine dynamische Lösung aus der Interaktion von Athlet, Umwelt und Aufgabe
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+.
+
+Oft hören wir: „Fechten ist eine jahrhundertealte Tradition, die Technik ist ausgereizt.“ Das ist ein Irrtum.  Innovative *Bewegungslösungen* entstehen immer dann, wenn sich diese Rahmenbedingungen ändern:
+
+_Der „Fosbury-Flop“ im Hochsprung wurde nicht erfunden, weil Dick Fosbury eeines Morgens beschloss, ein Rebell zu sein, sondern weil weiche Schaumstoffmatten die harten Sandgruben ersetzten. Plötzlich war die Landung auf dem Rücken die effizienteste Lösung für ein physikalisches Problem._
+
+*Das Problem: Während sich die Umwelt wandelt, klammert sich die Lehrmethodik an überholte Dogmen.* Im Fechten zeigt das ein schmerzhaft konkretes Beispiel: *der Fußtreffer*.
+
+Alte Lehrbücher verlangen dafür eine hochkomplexe Choreografie: gegnerische Spitze binden oder beseitigen, chirurgisch vorbereiten, sofort absichern. Warum? Weil ein ungesicherter Fußtreffer früher bei schlechter Schutzausrüstung *lebensgefährlich* war – die „klassische“ Technik war eine Überlebensstrategie.
+
+*Und heute?* Wir fechten in 800-Newton-Anzügen und mit Maraging-Klingen. Die „Umwelt“ hat sich radikal gewandelt.
+
+Heute können wir den Fußtreffer direkt setzen. Wir können ihn als Stör-Aktion setzen, wir können unmittelbar zum Körper fortsetzen. Was ist das Risiko? Im schlimmsten Fall ein blauer Fleck und ein Doppeltreffer. Die physikalische und regelseitige Umwelt erlaubt heute Lösungen, die früher Wahnsinn gewesen wären.
+
+Wir müssen deshalb unterscheiden:
+
+* Lehr-/Lernmethoden sind der Rahmen, den wir als Trainer vorgeben.
+* Bewegungslösungen sind die Antworten des Athleten auf die Realität der heutigen Bahn (Ausrüstung, Scoring-System, moderne Klingen).
+
+Wer in der *Linearen Pädagogik* verharrt, zwingt Dich (lieber Fechter) zu Lösungen für eine Umwelt von 1970, während Du auf einer Planche von heute stehst.
+
+=== 3. Das Bernstein-Problem: Warum Wiederholung eine Lüge ist
+
+include::partial$methodik/image-bernsteins-fencer.adoc[]
+
+Das vielleicht größte Missverständnis der klassischen Methodik ist der Glaube an die exakte Wiederholbarkeit. Man denkt: „Wenn ich den Stoß 10.000 Mal exakt gleich mache, kann ich ihn perfekt.“
+
+Bereits in den 1920er Jahren untersuchte der russische Physiologe *Nikolai Bernstein* Hammerschmiede bei der Arbeit. Er wollte wissen, wie sie es schafften, hunderte Male mit absoluter Präzision denselben Punkt auf dem Amboss zu treffen. Seine Entdeckung war eine wissenschaftliche Sensation: Die Schmiede nutzten niemals zweimal exakt denselben Bewegungspfad. Die Kurven ihrer Gelenke variierten ständig, aber das Ergebnis war stabil.
+
+Bernstein nannte das Prinzip *„Wiederholung ohne Wiederholung“*, posthum veröffentlicht in seinem Standardwerk
+include::partial$gen/bibliography.adoc[tags=bernstein_coordination_1967]
+. Das Nervensystem nutzt seine Freiheitsgrade, um ein stabiles Ergebnis trotz schwankender interner Bedingungen (Ermüdung, Konzentration, Muskelspannung) zu erzielen.
+
+Wenn Du versuchst, eine Bewegung „einzuschleifen“, kämpfst Du gegen Dein eigenes Nervensystem. Dein Körper nutzt *Variabilität*, um stabil zu bleiben
+include::partial$gen/bibliography.adoc[tags=hatze_motion_1986]
+.
+
+Training, das Variabilität unterdrückt, macht Dich nicht präziser – es macht Dich fragil. Nur durch das Zulassen von Fluktuationen und scheinbaren „Fehlern“ lernt Dein System wirklich, sich an die chaotische Realität eines Gefechts anzupassen
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+.
+
+_Beispiel: Beim Schritt nach vorne geben wir nicht vor, ob nun Ferse oder Zehen zuerst den Boden verlassen. Statt dessen variieren wir den Boden, die Körperneigung oder stören mit Seilen und Bällen. Die Athletin wird sich je nach Situation anpassen._
+
+=== 4. Talent als Prozess, nicht als Schicksal
+
+In der traditionellen Fechtwelt wird „Talent“ oft wie eine mystische Gabe behandelt, die man entweder in den Genen hat oder eben nicht. Der klassische Weg der Talentförderung folgt dabei einem fast schon rituellen Pyramidenmodell: Tausende Kinder steigen im Breitensport ein. Dort wählen Sie (liebe Trainerinnen und Trainer) die „Begabten“ aus. Wer in dieses Raster passt, rückt auf in die Riege der „Talentierten“, die dann exklusive Kaderförderung genießen, während der Rest als „Material für die Breite“ zurückbleibt.
+
+Doch wenn wir ehrlich sind: Dieses Modell ist kein Fördersystem. Es ist ein *Säuberungsprozess auf Basis von Vorurteilen*
+include::partial$gen/bibliography.adoc[tags=baker_talent_2021]
+.
+
+Das erste Problem dieses Systems ist seine erschreckende Kurzsichtigkeit. Meistens suchen wir bei Sichtungen nach Kindern, die schlichtweg einen *biologischen Vorsprung* haben
+include::partial$gen/bibliography.adoc[tags=cobley_annual_2009]
+.
+
+Wer mit zehn Jahren einen Kopf größer ist als seine Altersgenossen, macht längere Ausfälle und dominiert physisch die Bahn. „Ein Riesentalent!“, rufen die Landestrainer.
+
+Dabei ist das oft kein Talent, sondern nur ein zeitweiliger Reifungsvorteil. Sobald die anderen Kinder in der Pubertät nachziehen, verschwindet dieser „Vorsprung“ oft spurlos. Der einstige Champion scheitert bei den Senioren, weil er nie lernen musste, komplexe taktische Probleme über Selbstorganisation zu lösen – er konnte sich jahrelang auf seine schiere Größe verlassen.
+
+Gleichzeitig haben wir die potenziellen Weltmeister der Zukunft bereits mit zwölf Jahren aussortiert, nur weil sie „Spätentwickler“ waren. Dass kaum ein Junioren-Weltmeister jemals Senioren-Weltmeister wird, ist kein Zufall – es ist das Ergebnis dieses fehlerhaften Auswahlmodells
+include::partial$gen/bibliography.adoc[tags=seifert_talentforderung_2014]
+.
+
+Noch tückischer als die körperliche Größe ist die *ästhetische Zensur*: Als „begabt“ gilt, wer geschmeidig gleitet wie eine Illustration aus einem Lehrbuch von 1950. Wer hingegen eckig ficht oder unkonventionelle Rhythmen nutzt, wird als „unsauber“ abgestempelt.
+
+Doch *warum soll eine Bewegung „schön“ sein, wenn eine „hässliche“ den Punkt macht?* Wer nach Ästhetik selektiert, züchtet Klone, die in der Unvorhersehbarkeit eines echten Gefechts zerbrechen.
+
+Hinter „Begabung“ steckt oft nur die Fähigkeit des Nervensystems, aus chaotischen Reizen stabile Muster zu bilden
+include::partial$gen/bibliography.adoc[tags=haken_theoretical_1985]
+– und diese Fähigkeit ist bei jedem Menschen entwickelbar. Im Constraints-Led Approach (CLA) suchen wir keine „fertigen“ Talente, sondern schaffen Umgebungen, in denen jeder Athlet seine individuelle, hochfunktionale Lösung finden kann
+include::partial$gen/bibliography.adoc[tags=button_dynamics_2008]
+.
+
+include::partial$methodik/chapter-insert-system-busters.adoc[]

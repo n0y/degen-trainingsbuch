@@ -1,5 +1,6 @@
 * Fintenfisch -> Parrykeet
 * Parade -> parry
+* Finte -> feint
 * Halle -> gym
 * Schritt vorwärts -> Advance
 * Jägerball -> Hunter's Ball
@@ -8,3 +9,4 @@
 * Beinarbeit -> footwork
 * Mensur-Disruption -> Braking Distance
 * Stoß -> thrust
+* Treffer -> touch

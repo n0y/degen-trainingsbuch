@@ -1,0 +1,78 @@
+== Our System of Chaos - Parrykeet and Dynamic Systems Theory (DST)
+
+If we accept that Bernstein was right and there's no exact repetition, we're faced with a mess-of-a-question: If, as a coach, I can't "drill" perfect technique into athletes—what am I doing in the gym all evening?
+
+We rely on *Dynamic Systems Theory (DST)*: Forget the idea of the coach as a programmer. In DST, you're an *architect of environments*. You build the playground where the athlete's nervous system learns to organize itself.
+
+=== What is a dynamic system? (And why are you one?)
+
+A dynamic system is a structure made up of many parts (muscles, nerves, emotions, blade, opponent) that interact with one another, without there being a "boss" who controls everything. Think of a flock of birds: there's no leader telling each bird where to fly. The formation emerges through simple rules and responses to neighbors.
+
+include::partial$methodik/image-self-organized-fencer.adoc[]
+
+In DST, we call this *self-organization*
+include::partial$gen/bibliography.adoc[tags=kelso_dynamic_1995]
+. Your body "finds" the solution for a touch when the conditions are right. Your job as a coach isn't to prescribe the solution—it's to set the *constraints* in such a way that the solution almost inevitably has to emerge
+include::partial$gen/bibliography.adoc[tags=newell_motor_1991]
+.
+
+The Core Points of DST in Fencing
+
+1. *Nonlinearity*: Small cause, large effect. A minimal shift in weight can cause the opponent's entire system to collapse. We don't train in straight lines—we train in thresholds.
+2. *Attractors and Fluctuations*: A stable en garde position is an "attractor"—a state the system likes to return to. But beware: Attractors that are too stable make you predictable. We need a certain amount of noise and instability to stay responsive
+include::partial$gen/bibliography.adoc[tags=haken_theoretical_1985]
+.
+3. *Phase Transitions*: This is the magical moment in the bout. You wait, you lurk, and suddenly—a tiny stimulus—the system flips from "Defensive" to "Offensive". This tipping point isn't a decision you make in your head; it's a physical process of your entire system.
+
+include::partial$methodik/image-attractor-landscape.adoc[]
+
+=== Evidence of effectiveness: Does it really work?
+
+You (dear skeptics) are surely wondering now: "Sounds nice—like an advanced physics class—but do my students land more touches because of it?" The answer is a clear *yes*. And they'll do it faster than with conventional methods.
+
+* *Higher Learning Rate Through Variability*: Studies on Differential Learning (the practical application of DST) consistently show that groups that never repeat a movement exactly but constantly vary are far superior to conventional "drill groups"
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2005]
+; the nervous system learns in the differences, not in the sameness.
+
+* *Transfer Success in Golf, Tennis, and Soccer*: Whether it's putting
+include::partial$gen/bibliography.adoc[tags=wewetzer_motorisches_2008]
+, the tennis serve
+include::partial$gen/bibliography.adoc[tags=schollhorn_differenzielles_2008]
+, or the soccer shot on goal
+include::partial$gen/bibliography.adoc[tags=trockel_differenzielles_2003]
+—athletes who train according to system-dynamics principles demonstrate significantly more stable performance under pressure. Why? Because their system has learned to cope with disturbances rather than crumble under them.
+
+* *Adaptability in Fencing*:
+include::partial$gen/bibliography.adoc[tags=zeuwts_ability_2017]
+investigated the ability of elite fencers to correct ongoing actions. +
+The result: The best fencers aren't those with the "cleanest" technique but those with the highest correction speed. They are dynamic systems that can still adapt their actions mid-motion to changes in the opponent. A rigidly programmed "motor program" could never achieve that.
+
+=== The End of Error Correction
+
+If we take DST seriously, we move away from constantly calling out corrections ("Arm too low," "hand before foot"). A "mistake" isn't a defect—it's the system's search process for a solution
+include::partial$gen/bibliography.adoc[tags=metcalfe_learning_2017]
+. If you (dear coach) intervene verbally right away, you deny the nervous system the chance to become more stable through *Stochastic Perturbations* (random disturbances)
+include::partial$gen/bibliography.adoc[tags=schollhorn_stochastic_2010]
+.
+
+*The New Rule*: Don't change the arm with words—change the task! Heavier epee, shorter piste, eye patch—force the system to find the answer on its own. We trust the intelligence of biology, not the whistle.
+
+=== Insert: Messing Around for Recreational Sports or Suitability for the Olympics — The "Serious" Dead End
+
+"Great for the young athletes—but for World Cups and the Olympics, you need discipline, tough training, and drilling!" This idea is the most dangerous fallacy in our sport.
+
+In an Olympic final, nothing is "clean." The opponent disrupts you, breaks your rhythm, and your nerves flutter
+include::partial$gen/bibliography.adoc[tags=harmenberg_epee_2023]
+. Anyone who has learned their parries for years only in the clinically pure setting of the lesson has cultivated a *"fragile" technique*
+include::partial$gen/bibliography.adoc[tags=wulf_attentional_2013]
+that collapses under disturbance
+include::partial$gen/bibliography.adoc[tags=wulf_attention_2007]
+.
+
+World-class performance doesn't arise from eliminating deviations but from *Degeneracy*—the ability to land the same touch from a thousand different body positions
+include::partial$gen/bibliography.adoc[tags=seifert_key_2013]
+. A fencer shaped by *Differential Learning* doesn't have rigid technique—they have *solution competence*
+include::partial$gen/bibliography.adoc[tags=araujo_what_2011]
+.
+
+Traditional drill puts a *glass ceiling* over your athletes: with diligence and obedience, you can go far, but to reach the world's elite, they've got to read the game, *Braking Distance*, and harness *interpersonal synergies*. The Parrykeet approach isn't feel-good goofing around—it's hard training in functional chaos—for athletes who don't want to imitate robots but want to stay capable of acting at the decisive moment.

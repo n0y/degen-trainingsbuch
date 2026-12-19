@@ -2,4 +2,15 @@
 :translatable-image-desc: Ein klares, modernes Diagramm von Newells Dreieck (Constraints-Led Approach), das die Entstehung von Bewegung zeigt. Es hat drei Ecken, die mit dynamischen Pfeilen aufeinander einwirken: 1. Organismus (dargestellt z.B. durch eine Fechter-Silhouette oder Physis/Psyche-Symbole), 2. Umwelt (dargestellt durch die Fechtbahn, Gegner, Raum), 3. Aufgabe (dargestellt durch Zielscheibe oder Regeln). In der Mitte des Dreiecks entsteht aus diesem Zusammenspiel als leuchtender Knotenpunkt die Emergenz / Bewegungslösung. Stil: Aufgeräumt, dynamisch, modern
 
 .Newells Dreieck: Zusammenhang der Constraints bei der Entstehung von Bewegung
-image::methodik-newels-triangle.jpg[{translatable-image-desc}, width=90%]
+
+ifeval::["{page-component-name}" == "fintenfisch-de"]
+image::methodik-newels-triangle.de.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "parrykeet-org"]
+image::methodik-newels-triangle.en.jpg[{translatable-image-desc}, width=90%]
+endif::[]
+
+ifeval::["{page-component-name}" == "pariruha-ua"]
+image::methodik-newels-triangle.ua.jpg[{translatable-image-desc}, width=90%]
+endif::[]
