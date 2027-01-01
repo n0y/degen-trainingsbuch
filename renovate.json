@@ -3,6 +3,10 @@
   "extends": [
     "config:base"
   ],
+  "minimumReleaseAgePackageManagerSync": true,
+  "npm": {
+    "minimumReleaseAge": "3 days"
+  }
   "packageRules": [
     {
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
